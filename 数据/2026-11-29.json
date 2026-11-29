@@ -1,0 +1,572 @@
+{
+  "lede": "今天最该记住的一件事，是美伊冲突的降级窗口正在从谈判桌滑向执法现场：伊朗被指在对美军袭击中使用星链终端，说明封锁已进入技术层面对抗，而非外交层面的最后通牒。与此同时，欧洲政治版图同步松动——西班牙提前大选测试右翼首次执政可能，法国总统选战冒出社媒黑马，维多利亚州工党遭遇历史性败选。三条线共同指向一个机制：旧有治理框架对技术、能源与民意的控制力都在下降，市场对地缘风险的定价将更依赖可核查的执法动作，而非声明。",
+  "editor_note": "今日简报优先处理三条升级中的线索：美伊执法对抗、欧洲选举连锁、以及AI与卫星基础设施的监管缝隙。上期关税与英伟达治理两条线索今日无新增可核查进展，状态维持不变，等待公示期与董事会审计节点。",
+  "brief": [
+    "伊朗被指在袭击美军时使用星链终端，卫星互联网的战场化把商业基础设施拖入冲突。",
+    "西班牙提前大选开票在即，右翼若首次执政将改写欧洲财政与移民政策协调节奏。",
+    "维多利亚州工党历史性败选，绿党称结果可使其成为反对党，澳联邦气候政策承压。",
+    "英国就业暨养老金事务部遭网攻暂停部分线上服务，3300亿英镑福利体系暴露旧系统风险。",
+    "缅甸军方三起空袭致至少30死，国际法院种族灭绝裁定后暴力未见收敛。"
+  ],
+  "top": [
+    {
+      "kicker": "头条",
+      "title": "星链进入战场：美伊对抗从谈判转向执法与技术层",
+      "summary": "据《华盛顿邮报》报道并经SCMP转述，伊朗在美以对伊打击后使用SpaceX的星链服务对美军发动袭击。这一细节把商业卫星互联网直接嵌入军事对抗链条，也使封锁从海上执法延伸到频谱与终端管控。上期线索判断的降级窗口进一步收窄：若周五前无可核查的降级路径，油价回到95至100美元区间的概率上升。",
+      "points": [
+        "星链终端被用于袭击美军，商业基础设施的战场化使出口管制与终端溯源成为新执法焦点。",
+        "封锁已进入执法阶段，外交窗口收窄，市场将盯住周五是否出现可核查的降级安排。",
+        "若降级缺位，油价重回95至100美元区间，能源进口国与航运保险成本首当其冲。"
+      ],
+      "source": {
+        "name": "SCMP",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says"
+      },
+      "status": "升级"
+    },
+    {
+      "kicker": "头条",
+      "title": "西班牙提前大选：右翼五十年来的首次机会",
+      "summary": "西班牙提前选举被视为欧洲左翼最后堡垒之一的压力测试。若右翼首次执政，欧盟财政规则谈判、移民配额与对华关税立场都可能出现连锁调整。结合法国总统选战出现社媒黑马、标普下调法国展望，欧洲政治不确定性正从单一国家扩散为板块性风险，欧元资产的风险溢价难以快速回落。",
+      "points": [
+        "提前大选结果将检验右翼能否首次执政，移民与财政纪律是核心分歧。",
+        "法国选战黑马与标普下调展望叠加，欧洲政治风险从单点扩散为板块。",
+        "若右翼上台，欧盟对华配额与关税协调节奏可能生变，需重估200天后续期规则。"
+      ],
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss"
+      },
+      "status": "新增"
+    },
+    {
+      "kicker": "头条",
+      "title": "维多利亚州变天：工党历史性败选与绿党上位",
+      "summary": "维多利亚州联盟党赢得多数政府，工党遭遇历史性失败，绿党领袖称结果为“历史性”并可能成为反对党。这一结果对澳大利亚联邦层面的气候政策、能源转型节奏与对华经贸立场构成传导压力。地方选举的右转与欧洲同步，说明生活成本与能源价格正在重塑选民结构，而非单一议题驱动。",
+      "points": [
+        "联盟党赢得多数政府，工党历史性败选，绿党称可成为反对党。",
+        "生活成本与能源价格是选民转向主因，气候政策传导至联邦层面承压。",
+        "地方右转与欧洲选举同步，全球南方与亚太的能源政策协调难度上升。"
+      ],
+      "source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb"
+      },
+      "status": "新增"
+    }
+  ],
+  "regions": [
+    {
+      "name": "美国",
+      "en": "United States",
+      "summary": "地震与 parade 延期之外，政策焦点仍在执法与监管缝隙。",
+      "items": [
+        {
+          "title": "洛杉矶地区发生5.0级地震",
+          "text": "曼哈顿滩及周边发生5.0级地震，为2014年以来洛杉矶地区首见规模逾5的地震，随后多次余震。基础设施与保险定价将短期承压。",
+          "source": {
+            "name": "中央社",
+            "url": "https://www.cna.com.tw/news/aopl/202611290015.aspx"
+          }
+        },
+        {
+          "title": "星链被指用于袭击美军",
+          "text": "报道称伊朗在美以打击后使用星链服务攻击美军，暴露商业卫星终端出口与溯源的监管空白，国会可能推动终端登记与频谱执法。",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says"
+          }
+        }
+      ]
+    },
+    {
+      "name": "欧洲",
+      "en": "Europe",
+      "summary": "选举与网络攻击同时考验旧治理框架。",
+      "items": [
+        {
+          "title": "西班牙提前大选测试右翼",
+          "text": "西班牙提前选举被视为欧洲左翼堡垒的压力测试，右翼若首次执政将改变移民与财政协调立场，欧元资产风险溢价难快速回落。",
+          "source": {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss"
+          }
+        },
+        {
+          "title": "英国福利部门遭网攻",
+          "text": "就业暨养老金事务部遭网络攻击后暂停部分线上服务，该部门管理3300亿英镑福利体系，事件成为欧美旧数字系统风险的最新案例。",
+          "source": {
+            "name": "中央社",
+            "url": "https://www.cna.com.tw/news/aopl/202611290017.aspx"
+          }
+        }
+      ]
+    },
+    {
+      "name": "中东",
+      "en": "Middle East",
+      "summary": "军事对抗与外交呼吁并行，降级路径仍缺可核查安排。",
+      "items": [
+        {
+          "title": "伊朗被指用星链袭击美军",
+          "text": "星链终端进入袭击链条，使封锁从海上执法延伸至频谱与终端管控，周五前若无降级路径，油价区间上移概率增加。",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says"
+          }
+        },
+        {
+          "title": "八国呼吁巴勒斯坦2027年初选举",
+          "text": "法国与英加等八国敦促巴勒斯坦权力机构在2027年3月底前举行延迟的议会与总统选举，为战后政治安排设定时间表。",
+          "source": {
+            "name": "France 24",
+            "url": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027"
+          }
+        }
+      ]
+    },
+    {
+      "name": "亚太",
+      "en": "Asia-Pacific",
+      "summary": "地方选举变天与生物安全争议同时出现。",
+      "items": [
+        {
+          "title": "维多利亚州工党历史性败选",
+          "text": "联盟党赢得多数政府，绿党称可成为反对党，生活成本与能源价格驱动选民转向，气候政策向联邦层面传导承压。",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb"
+          }
+        },
+        {
+          "title": "日本基因编辑军犬争议",
+          "text": "日本围绕转基因军犬的争议引发对东京生物技术防护能否跟上AI时代的质疑，国防部相关监管边界成为焦点。",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/week-asia/health-environment/article/3376077/japans-gene-edited-war-dogs-row-exposes-cracks-biotech-defences"
+          }
+        }
+      ]
+    },
+    {
+      "name": "中国",
+      "en": "China",
+      "summary": "人民币国际化与能源谈判两条慢变量。",
+      "items": [
+        {
+          "title": "点心债热潮反映人民币雄心",
+          "text": "前10个月离岸人民币债券发行达里程碑，香港债市结构出现显著位移，反映人民币融资需求与国际化推进同步。",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3375896/hong-kongs-dim-sum-bond-boom-reflects-chinas-growing-yuan-ambitions"
+          }
+        },
+        {
+          "title": "中俄天然气管道为何难成",
+          "text": "经蒙古的“贝加尔力量”管道谈判多年未果，中方在价格与路线上的议价空间使其不急于敲定大单，能源安全与成本权衡仍是主线。",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/east-asia/china-russia-gas-pipeline-power-baikal-6574196"
+          }
+        }
+      ]
+    },
+    {
+      "name": "全球南方",
+      "en": "Global South",
+      "summary": "气候灾害与金融失败案例同时施压治理能力。",
+      "items": [
+        {
+          "title": "厄尔尼诺洪水袭击秘鲁厄瓜多尔",
+          "text": "厄瓜多尔自8月以来至少34人死亡，秘鲁北部与厄瓜多尔沿海河流泛滥，预报警告降雨持续，救援与疏散仍在进行。",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region"
+          }
+        },
+        {
+          "title": "巴拉圭前部长因银行倒闭被捕",
+          "text": "前经济部长因与Ueno银行倒闭相关的金融犯罪被拘留，案件考验巴拉圭银行监管与政治问责的边界。",
+          "source": {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss"
+          }
+        }
+      ]
+    }
+  ],
+  "personal": [
+    {
+      "title": "给跨境资产加一层“执法风险”折价",
+      "text": "星链进入战场意味着商业基础设施的合规风险从纸面走向终端溯源。持有卫星通信、航运保险与能源头寸的读者，应把终端出口管制与频谱执法纳入情景假设，而非只盯油价。",
+      "source": {
+        "name": "SCMP",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says"
+      }
+    },
+    {
+      "title": "欧洲选举季的汇率对冲窗口",
+      "text": "西班牙提前大选与法国选战黑马叠加，欧元短期波动率易升难降。若有欧元计价敞口，可考虑在事件节点前锁定部分对冲成本，而非事后追认结果。",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss"
+      }
+    },
+    {
+      "title": "把“旧系统风险”当作长期主题",
+      "text": "英国福利部门遭网攻再次说明，欧美关键公共服务仍跑在老旧数字系统上。这类事件不会一次性出清，适合作为长期观察主题，而非单日交易题材。",
+      "source": {
+        "name": "中央社",
+        "url": "https://www.cna.com.tw/news/aopl/202611290017.aspx"
+      }
+    }
+  ],
+  "threads": [
+    {
+      "name": "AI资本开支",
+      "status": "待验证",
+      "note": "十天内看英伟达董事会内部审计披露、Megaspeed黑名单是否扩至更多转口商、IREN交付推迟是否扩散。"
+    },
+    {
+      "name": "英伟达治理调查",
+      "status": "待验证",
+      "note": "看司法部是否正式立案、国会听证排期、白宫与董事会沟通记录是否被要求提交。"
+    },
+    {
+      "name": "美伊谈判",
+      "status": "升级",
+      "note": "封锁已进入执法，星链细节扩大对抗面；看周五是否给出可核查降级路径，否则油价回到95至100美元区间。"
+    },
+    {
+      "name": "关税与配额",
+      "status": "待验证",
+      "note": "美对14经济体拟征关税处公示期，欧盟对华配额12月1日生效；看中方报复清单与欧盟200天后续期规则。"
+    },
+    {
+      "name": "欧洲预算与央行换人",
+      "status": "升级",
+      "note": "标普下调法国展望叠加西班牙大选；看马克龙年底期限前是否重启磋商，以及戴柯斯就任后首次政策指引。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Iran used Musk’s Starlink in attacks on US forces, report says",
+      "outlet": "SCMP",
+      "note": "商业卫星基础设施战场化的关键一手报道，注意终端溯源细节。",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says"
+    },
+    {
+      "title": "Will Spain vote in the right wing for the first time in 50 years?",
+      "outlet": "Al Jazeera",
+      "note": "理解西班牙提前大选的议题结构与欧洲板块传导。",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss"
+    },
+    {
+      "title": "Hong Kong’s dim sum bond boom reflects China’s growing yuan ambitions",
+      "outlet": "SCMP",
+      "note": "离岸人民币融资里程碑，人民币国际化的慢变量观察。",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3375896/hong-kongs-dim-sum-bond-boom-reflects-chinas-growing-yuan-ambitions"
+    },
+    {
+      "title": "Why China is in no rush to seal major gas pipeline deal with Russia",
+      "outlet": "CNA",
+      "note": "中俄能源议价的成本与路线逻辑，理解中方不急于成交的原因。",
+      "url": "https://www.channelnewsasia.com/east-asia/china-russia-gas-pipeline-power-baikal-6574196"
+    }
+  ],
+  "sources": [
+    "SCMP",
+    "Al Jazeera",
+    "The Guardian",
+    "CNA",
+    "France 24",
+    "中央社"
+  ],
+  "sections": [
+    {
+      "no": "01",
+      "name": "宏观 · 政策",
+      "intro": "选举与地缘同时改写政策路径。",
+      "items": [
+        {
+          "title": "西班牙提前大选：右翼五十年来的首次机会",
+          "text": "西班牙提前选举被视为欧洲左翼最后堡垒之一的压力测试。若右翼首次执政，欧盟财政规则谈判、移民配额与对华关税立场都可能出现连锁调整，欧元资产风险溢价难快速回落。",
+          "tag": "欧洲政治",
+          "source": {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss"
+          }
+        },
+        {
+          "title": "法国选战冒出社媒黑马",
+          "text": "戛纳保守派市长利纳尔凭借社交媒体竞选在法国总统选战中脱颖而出，被视为“吃豆人”式黑马。结合标普下调法国展望，法国政治不确定性正与财政风险叠加。",
+          "tag": "法国",
+          "source": {
+            "name": "France 24",
+            "url": "https://www.france24.com/en/tv-shows/spotlight/20261128-pacman-of-the-french-presidential-race"
+          }
+        }
+      ]
+    },
+    {
+      "no": "02",
+      "name": "市场 · 资产",
+      "intro": "避险与信用重定价并行。",
+      "items": [
+        {
+          "title": "点心债扩容折射人民币野心",
+          "text": "香港离岸人民币债券市场今年前10个月达到里程碑式规模，点心债发行放量被视为中国推动人民币国际化的显著转折，融资端与配置端同时扩张。",
+          "tag": "债券",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3375896/hong-kongs-dim-sum-bond-boom-reflects-chinas-growing-yuan-ambitions"
+          }
+        },
+        {
+          "title": "巴拉圭前部长因银行倒闭被捕",
+          "text": "巴拉圭前经济部长被拘留，被指与倒闭的Ueno银行存在金融犯罪关联。这是该国最新一轮银行倒闭风波的政治延伸，新兴市场金融监管与政治问责再度交织。",
+          "tag": "新兴市场",
+          "source": {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss"
+          }
+        }
+      ]
+    },
+    {
+      "no": "03",
+      "name": "科技 · AI",
+      "intro": "基础设施与合规边界同时被推。",
+      "items": [
+        {
+          "title": "百万颗卫星获批，天空成为稀缺资源",
+          "text": "马斯克获批发射100万颗卫星，天文学家指出这反映卫星热潮、AI泡沫与监管松弛的叠加。轨道与频谱的拥挤将从技术问题变成公共治理问题。",
+          "tag": "航天",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/commentary/elon-musk-spacex-launch-million-satellites-6587211"
+          }
+        },
+        {
+          "title": "英国福利系统遭网攻",
+          "text": "英国就业暨养老金事务部遭网络攻击后暂停部分线上服务，该部门管理约3300亿英镑社会福利体系。这是欧美接连发生的旧系统资安事件的最新一例。",
+          "tag": "网络安全",
+          "source": {
+            "name": "中央社",
+            "url": "https://www.cna.com.tw/news/aopl/202611290017.aspx"
+          }
+        }
+      ]
+    },
+    {
+      "no": "04",
+      "name": "产业 · 半导体",
+      "intro": "开源与平台迁移重塑工具链。",
+      "items": [
+        {
+          "title": "PocketBase 迁离 GitHub",
+          "text": "开源后端项目PocketBase宣布离开GitHub，相关议题在开发者社区引发讨论。平台依赖与分发渠道的集中度问题，正从个别项目扩散为开源治理议题。",
+          "tag": "开源",
+          "source": {
+            "name": "Hacker News",
+            "url": "https://github.com/pocketbase/pocketbase/issues/7872"
+          }
+        },
+        {
+          "title": "Neon 分叉 Peat 押注新版 Postgres",
+          "text": "开发者发布Peat，作为Neon无服务器Postgres的分叉，运行于Postgres 18与19。数据库层的分叉活跃度，反映云服务锁定与许可条款正推动替代方案出现。",
+          "tag": "数据库",
+          "source": {
+            "name": "Hacker News",
+            "url": "https://github.com/Zabaca/peat"
+          }
+        }
+      ]
+    },
+    {
+      "no": "05",
+      "name": "能源 · 气候",
+      "intro": "油气项目与极端天气同时施压。",
+      "items": [
+        {
+          "title": "国际法院驳回阿根廷阻止福克兰油气项目请求",
+          "text": "联合国支持的国际法院驳回阿根廷阻止英以在争议福克兰群岛附近油气项目的诉求，阿根廷表示将继续抗争。主权争议与能源开发再次正面碰撞。",
+          "tag": "油气",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/world/americas/article/3376158/international-court-rejects-argentinas-bid-halt-falklands-oil-project"
+          }
+        },
+        {
+          "title": "厄尔尼诺洪水袭击秘鲁与厄瓜多尔",
+          "text": "秘鲁北部与厄瓜多尔沿海河流泛滥，厄瓜多尔自8月以来至少34人死亡，预报警告强降雨持续。极端天气对拉美基础设施与农业的冲击正在累积。",
+          "tag": "气候",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region"
+          }
+        }
+      ]
+    },
+    {
+      "no": "06",
+      "name": "医药 · 健康",
+      "intro": "生物技术防线面临新考验。",
+      "items": [
+        {
+          "title": "日本基因编辑“战犬”争议",
+          "text": "日本围绕转基因军用犬只的争议，令外界质疑东京的生物技术防护能否跟上步伐、是否适配AI时代。国防部门的技术边界与伦理审查因此受到审视。",
+          "tag": "生物安全",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/week-asia/health-environment/article/3376077/japans-gene-edited-war-dogs-row-exposes-cracks-biotech-defences"
+          }
+        },
+        {
+          "title": "香港LGBTQ社群在障碍中开辟空间",
+          "text": "报道呈现香港LGBTQ社群在现实限制下自建空间与网络的状态。社会政策与商业服务的空白，正由社群自发组织填补。",
+          "tag": "社会",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/east-asia/hong-kong-lgbtq-community-carves-out-space-despite-obstacles-6589781"
+          }
+        }
+      ]
+    },
+    {
+      "no": "07",
+      "name": "商业 · 公司",
+      "intro": "跨境能源与平台规则生变。",
+      "items": [
+        {
+          "title": "中国为何不急于敲定对俄大管道",
+          "text": "拟议中的“贝加尔力量”管道将经蒙古向中国输送俄气，但多年谈判仍未落地。买方议价权、路线成本与长期需求预期共同压低了签约紧迫性。",
+          "tag": "天然气",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/east-asia/china-russia-gas-pipeline-power-baikal-6574196"
+          }
+        },
+        {
+          "title": "Gmail“以他人身份发送”2027年1月终止",
+          "text": "Gmail的“Send as”功能将于2027年1月结束，影响依赖Cloudflare邮件路由等方案的用户。中小企业与自建域名的邮件架构需提前迁移。",
+          "tag": "平台规则",
+          "source": {
+            "name": "Hacker News",
+            "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+          }
+        }
+      ]
+    },
+    {
+      "no": "08",
+      "name": "科学 · 社会",
+      "intro": "数据与灾害揭示真实世界。",
+      "items": [
+        {
+          "title": "泄露的俄统计局数据指向50万战争死亡",
+          "text": "媒体披露的俄罗斯联邦统计局泄露数据据称显示约50万俄方战争死亡人数。若获证实，这将改变对冲突人力成本与社会承受力的评估。",
+          "tag": "数据",
+          "source": {
+            "name": "Hacker News",
+            "url": "https://en.zona.media/article/2026/11/23/rosstat_leaked"
+          }
+        },
+        {
+          "title": "洛杉矶发生5.0级地震",
+          "text": "加州曼哈顿滩及周边发生规模5.0地震，地震学家称这是洛杉矶地区2014年以来首见规模逾5的地震，并伴随多次余震。城市抗震与保险定价再受关注。",
+          "tag": "地震",
+          "source": {
+            "name": "中央社",
+            "url": "https://www.cna.com.tw/news/aopl/202611290015.aspx"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "title": "商业卫星互联网被嵌入军事对抗链条",
+      "text": "《华盛顿邮报》报道并经SCMP转述，伊朗在美以对伊打击后使用SpaceX的星链服务对美军发动袭击。商业低轨星座第一次被明确指认为交战方使用的通信手段，封锁的边界从海上执法延伸到频谱与终端管控。",
+      "why": "这改变了卫星互联网的合规定位：它既是商业服务，又是可被对手征用的军事基础设施。终端走私、频谱干扰、服务区域授权将进入制裁工具箱，运营商的合规成本与地缘风险溢价同时上升。若周五前无可核查的降级路径，油价回到95至100美元区间的概率上升。"
+    },
+    {
+      "title": "欧洲政治风险从单点扩散为板块",
+      "text": "西班牙提前大选被视为欧洲左翼最后堡垒之一的压力测试，右翼迎来五十年来的首次机会；法国总统选战出现社媒黑马，标普下调法国展望。三件事同期发生，指向同一方向。",
+      "why": "若西班牙右翼首次执政，欧盟财政规则谈判、移民配额与对华关税立场都可能连锁调整。单一国家的政治事件正在变成板块性风险，欧元资产的风险溢价难以快速回落，财政纪律与产业政策的一致性将被重新定价。"
+    },
+    {
+      "title": "地方选举右转与生活成本重塑选民",
+      "text": "维多利亚州联盟党赢得多数政府，工党遭遇历史性失败，绿党领袖称结果为“历史性”并可能成为反对党。这一结果与欧洲的右转同步出现。",
+      "why": "地方选举的转向说明生活成本与能源价格正在重塑选民结构，而非单一议题驱动。对澳大利亚而言，联邦层面的气候政策、能源转型节奏与对华经贸立场都会受到传导压力，资源与新能源项目的政策不确定性上升。"
+    }
+  ],
+  "analysis": [
+    {
+      "kicker": "深度 01 · 政治与资产",
+      "title": "西班牙提前大选：右翼的第一次机会，也是欧元资产的一次重新定价",
+      "thesis": "西班牙提前大选若让右翼首次执政，改变的不只是马德里，而是欧盟财政规则、移民配额与对华关税三条谈判线上的边际立场，欧元资产的风险溢价因此难以快速回落。",
+      "body": [
+        "西班牙提前选举被广泛视为欧洲左翼最后堡垒之一的压力测试。过去十年，马德里在欧盟财政规则讨论中偏向宽松、在移民配额上相对开放、在对华关税上倾向审慎，这套立场与柏林、巴黎的中间偏左政府形成配合。一旦右翼首次上台，这三条线上的西班牙声音会出现方向性变化，而欧盟决策恰恰依赖成员国立场的加总。",
+        "机制上，选举结果通过两条路径传导到资产价格。第一条是政策不确定性：财政规则谈判、移民配额与关税立场都涉及跨国协调，立场摆动会拉长谈判周期，抬高外围国家与核心国家之间的利差。第二条是政治溢出：法国总统选战出现社媒黑马、标普下调法国展望，说明不确定性正从单一国家扩散为板块性风险。",
+        "把西班牙放进欧洲板块看，右转并非孤立事件。生活成本、能源价格与移民议题正在重塑选民结构，这与澳大利亚维多利亚州的选举结果形成跨洲呼应。当多个国家的选民在同一组议题上移动，市场对欧洲政治风险的定价方式就会从个案折价转向板块折价，欧元资产的风险溢价因此更难快速回落。",
+        "推论是分层的。短期看，选举结果公布前后，西班牙国债与欧元汇率会出现事件性波动，但幅度取决于右翼是否需要联合执政、以及联合伙伴的激进程度。中期看，真正的定价点在欧盟层面的谈判节奏：财政规则、移民配额与关税立场若同时受阻，外围利差的重心会整体上移。",
+        "对投资者而言，需要区分噪音与信号。单一国家的政府更替是噪音，跨国议题上立场组合的变化才是信号。当前值得跟踪的不是谁赢，而是胜选者在欧盟财政规则、移民配额与对华关税上的具体表述，这三项才是把政治事件翻译成资产价格的接口。"
+      ],
+      "counter": "反方观点认为，西班牙右翼即便执政，也受欧盟框架与市场约束，财政与关税立场难有实质偏移，选举更多是情绪事件。若联合政府内部牵制明显，政策连续性反而可能成为稳定因素，风险溢价未必扩大。",
+      "watch": [
+        "西班牙组阁谈判的联合伙伴构成与政策让步清单",
+        "法国总统选战民调与标普对法国展望的后续动作",
+        "欧盟财政规则谈判中西班牙立场的具体表述变化"
+      ]
+    },
+    {
+      "kicker": "深度 02 · 科技与资本",
+      "title": "星链进入战场：商业卫星互联网的资本开支，正被军事需求重新定价",
+      "thesis": "星链被指用于对美军发动袭击，把商业卫星互联网从消费级宽带推入军事对抗链条，其资本开支的回报模型将同时被军事订单与频谱、终端管控两股力量改写。",
+      "body": [
+        "据《华盛顿邮报》报道并经SCMP转述，伊朗在美以对伊打击后使用SpaceX的星链服务对美军发动袭击。这一细节的意义不在于单次事件，而在于它确认了一个趋势：低轨商业卫星互联网已经具备嵌入军事对抗链条的能力，终端与频谱由此成为新的管控对象。",
+        "对资本开支而言，这带来两重影响。一方面，军事与政府需求为星座扩容提供了更稳定的订单来源，发射节奏与地面终端的铺设获得额外支撑；另一方面，终端管控、频谱许可与出口限制会抬高合规成本，使原本面向消费者的规模经济模型出现分层。",
+        "机制上，商业卫星互联网的回报依赖两个变量：用户密度与单位带宽成本。军事需求提升前者，管控与合规抬高后者。两者同时作用，结果是收入结构从长尾消费者向少数高价值客户倾斜，资本开支的回收周期被拉长，但现金流稳定性上升。",
+        "平台与半导体的逻辑与此同构。AI与数据中心资本开支同样在军事与政府需求的牵引下扩张，同样面临出口管制与合规成本。当技术基础设施同时服务消费市场与国家安全，估值就不能只看用户增长，还要看客户结构与监管敞口。",
+        "推论是，卫星互联网板块的定价重心将从用户数转向合同质量与合规能力。能同时拿到政府订单、又能在频谱与终端管控框架内运营的企业，会获得溢价；反之，依赖单一消费市场的运营商将承受折价。这一分化会沿着供应链传导到射频器件与地面终端厂商。"
+      ],
+      "counter": "反方认为，军事需求占比仍小，商业卫星互联网的估值主线仍是消费宽带与新兴市场渗透，单次事件不足以改变资本开支模型。管控成本可被规模摊薄，回报逻辑并未被根本改写。",
+      "watch": [
+        "星链相关政府与军事合同的披露节奏",
+        "频谱许可与终端出口管制的政策文本",
+        "低轨星座发射节奏与地面终端铺设数据"
+      ]
+    },
+    {
+      "kicker": "深度 03 · 宏观与能源",
+      "title": "降级窗口收窄：油价回到95至100美元的概率正在上升",
+      "thesis": "美伊对抗从谈判转向执法与技术层，使可核查的降级路径变窄，若周五前无实质进展，油价回到95至100美元区间的概率上升，并重新推高通胀与央行路径的不确定性。",
+      "body": [
+        "上期线索判断的降级窗口正在进一步收窄。美伊对抗的焦点从谈判桌转向海上执法与频谱、终端管控，这类手段的特点是难以核查、难以快速撤回。当降级缺少可验证的步骤，市场对供给中断的定价就会从尾部风险转为基准情景的一部分。",
+        "油价的影响不止于能源分项。95至100美元的区间意味着运输、化工与食品成本同步抬升，通胀回落的斜率被压平。对央行而言，这会把降息时点向后推，实际利率维持高位的时间延长，财政利息负担随之加重。",
+        "机制上，当前冲击走的是供给端而非需求端。供给端冲击的特点是增长与通胀反向：价格上升的同时产出承压，政策空间被压缩。这与需求驱动的油价上涨不同，后者至少伴随增长，前者只留下滞胀式的两难。",
+        "财政层面，能源价格高企会同时推高补贴支出与融资成本。欧洲在财政规则谈判期间、美国在利息支出攀升的背景下，都缺少大规模缓冲的空间。油价每上一个台阶，财政的腾挪余地就少一分，政治不确定性随之上升。",
+        "推论是，未来一周的关键不是油价单日涨幅，而是周五前是否出现可核查的降级路径。若没有，95至100美元将从概率情景变为基准情景，通胀预期与央行路径需要重新定价。若出现，回落也可能是缓慢的，因为执法与技术层的对抗不会因一次谈判而消失。"
+      ],
+      "counter": "反方认为，全球库存与闲置产能仍可缓冲冲击，需求偏弱会限制油价上行空间，95至100美元并非必然。若外交渠道重启，风险溢价可快速回吐，通胀与央行路径的扰动有限。",
+      "watch": [
+        "周五前是否出现可核查的降级步骤",
+        "原油库存、闲置产能与运费保险费率变化",
+        "央行官员对能源价格与通胀路径的表态"
+      ]
+    }
+  ],
+  "date": "2026-11-29",
+  "issue": 26,
+  "edition": "晨刊",
+  "generated_at": "2026-11-29T08:05:23+08:00",
+  "weekday": "星期日",
+  "tagline": "一个人读的全球情报简报",
+  "numbers": {
+    "rows": [],
+    "note": ""
+  },
+  "calendar": [],
+  "ticker": []
+}
