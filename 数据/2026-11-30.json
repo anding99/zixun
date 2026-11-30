@@ -1,0 +1,563 @@
+{
+  "lede": "今天最该记住的一件事：西班牙右翼阵营以绝对多数终结桑切斯时代，欧洲政治版图的重心正在向疑欧与对华强硬一侧移动。这不是一次普通的政府更替，而是欧洲内部“可治理性”下降的又一实证：法国预算僵局未解、英国支出部门遭网络攻击、瑞典虽勉强组阁但脆弱性上升。对市场而言，欧洲资产的风险溢价需要重新定价；对中国而言，失去一个关键欧洲对话者意味着在关税与配额谈判中少了一道缓冲。与此同时，中东的军事升级与美伊执法对峙仍在推高能源尾部风险。",
+  "editor_note": "本期主线是“欧洲政治碎片化”与“中东执法化对抗”两条线索交汇。西班牙大选结果叠加法国评级展望下调，使欧盟在12月1日对华配额生效前更难形成统一立场；胡塞袭击吉达港与以色列批准稳定部队先遣队，则把加沙停火推向执行阶段。AI资本开支与英伟达治理两条旧线索仍待验证，今日白宫淡化安全风险的表述值得对照后续司法动作。",
+  "brief": [
+    "西班牙人民党与民声党合计过半，桑切斯承认败选，极右翼将首次入阁。",
+    "胡塞称袭击吉达港及沙特天然气与军事目标，以报复也门遭空袭。",
+    "以色列内阁批准国际稳定部队先遣队进入加沙，任务为解除哈马斯武装。",
+    "白宫经济顾问淡化英伟达CEO黄仁勋私生活可能带来的安全风险。",
+    "日本央行前官员前田称12月大概率加息，明年或达2.25%。"
+  ],
+  "top": [
+    {
+      "kicker": "头条",
+      "title": "西班牙右转：桑切斯时代终结，极右翼首次接近入阁",
+      "summary": "西班牙国会选举中，保守派人民党与极右翼民声党合计取得绝对多数，总理桑切斯承认败选，结束其八年少数政府执政。这是自佛朗哥时代以来极右翼首次可能进入政府。特朗普公开称此为“好消息”。对欧盟而言，马德里在對华关税、对乌援助与财政规则上的立场可能转向，削弱南欧温和轴心。",
+      "points": [
+        "人民党与民声党席位合计过半，组阁谈判将决定极右翼入阁深度。",
+        "桑切斯八年执政依赖少数联盟，此次赌注失败暴露左翼阵营整合困难。",
+        "西班牙是对华相对温和的欧盟成员，政策转向将影响12月配额谈判。"
+      ],
+      "source": {
+        "name": "中央社",
+        "url": "https://www.cna.com.tw/news/aopl/202611300007.aspx"
+      },
+      "status": "新增"
+    },
+    {
+      "kicker": "头条",
+      "title": "胡塞袭击吉达港与沙特天然气设施，红海风险再抬升",
+      "summary": "胡塞武装称对沙特红海城市吉达港以及沙特境内天然气与军事目标实施打击，称系对也门遭空袭的报复。沙特领导的联军称已打击胡塞控制的也门拉斯伊萨港。袭击直接触及能源与航运节点，与美伊执法对峙叠加，使油价对供应中断的敏感度上升。",
+      "points": [
+        "吉达港为红海航运与能源出口关键节点，袭击具有象征与实质双重意义。",
+        "胡塞与沙特联军互相打击港口，冲突呈对等升级态势。",
+        "与美伊封锁执法叠加，油价波动区间可能上移。"
+      ],
+      "source": {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+      },
+      "status": "升级"
+    },
+    {
+      "kicker": "头条",
+      "title": "以色列批准国际稳定部队先遣队进入加沙",
+      "summary": "以色列内阁批准国际稳定部队先遣队进入加沙地带，任务目标为解除哈马斯武装。这是停火框架从纸面走向执行的关键一步，但“解除武装”与哈马斯立场存在根本冲突，先遣队规模、授权与交火规则均未明确。执行阶段的摩擦将决定停火能否维持。",
+      "points": [
+        "先遣队获准进入，标志停火进入执行而非仅停留于协议文本。",
+        "解除哈马斯武装的目标与哈马斯底线直接冲突，摩擦风险高。",
+        "多国部队的授权范围与交火规则不明，是后续观察重点。"
+      ],
+      "source": {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
+      },
+      "status": "升级"
+    }
+  ],
+  "regions": [
+    {
+      "name": "美国",
+      "en": "United States",
+      "summary": "白宫淡化英伟达安全风险，移民执法技术升级。",
+      "items": [
+        {
+          "title": "白宫淡化英伟达CEO私生活安全风险",
+          "text": "特朗普首席经济顾问淡化了英伟达可能存在的安全漏洞导致最先进美国计算芯片外流的风险。此番表态与司法部是否正式立案的观察线索形成对照，白宫与董事会沟通记录是否被要求提交仍是关键节点。",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3376215/white-house-downplays-security-risk-nvidia-ceo-jensen-huangs-affair"
+          }
+        },
+        {
+          "title": "ICE扩大使用Flock车牌识别摄像头",
+          "text": "报道称美国移民与海关执法局大幅增加对Flock自动车牌识别系统的使用以追踪移民。执法技术外包与数据共享边界成为争议点，涉及地方警方与联邦机构之间的数据接口。",
+          "source": {
+            "name": "Hacker News / Futurism",
+            "url": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops"
+          }
+        }
+      ]
+    },
+    {
+      "name": "欧洲",
+      "en": "Europe",
+      "summary": "西班牙右转、瑞典组阁艰难、英国部门遭网攻。",
+      "items": [
+        {
+          "title": "瑞典现任首相接近锁定第二任期",
+          "text": "瑞典保守派首相在赢得关键小党支持后，向组建四党少数政府迈出重要一步。少数政府意味着政策需逐案谈判，财政与移民议题上的稳定性将受考验。",
+          "source": {
+            "name": "France 24",
+            "url": "https://www.france24.com/en/europe/20261129-sweden-outgoing-pm-kristersson-closer-to-securing-second-term-coalition-minority-government"
+          }
+        },
+        {
+          "title": "英国支出最大政府部门确认遭网络攻击",
+          "text": "英国支出规模最大的政府部门确认，近日迫使其系统下线的网络事件为蓄意攻击。事件暴露公共部门供应链与系统冗余的脆弱性，后续看是否披露攻击来源与数据损失范围。",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/world/europe/article/3376213/uks-biggest-spending-government-department-confirms-it-was-hit-cyberattack"
+          }
+        }
+      ]
+    },
+    {
+      "name": "中东",
+      "en": "Middle East",
+      "summary": "胡塞袭沙特、以批准稳定部队、SpaceX否认星链指控。",
+      "items": [
+        {
+          "title": "SpaceX否认伊朗利用星链攻击美国",
+          "text": "SpaceX称《华盛顿邮报》相关报道“完全虚假”，并要求撤回。星链争议扩大美伊对抗的信息面，技术细节的可核查性成为降级路径的一部分。",
+          "source": {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss"
+          }
+        },
+        {
+          "title": "布克莱威胁海地帮派投降",
+          "text": "萨尔瓦多总统警告海地帮派解除武装并交还失踪技术人员，否则“后果不会好看”。萨尔瓦多的铁腕模式向海地延伸，区域安全治理的外溢效应值得观察。",
+          "source": {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss"
+          }
+        }
+      ]
+    },
+    {
+      "name": "亚太",
+      "en": "Asia-Pacific",
+      "summary": "杜特尔特受审、日本央行加息预期、香港航天员返地。",
+      "items": [
+        {
+          "title": "杜特尔特在海牙国际刑事法院受审",
+          "text": "菲律宾前总统杜特尔特因禁毒战争中的反人类罪指控在海牙出庭，考验国际司法与菲律宾国内政治的交织。审判进程将影响菲律宾对外立场与国内派系平衡。",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/week-asia/politics/article/3376171/whats-stake-philippines-duterte-goes-drug-war-trial-icc"
+          }
+        },
+        {
+          "title": "日本央行12月加息预期升温",
+          "text": "前央行官员前田称日本央行12月大概率加息，明年利率或达2.25%。若兑现，日元套利交易的成本结构将进一步变化，对全球资金流与日本国债市场构成压力。",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/business/boj-likely-raise-rates-in-december-may-reach-225-next-year-maeda-says-6591256"
+          }
+        }
+      ]
+    },
+    {
+      "name": "中国",
+      "en": "China",
+      "summary": "香港首位航天员返地，西班牙变局牵动中欧关系。",
+      "items": [
+        {
+          "title": "香港首位航天员返回地球",
+          "text": "香港首位航天员黎家盈返回地球，预计需三至六个月康复。这是香港参与国家航天任务的标志性节点，后续看科研载荷成果与后续任务安排。",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/hong-kong/society/article/3376178/hong-kongs-first-astronaut-will-need-3-6-months-rehab-after-mission-source"
+          }
+        },
+        {
+          "title": "西班牙右转或使中国失去欧洲关键支持者",
+          "text": "桑切斯政府下台后，西班牙在欧盟对华关税与配额议题上的温和立场可能调整。在欧盟对华配额12月1日生效的节点上，中方失去一个南欧缓冲，报复清单与谈判节奏需重新评估。",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/china/diplomacy/article/3376216/will-china-lose-key-european-backer-spain-swings-right"
+          }
+        }
+      ]
+    },
+    {
+      "name": "全球南方",
+      "en": "Global South",
+      "summary": "巴基斯坦资金撤离迪拜，地中海移民救援压力上升。",
+      "items": [
+        {
+          "title": "美伊战争促使巴基斯坦投资者重估迪拜房产",
+          "text": "美伊冲突动摇迪拜作为巴基斯坦财富避风港的声誉，资金转向卡拉奇房地产市场。专家称“大投资者感到害怕”，区域资本流动的重构值得跟踪。",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/asia/big-investors-are-afraid-us-iran-war-prompts-pakistanis-rethink-dubai-property-bets-6587231"
+          }
+        },
+        {
+          "title": "希腊与毛里塔尼亚两日救起数千移民",
+          "text": "希腊称过去48小时从克里特岛外海救起逾千名移民，为今年最艰难时刻；毛里塔尼亚称十天内救起逾三千人。地中海与西非航线的压力同步上升。",
+          "source": {
+            "name": "中央社",
+            "url": "https://www.cna.com.tw/news/aopl/202611300006.aspx"
+          }
+        }
+      ]
+    }
+  ],
+  "personal": [
+    {
+      "title": "把“欧洲可治理性”作为本周观察变量",
+      "text": "西班牙变局与法国评级展望下调同时出现，意味着欧盟在12月1日对华配额生效前更难统一立场。建议把欧盟委员会后续期规则与中方报复清单放在同一张表上跟踪，而非分开看。"
+    },
+    {
+      "title": "油价区间上移的触发条件",
+      "text": "胡塞袭击吉达港与美伊执法对峙叠加，若周五前未出现可核查降级路径，油价回到95至100美元区间的概率上升。关注航运保险费率与绕行成本，而非仅看期货价格。"
+    },
+    {
+      "title": "AI资本开支线索的验证窗口",
+      "text": "十天内看英伟达董事会内部审计披露、Megaspeed黑名单是否扩至更多转口商、IREN交付推迟是否扩散。白宫今日淡化安全风险的表述，需与司法部是否立案对照阅读。"
+    }
+  ],
+  "threads": [
+    {
+      "name": "AI资本开支",
+      "status": "待验证",
+      "note": "十天内看英伟达董事会内部审计披露、Megaspeed黑名单是否扩至更多转口商、IREN交付推迟是否扩散。"
+    },
+    {
+      "name": "英伟达治理调查",
+      "status": "待验证",
+      "note": "看司法部是否正式立案、国会听证排期、白宫与董事会沟通记录是否被要求提交。"
+    },
+    {
+      "name": "美伊谈判",
+      "status": "升级",
+      "note": "封锁已进入执法，星链争议扩大对抗面；看周五是否给出可核查降级路径，否则油价回到95至100美元区间。"
+    },
+    {
+      "name": "关税与配额",
+      "status": "待验证",
+      "note": "美对14经济体拟征关税处公示期，欧盟对华配额12月1日生效；看中方报复清单与欧盟200天后续期规则。"
+    },
+    {
+      "name": "欧洲预算与央行换人",
+      "status": "升级",
+      "note": "标普下调法国展望叠加西班牙大选；看马克龙年底期限前是否重启磋商，以及戴柯斯就任后首次政策指引。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Will China lose a key European backer as Spain swings to the right?",
+      "outlet": "SCMP",
+      "note": "梳理西班牙政局变化对中欧关税与配额谈判的具体影响路径。",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376216/will-china-lose-key-european-backer-spain-swings-right"
+    },
+    {
+      "title": "The EU is in decline. Asia shouldn’t be celebrating",
+      "outlet": "SCMP",
+      "note": "从欧洲自我治理能力下降的角度，反思亚洲应如何定位对欧关系。",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3375989/eu-decline-asia-shouldnt-be-celebrating"
+    },
+    {
+      "title": "What’s at stake for Philippines as Duterte goes on drug war trial at ICC",
+      "outlet": "SCMP",
+      "note": "理解国际司法审判如何与菲律宾国内政治和对外立场相互塑造。",
+      "url": "https://www.scmp.com/week-asia/politics/article/3376171/whats-stake-philippines-duterte-goes-drug-war-trial-icc"
+    },
+    {
+      "title": "John Mearsheimer, Jeffrey Sachs and Zheng Yongnian on the Xi-Trump-Putin meeting",
+      "outlet": "SCMP",
+      "note": "三方学者对话，提供大国互动框架下的另一种叙事坐标。",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376170/john-mearsheimer-jeffrey-sachs-and-zheng-yongnian-xi-trump-putin-meeting"
+    }
+  ],
+  "sources": [
+    "SCMP",
+    "中央社",
+    "France 24",
+    "BBC World",
+    "Al Jazeera",
+    "CNA",
+    "NPR",
+    "Hacker News",
+    "Futurism"
+  ],
+  "sections": [
+    {
+      "no": "01",
+      "name": "宏观 · 政策",
+      "intro": "西班牙大选改写南欧政治版图，瑞典组阁同步推进。",
+      "items": [
+        {
+          "title": "西班牙右翼合计过半，桑切斯承认败选",
+          "text": "西班牙国会选举中，保守派人民党与极右翼民声党合计取得绝对多数，总理桑切斯承认败选，结束八年少数政府执政。这是佛朗哥时代以来极右翼首次可能进入政府，特朗普公开称此为“好消息”。",
+          "tag": "欧洲政治",
+          "source": {
+            "name": "中央社",
+            "url": "https://www.cna.com.tw/news/aopl/202611300007.aspx"
+          }
+        },
+        {
+          "title": "瑞典看守总理接近连任，四党少数政府成形",
+          "text": "瑞典看守总理在赢得关键支持后，向组建新的四党少数政府迈出重要一步。北欧政治碎片化延续，组阁谈判结果将影响瑞典在欧盟财政规则与移民政策上的立场。",
+          "tag": "欧洲政治",
+          "source": {
+            "name": "France 24",
+            "url": "https://www.france24.com/en/europe/20261129-sweden-outgoing-pm-kristersson-closer-to-securing-second-term-coalition-minority-government"
+          }
+        }
+      ]
+    },
+    {
+      "no": "02",
+      "name": "市场 · 资产",
+      "intro": "日本加息预期升温，地缘风险扰动资产配置。",
+      "items": [
+        {
+          "title": "日本央行12月加息预期升温，明年或达2.25%",
+          "text": "前田表示，日本央行可能在12月加息，明年利率或升至2.25%。若落地，将是日本货币政策正常化的又一关键节点，日元套利交易与全球债券收益率面临再定价。",
+          "tag": "货币政策",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/business/boj-likely-raise-rates-in-december-may-reach-225-next-year-maeda-says-6591256"
+          }
+        },
+        {
+          "title": "美伊战争阴影下，巴基斯坦投资者重估迪拜房产",
+          "text": "美伊战争动摇迪拜作为巴基斯坦财富避风港的声誉，资金转向卡拉奇楼市。地缘冲突正改变区域资本流向，海湾房地产的风险溢价与南亚资产配置逻辑同步调整。",
+          "tag": "资本流动",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/asia/big-investors-are-afraid-us-iran-war-prompts-pakistanis-rethink-dubai-property-bets-6587231"
+          }
+        }
+      ]
+    },
+    {
+      "no": "03",
+      "name": "科技 · AI",
+      "intro": "AI发现与后量子加密成为技术与安全焦点。",
+      "items": [
+        {
+          "title": "Claude与研究者发现矮行星候选体",
+          "text": "研究者称与Claude协作发现一颗矮行星候选体。AI在天文数据筛查中的辅助作用再获案例，但候选体仍需观测确认，AI发现的可验证性成为讨论焦点。",
+          "tag": "AI应用",
+          "source": {
+            "name": "Hacker News",
+            "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+          }
+        },
+        {
+          "title": "Cloudflare发布后量子加密采用雷达",
+          "text": "Cloudflare上线后量子加密采用追踪页面，展示各站点与服务的迁移进展。随着量子计算威胁预期前移，加密迁移从合规议题变为基础设施安全议题。",
+          "tag": "网络安全",
+          "source": {
+            "name": "Hacker News",
+            "url": "https://radar.cloudflare.com/post-quantum"
+          }
+        }
+      ]
+    },
+    {
+      "no": "04",
+      "name": "产业 · 半导体",
+      "intro": "英伟达安全争议被白宫淡化，芯片出口管制承压。",
+      "items": [
+        {
+          "title": "白宫淡化英伟达CEO相关安全风险",
+          "text": "特朗普首席经济顾问淡化了英伟达潜在安全疏漏导致最先进美国计算芯片外流的风险。在出口管制趋严背景下，企业治理与国家安全边界再度成为争议点。",
+          "tag": "芯片管制",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3376215/white-house-downplays-security-risk-nvidia-ceo-jensen-huangs-affair"
+          }
+        },
+        {
+          "title": "MIT密码学工作坊设专场讨论Anthropic结果",
+          "text": "MIT密码学工作坊设置“理解Anthropic结果”专题讨论，相关代码提交在社区引发高度关注。AI与密码学交叉研究的可复现性与安全影响正被学界严肃审视。",
+          "tag": "前沿研究",
+          "source": {
+            "name": "Hacker News",
+            "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
+          }
+        }
+      ]
+    },
+    {
+      "no": "05",
+      "name": "能源 · 气候",
+      "intro": "红海能源节点遇袭，气候与认知议题并行。",
+      "items": [
+        {
+          "title": "胡塞称打击吉达港与沙特天然气设施",
+          "text": "胡塞武装称对沙特红海城市吉达港及境内天然气与军事目标实施打击，称系对也门遭空袭的报复。沙特领导的联军称已打击胡塞控制的拉斯伊萨港，能源与航运节点直接受冲击。",
+          "tag": "能源安全",
+          "source": {
+            "name": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+          }
+        },
+        {
+          "title": "大气二氧化碳升高或影响认知与焦虑",
+          "text": "一项研究讨论大气二氧化碳浓度上升与人类智力、焦虑之间的关联。该议题仍具争议，但在气候政策与室内空气质量标准讨论中正获得更多关注。",
+          "tag": "气候健康",
+          "source": {
+            "name": "Hacker News",
+            "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious"
+          }
+        }
+      ]
+    },
+    {
+      "no": "06",
+      "name": "医药 · 健康",
+      "intro": "保险并购与家庭暴力应急响应成为健康议题切口。",
+      "items": [
+        {
+          "title": "日本第一生命旗下公司修订收购Challenger报价",
+          "text": "澳大利亚Challenger收到日本第一生命旗下公司修订后的收购报价，股价上涨。保险与年金资产整合延续，跨境并购成为亚太金融健康板块的活跃线索。",
+          "tag": "保险并购",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/business/australias-challenger-gets-revised-takeover-offer-japans-daiichi-life-unit-shares-rise-6591301"
+          }
+        },
+        {
+          "title": "新加坡家庭暴力应急响应12小时跟访",
+          "text": "CNA跟访新加坡家庭暴力应急响应小组官员的12小时轮班，从医院探访到紧急令，呈现一线响应机制。家庭暴力与儿童虐待的跨部门协作成为公共健康治理焦点。",
+          "tag": "公共健康",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/singapore/domestic-violence-emergency-responder-dvert-child-abuse-spousal-msf-6581426"
+          }
+        }
+      ]
+    },
+    {
+      "no": "07",
+      "name": "商业 · 公司",
+      "intro": "英国政府部门遭网攻，SpaceX否认伊朗利用星链。",
+      "items": [
+        {
+          "title": "英国支出最大政府部门确认遭网络攻击",
+          "text": "英国支出最大的政府部门确认，近日迫使其系统下线的网络事件为蓄意攻击。政府IT基础设施的暴露面与供应链安全再次成为公共部门风险管理重点。",
+          "tag": "网络安全",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/world/europe/article/3376213/uks-biggest-spending-government-department-confirms-it-was-hit-cyberattack"
+          }
+        },
+        {
+          "title": "SpaceX否认伊朗利用星链攻击美国",
+          "text": "SpaceX称《华盛顿邮报》相关报道“完全虚假”，要求撤稿。星链在冲突中的角色与出口管制争议升温，企业地缘合规与媒体事实核查同时承压。",
+          "tag": "企业争议",
+          "source": {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss"
+          }
+        }
+      ]
+    },
+    {
+      "no": "08",
+      "name": "科学 · 社会",
+      "intro": "火星模拟生态与香港首位航天员返回地球。",
+      "items": [
+        {
+          "title": "蓝细菌可适应模拟火星条件",
+          "text": "研究显示蓝细菌在模拟火星条件下生长与脂质代谢发生重塑，或为长期太空任务的生保系统提供线索。地外生存研究的生物学路径再获进展。",
+          "tag": "太空生物",
+          "source": {
+            "name": "Hacker News",
+            "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/"
+          }
+        },
+        {
+          "title": "香港首位航天员返回地球，需3至6个月康复",
+          "text": "香港首位航天员黎家盈返回地球，消息称其需3至6个月康复后方能返港。商业与国家级航天任务并行，航天员健康监测与康复流程受到公众关注。",
+          "tag": "航天",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/hong-kong/society/article/3376178/hong-kongs-first-astronaut-will-need-3-6-months-rehab-after-mission-source"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "title": "西班牙右转，南欧温和轴心松动",
+      "text": "西班牙人民党与极右翼民声党合计取得绝对多数，桑切斯承认败选，结束八年少数政府。这是佛朗哥时代以来极右翼首次可能入阁，特朗普称其为“好消息”。",
+      "why": "马德里在对华关税、对乌援助与财政规则上的立场可能转向，削弱欧盟内部南欧温和轴心。对华而言，失去一个关键欧洲支持者，中欧关系中的缓冲带收窄，需重新评估南欧外交布局。"
+    },
+    {
+      "title": "胡塞打击吉达港与沙特气田，红海风险再抬升",
+      "text": "胡塞称对吉达港及沙特境内天然气与军事目标实施打击，报复也门遭空袭；沙特领导的联军称已打击胡塞控制的拉斯伊萨港。袭击直接触及能源与航运节点。",
+      "why": "与美伊执法对峙叠加，油价对供应中断的敏感度上升。红海航运保险费与绕行成本将传导至全球供应链，能源进口国与航运企业需为持续扰动定价，短期油价风险溢价难消。"
+    },
+    {
+      "title": "以色列批准稳定部队先遣队进入加沙",
+      "text": "以色列内阁批准国际稳定部队先遣队进入加沙，任务目标为解除哈马斯武装。停火框架从纸面走向执行，但先遣队规模、授权与交火规则均未明确。",
+      "why": "“解除武装”与哈马斯立场存在根本冲突，执行阶段的摩擦将决定停火能否维持。若先遣队遇袭或交火规则模糊，停火可能迅速逆转，进而影响地区能源与航运风险定价。"
+    }
+  ],
+  "analysis": [
+    {
+      "kicker": "深度 01 · 政治与资产",
+      "title": "马德里右转：南欧温和轴心松动，资产先重定价政治风险",
+      "thesis": "西班牙政权更迭本身不改变欧元区基本面，但它把“南欧温和轴心”从默认假设变成需要定价的变量，政治风险溢价将先于政策落地反映在利差与板块轮动上。",
+      "body": [
+        "西班牙国会选举后，人民党与民声党合计取得绝对多数，桑切斯承认败选，结束八年少数政府执政。这是佛朗哥时代以来极右翼首次接近入阁，特朗普公开称此为“好消息”。对市场而言，关键不是马德里换人，而是欧盟内部一个稳定投票行为体可能改变立场：在对华关税、对乌援助与财政规则上，西班牙此前属于南欧温和一翼。",
+        "机制上，资产定价先动的是“预期政策函数”而非实际立法。新政府组阁需要时间，民声党入阁的权限范围、财政部长人选、对欧盟预算案的投票取向都未确定。投资者会把不确定性折算成西班牙主权债相对德债的利差走阔压力，以及银行、公用事业与受欧盟补贴影响较大的板块的折价。",
+        "第二个传导渠道是欧盟层面的谈判权重。西班牙若从温和轴心转向更强调主权让渡限制，欧盟对华关税表决、对乌援助的财政分摊、以及财政规则执行松紧都会多一个变量。这不意味着政策立即反转，而是边际上提高了南欧国家集体议价的不确定性，影响的是中长期资本开支与供应链布局的折现率。",
+        "第三个渠道是政治外溢。极右翼进入政府会改变移民、能源许可与监管节奏的预期，进而影响劳动力供给与项目审批周期。对资产而言，这类变化慢，但一旦形成趋势，会体现在风险溢价的持续性上，而不是一次性跳变。",
+        "推论是：短期看利差与板块轮动，中期看组阁协议文本与欧盟投票记录。若民声党只拿到象征性席位，溢价会回落；若掌握财政或欧盟事务实权，南欧资产的风险定价需要系统性上调。"
+      ],
+      "counter": "反方观点认为，西班牙经济增速在欧元区靠前，旅游与服务业韧性足以抵消政治噪音，且人民党主流派会约束极右翼的实际政策空间，利差走阔可能只是短期情绪，不构成趋势性重定价。",
+      "watch": [
+        "组阁协议中民声党获得的部门与权限",
+        "西班牙主权债相对德债利差与银行股表现",
+        "欧盟对华关税与对乌援助表决中西班牙的投票取向"
+      ]
+    },
+    {
+      "kicker": "深度 02 · 科技与资本",
+      "title": "红海与吉达港遇袭：供应链风险如何改写科技资本的回报假设",
+      "thesis": "胡塞对吉达港与沙特天然气设施的打击，表面是能源与航运事件，实质是把“地缘摩擦成本”重新塞回科技与制造业的资本开支模型，抬高了全球交付网络的风险折现率。",
+      "body": [
+        "胡塞武装称对沙特红海城市吉达港以及沙特境内天然气与军事目标实施打击，称系对也门遭空袭的报复；沙特领导的联军称已打击胡塞控制的拉斯伊萨港。袭击直接触及能源与航运节点，与美伊执法对峙叠加，使油价对供应中断的敏感度上升。对科技资本而言，这不是遥远的新闻，而是交付周期与库存策略的输入变量。",
+        "机制上，红海航线承载亚欧之间的集装箱与部分高价值零部件运输。当航运公司为规避风险选择绕行好望角，运输时间拉长、运费与保险成本上升，直接改变半导体设备、服务器、消费电子的到岸成本与库存周转。资本开支的回报测算里，物流与保险原本是低权重项，现在权重上升。",
+        "第二个机制是能源价格对数据中心与晶圆厂运营成本的传导。沙特天然气设施受袭会推高区域气价与全球LNG现货的边际定价，欧洲与亚洲的电价敏感度随之上升。AI算力扩张的资本开支很大一部分是电力长约，电价预期上移会压低项目的内部收益率，尤其影响高耗能的训练集群选址。",
+        "第三个机制是风险溢价向融资端传导。地缘不确定性上升时，高估值、长久期的科技资产对折现率更敏感。若航运与能源风险持续，债券收益率与信用利差可能同步走阔，压缩依靠低成本融资扩张的平台的估值空间，资本开支节奏会从“抢算力”转向“看现金流”。",
+        "推论是：短期看运费与保险费率，中期看绕行是否常态化，长期看能源长约与数据中心选址是否重构。科技资本不会因一次袭击转向，但会把地缘摩擦写进折现率，回报假设从此多一项。"
+      ],
+      "counter": "反方观点认为，红海扰动已持续多时，航运绕行与库存缓冲已被市场消化，且科技企业多以长约锁定能源与运力，短期袭击对资本开支决策的影响有限，不足以改变AI投资的长期节奏。",
+      "watch": [
+        "红海航线运费与战争险费率变化",
+        "欧洲与亚洲电价及LNG现货价格",
+        "主要云厂商数据中心电力长约与选址公告"
+      ]
+    },
+    {
+      "kicker": "深度 03 · 宏观与能源",
+      "title": "吉达港遇袭与加沙先遣队：油价敏感度上升，央行多一层供给约束",
+      "thesis": "红海与加沙两条线同时进入执行与报复阶段，把能源供给风险重新推回通胀方程，央行在需求端之外多了一层供给约束，降息路径对油价的敏感度上升。",
+      "body": [
+        "胡塞武装称打击吉达港与沙特境内天然气与军事目标，沙特联军称已打击拉斯伊萨港；同时以色列内阁批准国际稳定部队先遣队进入加沙，任务目标为解除哈马斯武装。两条线一条触及能源与航运节点，一条把停火从纸面推向执行，宏观含义都指向同一件事：供给端的不确定性重新变得重要。",
+        "机制上，油价对供应中断的敏感度取决于闲置产能与库存缓冲。当前OPEC+闲置产能提供一定缓冲，但红海航运风险与沙特设施受袭叠加，会抬高风险溢价而非立即改变供需平衡。对通胀而言，这意味着能源分项的下行斜率变缓，核心通胀回落更依赖服务与工资，而不是油价帮忙。",
+        "第二个机制是央行的反应函数。若油价因供给冲击上行，央行面临“通胀更高、增长更弱”的组合，降息会更谨慎。市场此前定价的宽松路径建立在能源拖累消退的假设上，一旦这一假设动摇，短端利率与通胀预期会重新定价，财政的利息成本也随之上升。",
+        "第三个机制是财政。欧洲防务与对乌援助支出上升，叠加能源补贴若重启，赤字压力加大；西班牙右转又给欧盟财政规则执行添变量。供给冲击下的财政扩张会推高期限溢价，使长端利率对油价更敏感，形成“油价—通胀预期—期限溢价”的反馈。",
+        "推论是：短期看油价风险溢价与航运保险费率，中期看央行是否下调宽松节奏，长期看财政赤字与能源补贴是否重新扩张。停火执行阶段的摩擦，将决定这条链条是短暂扰动还是持续约束。"
+      ],
+      "counter": "反方观点认为，全球原油库存与OPEC+闲置产能足以吸收短期扰动，油价冲高后往往回落，央行更关注核心通胀而非能源分项，供给冲击对降息路径的实际影响可能被高估。",
+      "watch": [
+        "布伦特原油风险溢价与OPEC+闲置产能表态",
+        "主要央行对能源分项的表态与降息定价",
+        "加沙先遣队规模、授权与交火规则"
+      ]
+    }
+  ],
+  "date": "2026-11-30",
+  "issue": 27,
+  "edition": "晨刊",
+  "generated_at": "2026-11-30T08:10:28+08:00",
+  "weekday": "星期一",
+  "tagline": "一个人读的全球情报简报",
+  "numbers": {
+    "rows": [],
+    "note": ""
+  },
+  "calendar": [],
+  "ticker": []
+}
