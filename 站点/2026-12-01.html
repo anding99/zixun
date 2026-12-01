@@ -1,0 +1,967 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>资讯 · 2026-12-01 · 第028期</title>
+<meta name="description" content="今天最该记住的一件事：AI资本开支的叙事正从“算力扩张”转向“治理与供应链摩擦定价”。英伟达CEO黄仁勋的国会访谈将宣誓进行，SpaceX被移出“金穹”软件合同、转用Bloom燃料电池为得州AI数据中心供电，同时英伟达宣布在以色列建AI工厂——三件事共同指向同一机制：AI基础设施的资本支出越来越受制">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="资讯 · 2026-12-01 · 第028期">
+<meta property="og:description" content="今天最该记住的一件事：AI资本开支的叙事正从“算力扩张”转向“治理与供应链摩擦定价”。英伟达CEO黄仁勋的国会访谈将宣誓进行，SpaceX被移出“金穹”软件合同、转用Bloom燃料电池为得州AI数据中心供电，同时英伟达宣布在以色列建AI工厂——三件事共同指向同一机制：AI基础设施的资本支出越来越受制">
+<meta property="og:type" content="article">
+<link rel="alternate" type="application/atom+xml" title="资讯 · 每日更新" href="feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23a8382a'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%23f7f3ea' font-family='serif'%3E%E8%AE%AF%3C/text%3E%3C/svg%3E">
+<style>
+/* ============================================================
+   资讯 · 个人情报台
+   手工排版的编辑部风格：纸色、墨色、朱红。
+   ============================================================ */
+
+:root {
+  --paper: #f7f3ea;
+  --paper-2: #fbf8f1;
+  --ink: #16171b;
+  --ink-2: #3c3a34;
+  --muted: #726c5e;
+  --rule: #ddd4c1;
+  --rule-strong: #c3b79d;
+  --accent: #a8382a;
+  --accent-soft: #f0e2d9;
+  --blue: #23486a;
+  --gold: #8d6f36;
+  --up: #b3352a;
+  --down: #1f6b4a;
+  --shadow: 0 1px 0 rgba(0,0,0,.04), 0 12px 32px -24px rgba(30,25,15,.45);
+  --serif: "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", Georgia, serif;
+  --sans: "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", system-ui, -apple-system, sans-serif;
+  --mono: "Cascadia Mono", "Consolas", "SFMono-Regular", monospace;
+  --max: 1180px;
+}
+
+html[data-theme="dark"] {
+  --paper: #111216;
+  --paper-2: #17181d;
+  --ink: #ece5d6;
+  --ink-2: #c8c1b1;
+  --muted: #928b7b;
+  --rule: #2a2b31;
+  --rule-strong: #3b3c44;
+  --accent: #d9705f;
+  --accent-soft: #2a1f1c;
+  --blue: #8fb3d1;
+  --gold: #c2a163;
+  --up: #e0705f;
+  --down: #59b389;
+  --shadow: 0 1px 0 rgba(255,255,255,.03), 0 18px 40px -28px rgba(0,0,0,.9);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.8;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body::before {
+  content: "";
+  position: fixed; inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: .5;
+  background:
+    radial-gradient(1200px 500px at 15% -10%, rgba(168,56,42,.05), transparent 70%),
+    radial-gradient(900px 400px at 90% 0%, rgba(35,72,106,.05), transparent 70%);
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--accent); }
+
+::selection { background: var(--accent); color: #fff; }
+
+.progress {
+  position: fixed; top: 0; left: 0; height: 2px; width: 0;
+  background: var(--accent); z-index: 100;
+  transition: width .12s linear;
+}
+
+/* ---------------- 顶栏 ---------------- */
+
+.topbar {
+  position: sticky; top: 0; z-index: 40;
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter: blur(10px) saturate(1.1);
+  border-bottom: 1px solid var(--rule);
+}
+
+.topbar-in {
+  max-width: var(--max); margin: 0 auto; padding: 9px 24px;
+  display: flex; align-items: center; gap: 18px;
+  font-size: 12.5px; letter-spacing: .04em; color: var(--muted);
+}
+
+.brand {
+  font-family: var(--serif); font-size: 15px; letter-spacing: .28em;
+  color: var(--ink); font-weight: 700;
+}
+
+.brand i { color: var(--accent); font-style: normal; }
+
+.topbar .spacer { flex: 1; }
+
+.topbar a { padding: 4px 2px; border-bottom: 1px solid transparent; }
+.topbar a:hover { border-bottom-color: var(--accent); color: var(--ink); }
+
+.icon-btn {
+  border: 1px solid var(--rule); background: transparent; color: var(--ink-2);
+  width: 30px; height: 26px; border-radius: 2px; cursor: pointer;
+  font-size: 13px; display: inline-flex; align-items: center; justify-content: center;
+  font-family: var(--sans);
+}
+.icon-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ---------------- 报头 ---------------- */
+
+.masthead {
+  max-width: var(--max); margin: 0 auto; padding: 34px 24px 18px;
+  position: relative; z-index: 1;
+}
+
+.masthead .eyebrow {
+  display: flex; align-items: center; gap: 12px;
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .22em;
+  color: var(--muted); text-transform: uppercase;
+}
+
+.masthead .eyebrow .line { flex: 1; height: 1px; background: var(--rule); }
+
+.masthead h1 {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(46px, 8vw, 88px);
+  line-height: 1.02;
+  letter-spacing: .04em;
+  margin: 12px 0 0;
+}
+
+.masthead h1 small {
+  display: block;
+  font-family: var(--sans);
+  font-size: 13px; font-weight: 400; letter-spacing: .38em;
+  color: var(--muted); margin-top: 12px;
+}
+
+.masthead-meta {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 22px;
+  margin-top: 18px; padding-top: 14px; border-top: 2px solid var(--ink);
+  font-size: 13px; color: var(--ink-2);
+}
+
+.masthead-meta .date { font-family: var(--serif); font-size: 20px; font-weight: 700; letter-spacing: .06em; }
+.masthead-meta .issue { color: var(--accent); font-family: var(--mono); letter-spacing: .1em; }
+.masthead-meta .tagline { margin-left: auto; color: var(--muted); letter-spacing: .12em; font-size: 12px; }
+
+/* ---------------- 行情带 ---------------- */
+
+.ticker-wrap {
+  border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+  background: var(--paper-2);
+  overflow: hidden;
+}
+
+.ticker {
+  max-width: var(--max); margin: 0 auto; padding: 8px 24px;
+  display: flex; gap: 26px; overflow-x: auto; scrollbar-width: none;
+  white-space: nowrap;
+}
+.ticker::-webkit-scrollbar { display: none; }
+
+@media (min-width: 1100px) {
+  .ticker { flex-wrap: wrap; row-gap: 5px; overflow: visible; padding-top: 9px; padding-bottom: 9px; }
+}
+
+.tick { display: inline-flex; align-items: baseline; gap: 7px; font-size: 12.5px; }
+.tick .t-label { color: var(--muted); letter-spacing: .06em; }
+.tick .t-val { font-family: var(--mono); font-size: 12px; color: var(--ink-2); }
+.tick .t-chg { font-family: var(--mono); font-weight: 700; }
+.tick .up { color: var(--up); }
+.tick .down { color: var(--down); }
+
+/* ---------------- 导语 ---------------- */
+
+.lede {
+  max-width: 860px; margin: 0 auto; padding: 46px 24px 8px;
+  position: relative;
+}
+
+.lede p {
+  font-family: var(--serif);
+  font-size: clamp(21px, 2.6vw, 27px);
+  line-height: 1.85;
+  letter-spacing: .01em;
+  margin: 0;
+  text-align: justify;
+}
+
+.lede p::first-letter { font-size: 1.05em; color: var(--accent); }
+
+.lede .note {
+  margin-top: 22px; padding-left: 14px; border-left: 2px solid var(--accent);
+  font-family: var(--sans); font-size: 13.5px; line-height: 1.9; color: var(--muted);
+  text-align: left;
+}
+
+/* ---------------- 头条 ---------------- */
+
+.hero {
+  max-width: var(--max); margin: 34px auto 0; padding: 0 24px;
+  display: grid; grid-template-columns: 1.35fr .85fr; gap: 0;
+  border-top: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.hero-main { padding: 26px 34px 30px 0; border-right: 1px solid var(--rule); }
+.hero-side { padding: 26px 0 30px 34px; display: flex; flex-direction: column; gap: 26px; }
+
+.kicker {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .2em;
+  color: var(--accent); text-transform: uppercase;
+}
+.kicker::before { content: ""; width: 22px; height: 1px; background: var(--accent); }
+
+.hero-main h2 {
+  font-family: var(--serif); font-weight: 900;
+  font-size: clamp(28px, 3.6vw, 40px); line-height: 1.32;
+  letter-spacing: .01em; margin: 12px 0 16px;
+}
+
+.hero-main .dek {
+  font-size: 16px; color: var(--ink-2); line-height: 1.95; margin: 0 0 18px;
+}
+
+.hero-main ul { margin: 0 0 18px; padding: 0; list-style: none; }
+.hero-main li {
+  position: relative; padding-left: 20px; margin-bottom: 10px;
+  font-size: 14.5px; color: var(--ink-2); line-height: 1.85;
+}
+.hero-main li::before {
+  content: "—"; position: absolute; left: 0; color: var(--accent);
+}
+
+.hero-side .item { padding-bottom: 20px; border-bottom: 1px dashed var(--rule); }
+.hero-side .item:last-child { border-bottom: none; padding-bottom: 0; }
+
+.hero-side h3 {
+  font-family: var(--serif); font-size: 21px; line-height: 1.5;
+  margin: 8px 0 8px; font-weight: 700;
+}
+.hero-side p { margin: 0; font-size: 13.8px; color: var(--ink-2); line-height: 1.85; }
+
+.src {
+  display: inline-block; margin-top: 10px;
+  font-size: 11.5px; color: var(--muted); letter-spacing: .03em;
+}
+.src:hover { color: var(--accent); }
+
+/* ---------------- 区块导航 ---------------- */
+
+.nav {
+  position: sticky; top: 45px; z-index: 30;
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--rule);
+}
+
+.nav-in {
+  max-width: var(--max); margin: 0 auto; padding: 0 24px;
+  display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none;
+}
+.nav-in::-webkit-scrollbar { display: none; }
+
+.nav a {
+  flex: none; padding: 11px 12px 9px; font-size: 12.8px; color: var(--muted);
+  border-bottom: 2px solid transparent; letter-spacing: .03em;
+}
+.nav a:hover { color: var(--ink); }
+.nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+/* ---------------- 通用区块 ---------------- */
+
+.block { max-width: var(--max); margin: 0 auto; padding: 52px 24px 0; scroll-margin-top: 100px; }
+
+.block-head {
+  display: flex; align-items: flex-end; gap: 16px;
+  padding-bottom: 12px; border-bottom: 1px solid var(--ink);
+  margin-bottom: 24px;
+}
+.block-head .no {
+  font-family: var(--mono); font-size: 11px; color: var(--accent);
+  letter-spacing: .18em; padding-bottom: 3px;
+}
+.block-head h2 {
+  font-family: var(--serif); font-size: 27px; margin: 0; font-weight: 900;
+  letter-spacing: .06em;
+}
+.block-head .intro {
+  margin-left: auto; max-width: 430px; text-align: right;
+  font-size: 12.5px; color: var(--muted); line-height: 1.7;
+}
+
+/* 全球扫描 */
+
+.regions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+
+.region {
+  background: var(--paper); padding: 22px 22px 18px;
+  display: flex; flex-direction: column; gap: 14px;
+}
+.region:hover { background: var(--paper-2); }
+
+.region header { display: flex; align-items: baseline; gap: 10px; }
+.region h3 { font-family: var(--serif); font-size: 20px; margin: 0; letter-spacing: .08em; }
+.region .en { font-family: var(--mono); font-size: 9.5px; letter-spacing: .16em; color: var(--muted); text-transform: uppercase; }
+.region .r-sum { font-size: 12.5px; color: var(--muted); line-height: 1.7; margin: 0; padding-bottom: 10px; border-bottom: 1px dashed var(--rule); }
+
+.region .ritem { padding-top: 2px; }
+.region .ritem h4 { font-size: 14.5px; margin: 0 0 3px; line-height: 1.6; font-weight: 700; }
+.region .ritem p { margin: 0; font-size: 12.8px; color: var(--ink-2); line-height: 1.75; }
+
+/* 板块条目 */
+
+.items { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+
+.entry {
+  background: var(--paper); padding: 20px 22px 18px;
+  display: flex; flex-direction: column;
+}
+.entry:hover { background: var(--paper-2); }
+
+/* 条目数为奇数时，最后一条横跨两栏，避免留下空白格 */
+.items > .entry:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.items > .entry:last-child:nth-child(odd) p { max-width: 78ch; }
+
+.entry h3 {
+  font-family: var(--serif); font-size: 18.5px; line-height: 1.55;
+  margin: 0 0 7px; font-weight: 700; letter-spacing: .01em;
+}
+.entry h3 a:hover { color: var(--accent); }
+.entry p { margin: 0 0 10px; font-size: 13.6px; line-height: 1.85; color: var(--ink-2); }
+
+.entry .meta { margin-top: auto; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+.tag {
+  font-size: 10.5px; letter-spacing: .06em; padding: 2px 7px;
+  border: 1px solid var(--rule-strong); color: var(--muted); border-radius: 2px;
+  white-space: nowrap;
+}
+
+/* ---------------- 深度 ---------------- */
+
+.deep { background: var(--ink); color: #efe9da; margin-top: 56px; padding: 0 0 10px; }
+
+html[data-theme="dark"] .deep { background: #07080a; }
+
+.deep .block-head { border-bottom-color: rgba(239,233,218,.28); margin-bottom: 0; max-width: var(--max); margin: 0 auto; padding: 44px 24px 14px; }
+.deep .block-head h2 { color: #f4efe2; }
+.deep .block-head .no { color: #d9705f; }
+.deep .block-head .intro { color: rgba(239,233,218,.55); }
+
+.analysis {
+  max-width: 860px; margin: 0 auto; padding: 44px 24px 46px;
+  border-bottom: 1px solid rgba(239,233,218,.14);
+}
+.analysis:last-of-type { border-bottom: none; }
+
+.analysis .kicker { color: #d9705f; }
+.analysis .kicker::before { background: #d9705f; }
+
+.analysis h3 {
+  font-family: var(--serif); font-weight: 900;
+  font-size: clamp(26px, 3.4vw, 38px); line-height: 1.35;
+  margin: 14px 0 18px; color: #f6f1e4; letter-spacing: .01em;
+}
+
+.analysis .thesis {
+  font-family: var(--serif); font-size: 19px; line-height: 1.9;
+  color: #e4dcc8; padding: 14px 0 14px 18px;
+  border-left: 2px solid #d9705f; margin: 0 0 22px;
+  text-align: justify;
+}
+
+.analysis .body p {
+  font-family: var(--serif);
+  font-size: 17px; line-height: 2.05; color: rgba(239,233,218,.88);
+  margin: 0 0 18px; text-align: justify; letter-spacing: .01em;
+}
+
+.analysis .body p:first-child::first-letter {
+  float: left; font-size: 3.1em; line-height: .95; padding: 6px 10px 0 0;
+  color: #d9705f; font-family: var(--serif); font-weight: 700;
+}
+
+.analysis .counter {
+  border: 1px solid rgba(239,233,218,.22); padding: 16px 18px;
+  margin: 26px 0 18px; font-size: 13.8px; line-height: 1.9;
+  color: rgba(239,233,218,.72); background: rgba(255,255,255,.03);
+}
+.analysis .counter b { color: #d9705f; font-weight: 700; letter-spacing: .04em; }
+
+.analysis .watch { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.analysis .watch li {
+  font-size: 12.8px; color: rgba(239,233,218,.7); padding-left: 18px; position: relative; line-height: 1.7;
+}
+.analysis .watch li::before {
+  content: "○"; position: absolute; left: 0; color: #d9705f; font-size: 9px; top: 3px;
+}
+.analysis .watch-label {
+  font-family: var(--mono); font-size: 10px; letter-spacing: .2em;
+  color: rgba(239,233,218,.45); margin: 0 0 10px; text-transform: uppercase;
+}
+
+/* ---------------- 数据与日历 ---------------- */
+
+.panel-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: start; }
+
+table.data { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+table.data th {
+  text-align: left; font-weight: 400; font-size: 10.5px; letter-spacing: .16em;
+  color: var(--muted); padding: 0 0 8px; border-bottom: 1px solid var(--ink); text-transform: uppercase;
+}
+table.data td { padding: 9px 0; border-bottom: 1px solid var(--rule); }
+table.data td.num { font-family: var(--mono); text-align: right; font-size: 12.5px; }
+table.data td.chg { font-family: var(--mono); text-align: right; font-weight: 700; font-size: 12.5px; }
+table.data tr:hover td { background: var(--paper-2); }
+.up { color: var(--up); }
+.down { color: var(--down); }
+
+.data-note { font-size: 11.5px; color: var(--muted); margin-top: 12px; line-height: 1.7; }
+
+.mini-head {
+  margin: 0 0 2px; padding: 0 0 8px; border-bottom: 1px solid var(--ink);
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .16em;
+  color: var(--muted); text-transform: uppercase;
+}
+
+.cal { list-style: none; margin: 0; padding: 0; }
+.cal li {
+  display: grid; grid-template-columns: 62px 1fr; gap: 12px;
+  padding: 10px 0; border-bottom: 1px dashed var(--rule); font-size: 13.2px;
+}
+.cal time { font-family: var(--mono); font-size: 11.5px; color: var(--accent); padding-top: 2px; }
+.cal span { color: var(--ink-2); line-height: 1.7; }
+
+/* ---------------- 延伸阅读 ---------------- */
+
+.reading { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.read {
+  border: 1px solid var(--rule); padding: 16px 18px; background: var(--paper-2);
+  display: flex; flex-direction: column; gap: 5px;
+}
+.read:hover { border-color: var(--accent); }
+.read .r-out { font-family: var(--mono); font-size: 10px; letter-spacing: .14em; color: var(--accent); text-transform: uppercase; }
+.read h3 { font-family: var(--serif); font-size: 17px; margin: 2px 0; line-height: 1.5; }
+.read p { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.7; }
+
+/* ---------------- 页脚 ---------------- */
+
+.footer {
+  margin-top: 60px; border-top: 1px solid var(--ink);
+  background: var(--paper-2);
+}
+.footer-in {
+  max-width: var(--max); margin: 0 auto; padding: 30px 24px 40px;
+  display: grid; grid-template-columns: 1.1fr 1fr; gap: 30px;
+  font-size: 12.5px; color: var(--muted);
+}
+.footer h4 {
+  font-family: var(--mono); font-size: 10px; letter-spacing: .2em;
+  color: var(--ink-2); margin: 0 0 10px; text-transform: uppercase;
+}
+.footer .srcs { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.footer .srcs span { color: var(--muted); }
+.footer .fine { line-height: 1.9; }
+.footer a { color: var(--ink-2); border-bottom: 1px solid var(--rule-strong); }
+
+.pager {
+  max-width: var(--max); margin: 0 auto; padding: 0 24px 10px;
+  display: flex; justify-content: space-between; font-size: 12.5px; color: var(--muted);
+}
+
+/* ---------------- 往期 ---------------- */
+
+.archive { max-width: var(--max); margin: 0 auto; padding: 20px 24px 60px; }
+.arch-item {
+  display: grid; grid-template-columns: 132px 1fr auto; gap: 22px; align-items: baseline;
+  padding: 22px 0; border-bottom: 1px solid var(--rule);
+}
+.arch-item:hover { border-bottom-color: var(--accent); }
+.arch-date { font-family: var(--mono); font-size: 12px; color: var(--muted); letter-spacing: .06em; }
+.arch-item h3 { font-family: var(--serif); font-size: 20px; margin: 0 0 6px; line-height: 1.5; }
+.arch-item p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.75; }
+.arch-no { font-family: var(--mono); font-size: 11px; color: var(--accent); }
+
+.empty { padding: 80px 24px; text-align: center; color: var(--muted); font-family: var(--serif); }
+
+/* ---------------- 速览 ---------------- */
+
+.brief { max-width: var(--max); margin: 0 auto; padding: 30px 24px 0; }
+
+.brief-label {
+  margin: 0 0 12px; font-family: var(--mono); font-size: 10px;
+  letter-spacing: .2em; color: var(--accent); text-transform: uppercase;
+}
+
+.brief-list {
+  columns: 2; column-gap: 42px; margin: 0; padding: 14px 0 0;
+  list-style: none; border-top: 1px solid var(--ink);
+}
+
+.brief-list li {
+  break-inside: avoid; display: grid; grid-template-columns: 26px 1fr; gap: 8px;
+  margin-bottom: 12px; font-size: 13.8px; line-height: 1.8; color: var(--ink-2);
+}
+.brief-list b { font-family: var(--mono); font-size: 10.5px; color: var(--accent); padding-top: 4px; }
+
+/* ---------------- 信号 / 与你 / 线索 ---------------- */
+
+.signals {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+  background: var(--rule); border: 1px solid var(--rule);
+}
+
+.signal { background: var(--paper); padding: 22px 22px 18px; }
+.signal:hover { background: var(--paper-2); }
+.signal .idx { font-family: var(--serif); font-size: 44px; line-height: .9; color: var(--accent); opacity: .22; }
+.signal h3 { font-family: var(--serif); font-size: 19px; line-height: 1.5; margin: 8px 0; font-weight: 700; }
+.signal p { margin: 0; font-size: 13.4px; line-height: 1.85; color: var(--ink-2); }
+.signal .why { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--rule); font-size: 12.6px; color: var(--muted); }
+.signal .why b { color: var(--accent); font-weight: 600; letter-spacing: .06em; }
+
+.personal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.pcard { border: 1px solid var(--rule); background: var(--paper-2); padding: 18px 20px; }
+.pcard h3 { font-family: var(--serif); font-size: 18px; margin: 0 0 8px; }
+.pcard p { margin: 0; font-size: 13.4px; line-height: 1.85; color: var(--ink-2); }
+
+table.threads td { vertical-align: top; padding: 11px 0; font-size: 13.4px; }
+table.threads .note-cell { color: var(--ink-2); line-height: 1.75; }
+
+.chip {
+  display: inline-block; font-size: 10.5px; padding: 1px 6px;
+  border: 1px solid currentColor; border-radius: 2px; letter-spacing: .05em; white-space: nowrap;
+}
+.chip.new { color: var(--accent); }
+.chip.up { color: var(--up); }
+.chip.watch { color: var(--gold); }
+.chip.dead { color: var(--muted); }
+
+/* ---------------- 响应式 ---------------- */
+
+@media (max-width: 1000px) {
+  .regions { grid-template-columns: repeat(2, 1fr); }
+  .signals { grid-template-columns: 1fr; }
+  .hero { grid-template-columns: 1fr; }
+  .hero-main { border-right: none; border-bottom: 1px solid var(--rule); padding: 24px 0 26px; }
+  .hero-side { padding: 24px 0 26px; }
+  .panel-grid { grid-template-columns: 1fr; gap: 34px; }
+}
+
+@media (max-width: 720px) {
+  body { font-size: 15.5px; }
+  .topbar-in, .masthead, .block, .lede, .hero, .nav-in, .footer-in, .pager, .archive { padding-left: 18px; padding-right: 18px; }
+  .masthead { padding-top: 24px; }
+  .masthead h1 { font-size: 44px; }
+  .masthead-meta .tagline { margin-left: 0; width: 100%; }
+  .regions { grid-template-columns: 1fr; }
+  .items { grid-template-columns: 1fr; }
+  .reading { grid-template-columns: 1fr; }
+  .brief-list { columns: 1; }
+  .personal { grid-template-columns: 1fr; }
+  .block { padding-top: 38px; }
+  .block-head { flex-wrap: wrap; }
+  .block-head .intro { text-align: left; margin-left: 0; max-width: none; }
+  .analysis { padding-top: 34px; padding-bottom: 36px; }
+  .analysis .body p { font-size: 16px; }
+  .footer-in { grid-template-columns: 1fr; }
+  .arch-item { grid-template-columns: 1fr; gap: 6px; }
+  .lede { padding-top: 30px; }
+}
+
+@media print {
+  .topbar, .nav, .progress, .ticker-wrap, .pager { display: none; }
+  body { background: #fff; color: #000; }
+  .deep { background: #fff; color: #000; }
+  .analysis .body p, .analysis h3, .analysis .thesis { color: #000; }
+}
+
+</style>
+</head>
+<body data-prev="2026-11-30.html" data-next="">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand">资<i>·</i>讯</span>
+    <span>2026-12-01</span>
+    <span class="spacer"></span>
+    <a href="2026-11-30.html" title="上一期">← 上一期</a>
+    <span></span>
+    <a href="archive.html">往期</a>
+    <a href="feed.xml" title="订阅">RSS</a>
+    <button class="icon-btn" id="copy-btn" title="复制本页链接">⧉</button>
+    <button class="icon-btn" id="theme-btn" title="切换深浅色" aria-label="切换深浅色">☾</button>
+  </div>
+</header>
+<div class="masthead">
+  <div class="eyebrow"><span>PERSONAL INTELLIGENCE</span><span class="line"></span><span>晨刊</span></div>
+  <h1>资讯<small>每 日 全 球 情 报 简 报</small></h1>
+  <div class="masthead-meta">
+    <span class="date">2026-12-01　星期二</span>
+    <span class="issue">第 028 期</span>
+    <span>约 16 分钟</span>
+    <span class="tagline">一个人读的全球情报简报</span>
+  </div>
+</div>
+<section class="lede">
+  <p>今天最该记住的一件事：AI资本开支的叙事正从“算力扩张”转向“治理与供应链摩擦定价”。英伟达CEO黄仁勋的国会访谈将宣誓进行，SpaceX被移出“金穹”软件合同、转用Bloom燃料电池为得州AI数据中心供电，同时英伟达宣布在以色列建AI工厂——三件事共同指向同一机制：AI基础设施的资本支出越来越受制于政治审查、能源约束与盟友产能配置，而非单纯芯片供给。市场仍在交易“AI股反弹”，但定价锚已从订单转向合规与交付风险。</p>
+  <p class="note">今日线索多线交叉：英伟达治理从调查传闻进入宣誓作证程序，属“升级”；关税与配额进入执行日，欧盟对华配额12月1日生效，中方报复清单未明；美伊封锁进入执法而星链争议扩大。三条主线共同抬高“政治风险溢价”。</p>
+</section>
+<section class="brief" id="brief">
+  <p class="brief-label">三分钟速览 · In Brief</p>
+  <ol class="brief-list"><li><b>01</b><span>黄仁勋国会访谈将宣誓进行，英伟达治理调查从传闻进入正式作证程序。</span></li><li><b>02</b><span>欧盟对华配额12月1日生效，中方报复清单未公布，200天后续期规则待明确。</span></li><li><b>03</b><span>美政府警告中国经商环境显著恶化，指北京新规扩大对外企活动权限。</span></li><li><b>04</b><span>中国新出口规则或阻断美国获取机器人硬件，特斯拉等仍依赖中国供应链。</span></li><li><b>05</b><span>西班牙大选后PP与Vox组阁谈判启动，移民 repatriation 方案或成摩擦点。</span></li></ol>
+</section>
+<section class="hero"><div class="hero-main">
+    <span class="kicker">头条</span>
+    <h2>英伟达治理调查进入宣誓作证阶段</h2>
+    <p class="dek">黄仁勋的国会访谈将宣誓进行，意味着英伟达治理调查从媒体传闻进入可追责的正式程序。此前线索关注司法部是否立案、国会听证排期与白宫沟通记录是否被要求提交；宣誓访谈是听证前置动作，回答不实将产生独立法律责任。对市场而言，治理风险从“尾部”转为“可定价事件”，AI资本开支的合规成本开始进入估值。</p>
+    <ul><li>宣誓访谈使证词具备法律后果，调查从传闻升级为程序性风险。</li><li>下一步看司法部是否正式立案、国会听证排期是否公布。</li><li>白宫与董事会沟通记录是否被要求提交，是判断政治介入深度的关键。</li></ul>
+    <div class="meta"><span class="tag">升级</span><a class="src" href="https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001" target="_blank" rel="noopener">CNA ↗</a></div>
+  </div><div class="hero-side"><div class="item">
+      <span class="kicker">头条</span>
+      <h3>AI基础设施布局同时受能源与政治约束</h3>
+      <p>SpaceX被移出“金穹”软件合同，同时转用Bloom燃料电池为得州AI数据中心供电；英伟达则宣布在以色列建AI工厂。两件事指向同一机制：AI资本开支的瓶颈从芯片转向电力与盟友产能配置，而政府采购合同的政治审查正在重塑供应商名单。对投资者而言，需区分“算力订单”与“可交付算力”，后者受能源许可与安全审查约束。</p>
+      <a class="src" href="https://www.channelnewsasia.com/business/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-6593941" target="_blank" rel="noopener">CNA ↗</a>
+    </div><div class="item">
+      <span class="kicker">头条</span>
+      <h3>欧盟对华配额生效日，中方报复清单仍空白</h3>
+      <p>欧盟对华配额12月1日生效，进入执行阶段；中方报复清单尚未公布，200天后续期规则也未明确。上一期线索“关税与配额”仍处待验证，今日进入执行日意味着摩擦从公示期转入实操期。关键变量是中方清单是否覆盖欧盟敏感出口，以及欧盟是否在200天窗口内给出续期规则，否则企业无法做跨年采购规划。</p>
+      <a class="src" href="https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/" target="_blank" rel="noopener">Ars Technica ↗</a>
+    </div></div></section>
+<nav class="nav"><div class="nav-in"><a href="#world">全球扫描</a><a href="#signals">信号</a><a href="#s01">宏观 · 政策</a><a href="#s02">市场 · 资产</a><a href="#s03">科技 · AI</a><a href="#s04">产业 · 半导体</a><a href="#s05">能源 · 气候</a><a href="#s06">医药 · 健康</a><a href="#s07">商业 · 公司</a><a href="#s08">科学 · 社会</a><a href="#deep">深读</a><a href="#personal">与你</a><a href="#threads">线索</a><a href="#data">数据</a><a href="#reading">阅读</a></div></nav>
+<section class="block" id="world">
+  <div class="block-head"><span class="no">00</span><h2>全球扫描</h2>
+    <p class="intro">六个区域，各取当天最值得知道的两三件事。不追求齐全，只保留会改变判断的部分。</p></div>
+  <div class="regions"><article class="region">
+      <header><h3>美国</h3><span class="en">United States</span></header>
+      <p class="r-sum">治理调查与AI资本开支的政治定价同步升温。</p>
+      <div class="ritem"><h4>黄仁勋国会访谈将宣誓进行</h4><p>宣誓访谈使证词具备法律后果，英伟达治理调查从媒体传闻进入可追责程序。下一步看司法部是否正式立案、国会听证排期，以及白宫与董事会沟通记录是否被要求提交。</p></div><div class="ritem"><h4>SpaceX被移出金穹软件合同</h4><p>政府采购审查可瞬间改变供应商名单；同时SpaceX转用Bloom燃料电池为得州AI数据中心供电，显示并网电力不足正迫使AI设施转向自备电源，交付瓶颈从芯片转向能源。</p></div>
+    </article><article class="region">
+      <header><h3>欧洲</h3><span class="en">Europe</span></header>
+      <p class="r-sum">西班牙组阁谈判与法国选情外溢主导政治风险。</p>
+      <div class="ritem"><h4>西班牙PP与Vox组阁谈判启动</h4><p>移民与边境管控将主导谈判，Vox的 repatriation 方案可能成为摩擦点。若谈判拖延，西班牙对巴勒斯坦的传统立场与欧盟内部协调都可能生变，需看组阁时限与政策清单。</p></div><div class="ritem"><h4>勒庞乌克兰退缩论或生多米诺效应</h4><p>分析人士警告，法国总统候选人勒庞若实施乌克兰退缩政策，可能在欧洲产生多米诺效应。该变量与欧洲预算、央行换人叠加，构成欧洲资产的政治风险溢价来源。</p></div>
+    </article><article class="region">
+      <header><h3>中东</h3><span class="en">Middle East</span></header>
+      <p class="r-sum">伊朗司法与人权摩擦扩大对抗面，以色列AI产能受关注。</p>
+      <div class="ritem"><h4>伊朗女博主因导弹照片被判死刑</h4><p>伊朗最高法院维持死刑判决，该博主因分享导弹袭击照片被定罪。此案在美伊封锁进入执法、星链争议扩大对抗面的背景下，进一步压缩外交降级空间。</p></div><div class="ritem"><h4>英伟达等公布以色列AI工厂计划</h4><p>英伟达与其他公司公布在以色列建设AI工厂的计划，显示AI产能正按盟友关系重新配置。该布局可降低单一地区政治风险，但也把中东安全风险嵌入AI供应链。</p></div>
+    </article><article class="region">
+      <header><h3>亚太</h3><span class="en">Asia-Pacific</span></header>
+      <p class="r-sum">日本医药供应链重建与资本开支回升并行。</p>
+      <div class="ritem"><h4>日本加码基础药物本土制造</h4><p>日本大幅加强重建基础药物制造能力，以应对全球供应链中断担忧，但专家警告多百万美元投入仍可能不足。机制在于原料药与中间体依赖进口，本土化需跨越成本与规模门槛。</p></div><div class="ritem"><h4>日本三季度企业资本开支同比增5.4%</h4><p>财务省数据显示企业资本开支同比增长5.4%，为日本内需与设备投资提供支撑。该数据与医药供应链重建、AI相关投资形成呼应，需看后续机械订单是否同步。</p></div>
+    </article><article class="region">
+      <header><h3>中国</h3><span class="en">China</span></header>
+      <p class="r-sum">出口管制与外资环境警告构成双向摩擦。</p>
+      <div class="ritem"><h4>中国新出口规则或阻断美获取机器人硬件</h4><p>中国新出口规则可能阻断美国获取机器人硬件，特斯拉等仍严重依赖中国机器人供应链。机制在于关键零部件与整机的出口许可，使机器人产业成为继芯片后的新摩擦点。</p></div><div class="ritem"><h4>美政府警告中国经商环境显著恶化</h4><p>美国政府向企业示警，称北京今年颁布一系列新规，扩大针对外国企业活动的权限，使在华经商风险更高。该警告与欧盟配额生效同日，抬高跨国企业的合规与政治风险溢价。</p></div>
+    </article><article class="region">
+      <header><h3>全球南方</h3><span class="en">Global South</span></header>
+      <p class="r-sum">巴西贸易防御升温，中国大使否认“中国冲击”。</p>
+      <div class="ritem"><h4>中国驻巴西大使否认“中国冲击”</h4><p>中国驻巴西大使否认中国出口正在掏空贸易伙伴产业，而巴西制造商持续表达担忧，巴西利亚正加强贸易防御。机制在于配额与反倾销工具的使用频率上升，需看巴西具体措施清单。</p></div><div class="ritem"><h4>厄立特里亚边境关闭影响家庭</h4><p>爱沙尼亚以国家安全为由关闭与俄罗斯的公路与步行边境口岸至少六个月，家庭往来受阻。该措施显示北约东翼边境管控长期化，人员与物流成本上升。</p></div>
+    </article></div>
+</section>
+<section class="block" id="signals">
+  <div class="block-head"><span class="no">SIG</span><h2>被低估的信号</h2>
+    <p class="intro">三条没上头条、但会改变判断的细节。信号不等于结论，标注了它可能错在哪。</p></div>
+  <div class="signals"><article class="signal">
+      <div class="idx">01</div>
+      <h3>英伟达治理风险从传闻进入可追责程序</h3>
+      <p>黄仁勋的国会访谈将宣誓进行，此前关注的是司法部是否立案、听证排期与白宫沟通记录是否被要求提交；宣誓访谈是听证前置动作，回答不实将产生独立法律责任。</p>
+      <p class="why"><b>为什么重要</b>　治理风险由“尾部事件”转为“可定价事件”，AI资本开支的合规成本开始进入估值。投资者需要重估英伟达的治理折价，并关注后续听证排期与文件提交要求，这两项决定风险溢价的持续时间。</p>
+    </article><article class="signal">
+      <div class="idx">02</div>
+      <h3>AI算力的瓶颈从芯片转向电力与政治审查</h3>
+      <p>SpaceX被移出“金穹”软件合同，同时转用Bloom燃料电池为得州AI数据中心供电；英伟达宣布在以色列建AI工厂。两件事指向同一机制：电力许可与盟友产能配置正在约束算力交付。</p>
+      <p class="why"><b>为什么重要</b>　“算力订单”不等于“可交付算力”。政府采购合同的政治审查正在重塑供应商名单，能源许可与安全审查成为交付前置条件。估值时应把电力与合规时滞计入交付节奏，而非只看订单簿。</p>
+    </article><article class="signal">
+      <div class="idx">03</div>
+      <h3>欧盟对华配额进入执行日，中方清单仍空白</h3>
+      <p>欧盟对华配额12月1日生效，摩擦从公示期转入实操期；中方报复清单尚未公布，200天后续期规则也未明确。上一期“关税与配额”线索仍待验证。</p>
+      <p class="why"><b>为什么重要</b>　关键变量是中方清单是否覆盖欧盟敏感出口，以及欧盟是否在200天窗口内给出续期规则；否则企业无法做跨年采购规划。执行日的确定性低于公示日，企业补库与转单行为可能放大短期波动。</p>
+    </article></div>
+</section>
+<section class="block" id="s01">
+  <div class="block-head"><span class="no">01</span><h2>宏观 · 政策</h2>
+    <p class="intro">贸易摩擦进入实操期，投资环境警告同步升温。</p></div>
+  <div class="items"><article class="entry">
+      <h3>欧盟对华配额生效，中方报复清单仍空白</h3>
+      <p>欧盟对华配额12月1日进入执行阶段，中方报复清单尚未公布，200天后续期规则也未明确。摩擦从公示期转入实操期，企业跨年采购规划缺乏锚点，关键看清单是否覆盖欧盟敏感出口。</p>
+      <div class="meta"><span class="tag">贸易</span><a class="src" href="https://www.channelnewsasia.com/commentary/commentary-americas-power-eroding-one-bad-decision-time-6592441" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article><article class="entry">
+      <h3>美国政府示警中国经商环境显著恶化</h3>
+      <p>美方指北京今年颁布一系列新规、扩大针对外国企业活动的权限，使在华经营风险更高。这与配额执行日叠加，构成外资对华配置的双重约束，需观察企业是否推迟在华扩产决策。</p>
+      <div class="meta"><span class="tag">投资环境</span><a class="src" href="https://www.cna.com.tw/news/aopl/202612010006.aspx" target="_blank" rel="noopener">中央社 ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s02">
+  <div class="block-head"><span class="no">02</span><h2>市场 · 资产</h2>
+    <p class="intro">AI股反弹带动美股收高，加密资产承压。</p></div>
+  <div class="items"><article class="entry">
+      <h3>美股收高，Alphabet等AI股反弹领涨</h3>
+      <p>华尔街在Alphabet等AI相关股票反弹带动下收涨。资金仍围绕AI主线做多，但治理与能源约束正在改变个股分化逻辑，订单可见度与合规成本将成为下一阶段的定价分水岭。</p>
+      <div class="meta"><span class="tag">美股</span><a class="src" href="https://www.channelnewsasia.com/world/wall-street-ends-up-led-rebounding-alphabet-other-ai-stocks-6593946" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article><article class="entry">
+      <h3>特朗普关联加密代币暴跌，投资者损失18亿美元</h3>
+      <p>与特朗普关联的加密代币价格大幅下挫，投资者损失合计达18亿美元。政治叙事驱动的资产在缺乏现金流支撑时波动放大，提示同类主题代币的风险溢价需要重新校准。</p>
+      <div class="meta"><span class="tag">加密</span><a class="src" href="https://www.channelnewsasia.com/business/trump-linked-crypto-token-plummets-investor-losses-hit-18-billion-6594071" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s03">
+  <div class="block-head"><span class="no">03</span><h2>科技 · AI</h2>
+    <p class="intro">算力扩张受电力与政治约束，平台被AI内容淹没。</p></div>
+  <div class="items"><article class="entry">
+      <h3>SpaceX转用Bloom燃料电池为得州AI数据中心供电</h3>
+      <p>SpaceX在数据中心供电上转向Bloom燃料电池。AI资本开支的瓶颈正从芯片转向电力获取与并网许可，供电方案的可得性开始直接决定算力上线时间表。</p>
+      <div class="meta"><span class="tag">算力能源</span><span class="src">CNA</span></div>
+    </article><article class="entry">
+      <h3>Valve取消2月Steam Next Fest，称被AI内容淹没</h3>
+      <p>Valve因近期游戏数量大幅增加、审核流程跟不上而取消2月活动。AI降低内容生产成本后，平台审核与分发成为新瓶颈，渠道方的把关能力开始影响开发者曝光与商业回报。</p>
+      <div class="meta"><span class="tag">平台治理</span><a class="src" href="https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/" target="_blank" rel="noopener">Ars Technica ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s04">
+  <div class="block-head"><span class="no">04</span><h2>产业 · 半导体</h2>
+    <p class="intro">治理调查推进，出口管制向机器人硬件延伸。</p></div>
+  <div class="items"><article class="entry">
+      <h3>黄仁勋国会访谈将宣誓进行</h3>
+      <p>英伟达CEO的国会访谈改为宣誓形式，标志治理调查从媒体传闻进入可追责的正式程序。宣誓访谈属听证前置动作，回答不实将产生独立法律责任，治理风险由此可被定价。</p>
+      <div class="meta"><span class="tag">治理</span><a class="src" href="https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article><article class="entry">
+      <h3>中国新出口规则或阻断美方获取机器人硬件</h3>
+      <p>新规可能限制美企获取中国机器人硬件，特斯拉等仍高度依赖中国机器人供应链。管制范围从芯片向机器人部件扩散，供应链替代成本与交付周期需重新评估。</p>
+      <div class="meta"><span class="tag">出口管制</span><a class="src" href="https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/" target="_blank" rel="noopener">Ars Technica ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s05">
+  <div class="block-head"><span class="no">05</span><h2>能源 · 气候</h2>
+    <p class="intro">天然气设施排放与核电供电修复同受关注。</p></div>
+  <div class="items"><article class="entry">
+      <h3>Inpex达尔文LNG厂被指释放大量致癌污染物</h3>
+      <p>分析发现，用于阻止苯释放的设备被关闭，导致该液化天然气厂向大气释放数百万公斤致癌空气污染物。排放控制设备的运行合规正成为能源资产的非财务风险来源。</p>
+      <div class="meta"><span class="tag">排放合规</span><a class="src" href="https://www.theguardian.com/environment/2026/dec/01/gas-giant-releases-millions-of-kilograms-of-carcinogenic-air-pollutant-into-atmosphere-near-darwin" target="_blank" rel="noopener">The Guardian ↗</a></div>
+    </article><article class="entry">
+      <h3>俄方提议局部停火以修复扎波罗热核电站外部供电线</h3>
+      <p>俄国家核电公司负责人提议自周六起局部停火，以修复通往扎波罗热核电站的外部电力线。核电安全与电网脆弱性再度成为能源风险定价中的尾部变量。</p>
+      <div class="meta"><span class="tag">核电安全</span><a class="src" href="https://www.scmp.com/news/world/russia-central-asia/article/3376358/russia-proposes-local-ceasefire-repair-power-line-zaporizhzhia-nuclear-plant" target="_blank" rel="noopener">SCMP ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s06">
+  <div class="block-head"><span class="no">06</span><h2>医药 · 健康</h2>
+    <p class="intro">供应链安全推动基础药物本土化。</p></div>
+  <div class="items"><article class="entry">
+      <h3>日本加码基础药物本土制造，专家称仍可能不足</h3>
+      <p>日本大幅加强重建基础药物制造能力，以应对全球供应链中断担忧；但专家警告，仅靠补贴难以解决成本与产能利用率问题，本土化未必能消除短缺风险。</p>
+      <div class="meta"><span class="tag">药品供应链</span><a class="src" href="https://www.scmp.com/week-asia/politics/article/3376292/why-japans-multi-billion-yen-push-make-basic-drugs-may-still-fall-short" target="_blank" rel="noopener">SCMP ↗</a></div>
+    </article><article class="entry">
+      <h3>欧洲超市冷柜遭网络攻击，食品安全议题外溢</h3>
+      <p>针对欧洲超市冷柜的网络攻击显示，食品冷链已成为网络安全的新攻击面。评论建议把食品安全纳入国家网络安全框架，冷链中断风险需计入零售与物流运营成本。</p>
+      <div class="meta"><span class="tag">食品安全</span><a class="src" href="https://www.channelnewsasia.com/commentary/supermarket-fridge-europe-cyberattack-singapore-food-security-6592366" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s07">
+  <div class="block-head"><span class="no">07</span><h2>商业 · 公司</h2>
+    <p class="intro">合同名单重排，跨境投资与产能决策受审查。</p></div>
+  <div class="items"><article class="entry">
+      <h3>SpaceX等被移出“金穹”软件合同</h3>
+      <p>据报SpaceX等公司被移出“金穹”软件合同。政府采购的政治审查正在重塑供应商名单，与AI基础设施的能源约束叠加，供应商的可交付能力比技术能力更受审视。</p>
+      <div class="meta"><span class="tag">国防采购</span><span class="src">CNA</span></div>
+    </article><article class="entry">
+      <h3>中国电池公司就密歇根工厂失败计划达成和解</h3>
+      <p>州方面称，中国电池公司就密歇根工厂计划失败达成和解。跨境制造项目在政治与审批不确定性下的退出成本显性化，产能落地风险需纳入海外扩张测算。</p>
+      <div class="meta"><span class="tag">跨境投资</span><a class="src" href="https://www.channelnewsasia.com/business/state-says-chinese-battery-company-reaches-settlement-over-failed-michigan-factory-plan-6594011" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s08">
+  <div class="block-head"><span class="no">08</span><h2>科学 · 社会</h2>
+    <p class="intro">格密码研究受关注，学术信号机制被重估。</p></div>
+  <div class="items"><article class="entry">
+      <h3>学界评估Anthropic格密码研究结论</h3>
+      <p>有研究机构就Anthropic关于格密码的发现发布初步评估。后量子密码的安全性判断直接影响加密迁移时间表，相关结论的审慎验证对基础设施投资具有现实意义。</p>
+      <div class="meta"><span class="tag">后量子密码</span><a class="src" href="https://cirg.org/statements/1/?dedupe" target="_blank" rel="noopener">Hacker News ↗</a></div>
+    </article><article class="entry">
+      <h3>“写论文不再是信号”引发讨论</h3>
+      <p>有评论指出，AI普及后写作论文已不再构成能力信号。学术评价与人才筛选机制面临重构压力，教育与企业招聘的甄别成本上升，评价体系可能转向过程与实证。</p>
+      <div class="meta"><span class="tag">学术评价</span><a class="src" href="https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/" target="_blank" rel="noopener">Hacker News ↗</a></div>
+    </article></div>
+</section>
+<section class="deep" id="deep">
+  <div class="block-head"><span class="no">DEEP</span><h2>三段深读</h2>
+    <p class="intro">每篇都给论点、证据、反方与观察点。观点可以不同意，事实必须可核对。</p></div>
+  <article class="analysis">
+    <span class="kicker">深度 01 · 政治与资产</span>
+    <h3>宣誓之后：英伟达治理风险从传闻变成可定价事件</h3>
+    <p class="thesis">黄仁勋的国会访谈改为宣誓进行，把英伟达治理问题从媒体线索推入可追责程序，治理风险由此获得价格标签。</p>
+    <div class="body"><p>宣誓访谈是听证的前置动作，不是听证本身。它的意义在于程序性质改变：此前关于司法部是否立案、听证是否排期、白宫沟通记录是否被调取，都停留在传闻层面；宣誓之后，回答不实将产生独立的法律责任，与公司经营问题分离。对资产定价而言，这意味着风险来源从“未知是否发生”转为“已知程序在走”，不确定性被压缩成时间表。</p><p>机制上，治理折价通常不体现为盈利下修，而体现为风险溢价与流动性折价。当调查处于传闻阶段，卖方难以建模，投资者倾向忽略；一旦进入宣誓、取证、排期，律所与合规部门会给出情景假设，买方开始要求补偿。英伟达作为AI资本开支的核心受益者，其估值分母对风险溢价敏感，小幅抬升即可压制远期市盈率。</p><p>更值得关注的是传导路径。国会访谈若触及对华销售、出口管制执行、政府沟通记录，问题会从公司治理外溢到政策合规，进而影响客户与盟友的采购决策。政府采购与安全审查正在重塑供应商名单，治理事件会加速这一筛选。合规成本不会一次性计入，而是以法务、游说、审计与交付延迟的形式逐年摊薄回报。</p><p>推论是：AI资本开支的估值框架需要增加一栏“合规成本”。这不是看空算力需求，而是承认同样的订单在更严的审查下交付更慢、毛利更薄。投资者应把治理程序节点当作日历事件管理，而非当作噪音。宣誓访谈本身不改变基本面，但它改变了市场给基本面定价的方式。</p><p>对组合的含义是分层：算力订单的确定性仍高，但可交付算力的确定性下降；供应商名单的政治审查会带来份额再分配。真正需要跟踪的不是传闻标题，而是程序日历——谁被要求作证、哪些文件被调取、听证是否排期。这些节点决定风险溢价的节奏，而非方向。</p></div>
+    <div class="counter"><b>反方</b>　反方观点认为，宣誓访谈只是程序性动作，历史上多数国会作证并未演化为执法行动，市场对治理事件的定价往往过度反应后迅速回吐。若后续文件调取范围有限、听证迟迟不排期，当前计入的风险溢价可能被证明是噪音，反而构成买入窗口。</div>
+    <p class="watch-label">接下来盯什么</p><ul class="watch"><li>宣誓访谈的实际范围是否覆盖对华销售与出口管制执行</li><li>国会是否给出正式听证排期，以及文件调取清单的边界</li><li>司法部是否从线索评估转入正式立案，二者法律后果不同</li></ul>
+  </article><article class="analysis">
+    <span class="kicker">深度 02 · 科技与资本</span>
+    <h3>从芯片到电力：AI基建的瓶颈正在换位置</h3>
+    <p class="thesis">SpaceX被移出“金穹”软件合同、转用燃料电池供电，英伟达在以色列建厂，指向同一件事：AI资本开支的约束从芯片转向电力与盟友产能。</p>
+    <div class="body"><p>两件事表面无关，机制相同。SpaceX被移出“金穹”软件合同，同时转用Bloom燃料电池为得州AI数据中心供电；英伟达宣布在以色列建AI工厂。前者说明政府采购合同的政治审查正在重塑供应商名单，后者说明产能配置正沿着盟友关系展开。共同点是：算力扩张的瓶颈不再是芯片供给，而是电力许可与安全审查。</p><p>能源约束是硬约束。数据中心的交付周期取决于并网排队、发电许可与输电容量，而非GPU到货时间。燃料电池方案的意义在于绕开部分并网等待，用现场发电换取时间，代价是单位电价与运维复杂度上升。这会改变数据中心的成本结构：资本开支前移，运营开支抬升，回报周期拉长。</p><p>政治约束是软约束，但同样刚性。被移出政府采购合同意味着收入可见度下降，而合同审查的标准并不完全公开，企业难以提前合规。供应商名单的重塑会带来份额再分配：具备本土产能、盟友产能与安全资质的企业获得溢价，纯成本优势的权重下降。英伟达在以色列布局，正是把产能放到盟友框架内。</p><p>推论是必须区分“算力订单”与“可交付算力”。订单可以在一季度内签约，可交付算力受电力许可、并网排队与安全审查约束，落地可能跨越数年。估值若按订单线性外推，会高估近期收入；若按可交付算力折现，则需下调增速并上调资本强度。两者之差就是当前AI叙事最脆弱的部分。</p><p>对资本的启示是回报结构变化：芯片环节仍享受高毛利，但基础设施环节的资本强度上升、回报周期拉长，融资需求随之增加。谁承担电力与许可的等待成本，谁就承担了回报的久期风险。这不是需求见顶的信号，而是价值链利润重新分配的开始。</p></div>
+    <div class="counter"><b>反方</b>　反方认为，电力约束被夸大：燃料电池、燃气轮机与自备电厂可在较短时间内补位，并网排队更多是流程问题而非物理短缺；政府采购审查的影响也局限于少数国防相关合同，对整体算力订单的拖累有限。若现场发电成本快速下降，瓶颈判断可能过早。</div>
+    <p class="watch-label">接下来盯什么</p><ul class="watch"><li>得州数据中心现场发电的许可进度与单位电价变化</li><li>“金穹”合同供应商名单调整是否扩散至其他政府采购项目</li><li>英伟达以色列工厂的产能爬坡节奏与出口管制适用性</li></ul>
+  </article><article class="analysis">
+    <span class="kicker">深度 03 · 宏观与能源</span>
+    <h3>配额执行日：摩擦从公示期进入实操期</h3>
+    <p class="thesis">欧盟对华配额12月1日生效、中方报复清单仍空白，贸易摩擦从公示转入实操，其宏观影响将通过价格与采购周期传导，而非一次性冲击。</p>
+    <div class="body"><p>12月1日是执行日，不是谈判日。欧盟对华配额进入执行阶段，意味着进口商须按配额安排通关与合同；中方报复清单尚未公布，200天后续期规则也未明确。上一期线索中的“关税与配额”仍处待验证状态，今日之后，验证对象从文本转向实操：企业是否真的被卡在配额上，清关延迟是否出现。</p><p>机制上，配额与关税不同。关税抬升价格，配额限制数量，后者更容易造成短缺与溢价，并扭曲采购节奏。当续期规则不明，企业无法做跨年采购规划，只能提前囤货或转向替代供应，这会放大短期进口波动，随后形成需求真空。价格影响因此不是线性的，而是先冲高、后回落。</p><p>宏观含义在于通胀与增长的两端拉扯。若配额覆盖敏感品类，进口成本上升会推高商品通胀，压缩实际购买力；若中方清单覆盖欧盟敏感出口，冲击则落在出口订单与制造业信心上。两种情形对央行含义不同：前者偏通胀，后者偏需求。当前清单空白，意味着两种风险都未被定价。</p><p>关键变量有两个。其一，中方清单是否覆盖欧盟敏感出口，尤其是农产品、汽车与奢侈品等政治敏感品类；其二，欧盟是否在200天窗口内给出续期规则。若两者皆无进展，企业将用库存与合同期限投票，贸易流会先于政策文本做出反应。宏观数据上，应先看进口价格与清关时间，再看产出。</p><p>推论是：把贸易摩擦当作价格冲击而非数量冲击来建模，会低估其持续性。配额执行期的核心不是税率高低，而是规则可预期性。可预期性下降会抬升企业的风险溢价，压低资本开支意愿，这一渠道比关税本身更慢、更持久，也更难在月度数据中及时捕捉。</p></div>
+    <div class="counter"><b>反方</b>　反方认为，配额执行日的象征意义大于实质：欧盟可能留有豁免与过渡安排，中方清单迟迟不出本身是谈判筹码而非升级信号。若双方在200天窗口内达成续期默契，企业采购将迅速正常化，当前对通胀与供应链的担忧会被证明为过度。</div>
+    <p class="watch-label">接下来盯什么</p><ul class="watch"><li>中方报复清单是否公布，以及是否覆盖欧盟敏感出口品类</li><li>欧盟200天后续期规则是否明确，企业能否做跨年采购规划</li><li>进口价格与清关时间数据是否先于产出数据出现异动</li></ul>
+  </article>
+</section>
+<section class="block" id="personal">
+  <div class="block-head"><span class="no">YOU</span><h2>与你有关</h2>
+    <p class="intro">把宏观翻译成个人决策：换汇、房贷、工作。只谈机制，不给建议。</p></div>
+  <div class="personal"><article class="pcard"><h3>把“可交付算力”与“算力订单”分开记账</h3><p>SpaceX转用Bloom燃料电池、英伟达以色列建厂说明AI资本开支的瓶颈在电力与盟友产能。跟踪AI股时，应把并网许可、自备电源与安全审查列为交付前置条件，而非只看订单公告。</p></article><article class="pcard"><h3>为12月贸易执行日做合规清单</h3><p>欧盟对华配额12月1日生效，中方报复清单未明。若持仓涉及欧中双向出口，应列出HS编码与替代供应源，并假设200天后续期规则缺失，按最坏情形做跨年库存。</p></article><article class="pcard"><h3>关注宣誓作证对治理溢价的重新定价</h3><p>黄仁勋宣誓访谈使英伟达治理风险从尾部转为可定价事件。若司法部正式立案或听证排期公布，AI龙头的合规折价可能扩大，需提前设定仓位与对冲阈值。</p></article></div>
+</section>
+<section class="block" id="threads">
+  <div class="block-head"><span class="no">THREAD</span><h2>线索追踪</h2>
+    <p class="intro">昨天的问题，今天有没有答案。状态：新增 / 升级 / 待验证 / 证伪。</p></div>
+  <table class="data threads">
+    <thead><tr><th style="width:22%">线索</th><th style="width:16%">状态</th><th>下一步看什么</th></tr></thead>
+    <tbody><tr><td>AI资本开支</td><td><span class="chip up">升级</span></td><td class="note-cell">看英伟达董事会内部审计披露、Megaspeed黑名单是否扩至更多转口商、IREN交付推迟是否扩散；新增看SpaceX被移出金穹合同后的供应商重排。</td></tr><tr><td>英伟达治理调查</td><td><span class="chip up">升级</span></td><td class="note-cell">宣誓访谈已落地；看司法部是否正式立案、国会听证排期、白宫与董事会沟通记录是否被要求提交。</td></tr><tr><td>美伊谈判</td><td><span class="chip up">升级</span></td><td class="note-cell">封锁进入执法，星链争议扩大对抗面；看周五是否给出可核查降级路径，否则油价回到95至100美元区间。</td></tr><tr><td>关税与配额</td><td><span class="chip up">升级</span></td><td class="note-cell">欧盟对华配额12月1日生效；看中方报复清单与欧盟200天后续期规则，以及巴西等全球南方的贸易防御措施。</td></tr><tr><td>欧洲预算与央行换人</td><td><span class="chip up">升级</span></td><td class="note-cell">标普下调法国展望叠加西班牙大选；看马克龙年底期限前是否重启磋商，以及戴柯斯就任后首次政策指引。</td></tr></tbody>
+  </table>
+</section>
+<section class="block" id="data">
+  <div class="block-head"><span class="no">DATA</span><h2>数字与日程</h2>
+    <p class="intro">收盘价、收益率与今日待发布数据。口径不一致的地方，正文里已经写明。</p></div>
+  <div class="panel-grid">
+    <div><p class="data-note" style="margin-top:0">本期未接入行情数据；文中数字均来自所引报道。</p></div>
+    
+  </div>
+</section>
+<section class="block" id="reading">
+  <div class="block-head"><span class="no">READ</span><h2>延伸阅读</h2>
+    <p class="intro">如果你想回到原始材料，从这里开始。</p></div>
+  <div class="reading"><a class="read" href="https://www.scmp.com/week-asia/politics/article/3376292/why-japans-multi-billion-yen-push-make-basic-drugs-may-still-fall-short" target="_blank" rel="noopener">
+      <span class="r-out">SCMP</span>
+      <h3>Why Japan’s multimillion-dollar push to make basic drugs may still fall short</h3>
+      <p>日本医药供应链本土化的成本与规模门槛，是理解“友岸外包”局限的样本。</p>
+    </a><a class="read" href="https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/" target="_blank" rel="noopener">
+      <span class="r-out">Ars Technica</span>
+      <h3>China’s new export rules may block US access to robotics hardware</h3>
+      <p>机器人硬件成为继芯片后的新摩擦点，特斯拉供应链暴露度是观察指标。</p>
+    </a><a class="read" href="https://www.channelnewsasia.com/commentary/commentary-americas-power-eroding-one-bad-decision-time-6592441" target="_blank" rel="noopener">
+      <span class="r-out">CNA / NYT</span>
+      <h3>America’s power is eroding, one bad decision at a time</h3>
+      <p>从制度质量角度解释美国经济地位侵蚀，与今日治理调查线索互为注脚。</p>
+    </a></div>
+</section>
+<div class="pager"><a href="2026-11-30.html">← 2026-11-30</a><a href="archive.html">全部往期</a><span></span></div>
+<footer class="footer">
+  <div class="footer-in">
+    <div>
+      <h4>Sources</h4>
+      <div class="srcs"><span>SCMP</span><span>CNA</span><span>France 24</span><span>Ars Technica</span><span>BBC World</span><span>中央社</span><span>Al Jazeera</span></div>
+    </div>
+    <div class="fine">
+      <h4>说明</h4>
+      生成时间 2026-12-01T08:15:04+08:00　·　第 028 期<br>
+      价格为公开报道口径，可能因结算价与收盘价取样时点不同而存在差异；带「传闻」「待官宣」标记的内容尚未被官方确认。<br>
+      本页为个人学习用途的信息整理，不构成投资建议。键盘 ← → 可翻页。
+    </div>
+  </div>
+</footer>
+<a id="to-top" href="#" title="回到顶部" style="position:fixed;right:18px;bottom:18px;width:38px;height:38px;display:flex;align-items:center;justify-content:center;border:1px solid var(--rule-strong);background:var(--paper);color:var(--muted);opacity:0;transition:opacity .2s;z-index:50">↑</a>
+<script>/* 资讯 · 个人情报台 — 交互层（无依赖） */
+(function () {
+  'use strict';
+
+  var root = document.documentElement;
+
+  /* ---------- 主题 ---------- */
+  var KEY = 'zixun-theme';
+  function applyTheme(t) {
+    root.setAttribute('data-theme', t);
+    var b = document.getElementById('theme-btn');
+    if (b) b.textContent = t === 'dark' ? '☀' : '☾';
+  }
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  if (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) saved = 'dark';
+  var q = new URLSearchParams(location.search).get('theme');
+  applyTheme(q === 'dark' || q === 'light' ? q : (saved || 'light'));
+
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest && e.target.closest('#theme-btn');
+    if (t) {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      try { localStorage.setItem(KEY, next); } catch (e2) {}
+    }
+    var c = e.target.closest && e.target.closest('#copy-btn');
+    if (c) {
+      var url = location.href;
+      if (navigator.clipboard) navigator.clipboard.writeText(url);
+      var old = c.textContent;
+      c.textContent = '已复制';
+      setTimeout(function () { c.textContent = old; }, 1400);
+    }
+  });
+
+  /* ---------- 阅读进度 ---------- */
+  var bar = document.querySelector('.progress');
+  function onScroll() {
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    var p = h > 0 ? (window.scrollY / h) * 100 : 0;
+    if (bar) bar.style.width = p.toFixed(2) + '%';
+    var top = document.getElementById('to-top');
+    if (top) top.style.opacity = window.scrollY > 900 ? '1' : '0';
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- 目录高亮 ---------- */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  var targets = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  if ('IntersectionObserver' in window && targets.length) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var i = targets.indexOf(en.target);
+        if (i < 0) return;
+        links.forEach(function (l) { l.classList.remove('active'); });
+        links[i].classList.add('active');
+        if (links[i].scrollIntoView) {
+          links[i].scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-15% 0px -70% 0px', threshold: 0 });
+    targets.forEach(function (t) { if (t) io.observe(t); });
+  }
+
+  /* ---------- 键盘翻页 ---------- */
+  document.addEventListener('keydown', function (e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    var prev = document.body.getAttribute('data-prev');
+    var next = document.body.getAttribute('data-next');
+    if (e.key === 'ArrowLeft' && prev) location.href = prev;
+    if (e.key === 'ArrowRight' && next) location.href = next;
+  });
+})();
+</script>
+</body></html>
