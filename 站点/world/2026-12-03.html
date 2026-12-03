@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>世界课 · 第029课 · 为什么美国最高法院判案，有时两边都说自己会赢？</title>
+<meta name="description" content="为什么美国最高法院判案，有时两边都说自己会赢？">
+<meta property="og:title" content="世界课 · 第029课 · 为什么美国最高法院判案，有时两边都说自己会赢？">
+<style>
+:root{
+  --paper:#f5f1e6; --paper2:#faf7ee; --ink:#1b1a17; --ink2:#3d3a33;
+  --muted:#7a7365; --rule:#dbd2bd; --accent:#24405e; --warm:#a9502c; --soft:#e9e1cf;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC",Georgia,serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+  --mono:"Cascadia Mono",Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.9;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;
+  background:radial-gradient(900px 420px at 12% -8%,rgba(36,64,94,.07),transparent 70%),
+             radial-gradient(700px 380px at 95% 4%,rgba(169,80,44,.05),transparent 70%);
+}
+a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+::selection{background:var(--accent);color:#fff}
+
+.wrap{max-width:760px;margin:0 auto;padding:0 26px;position:relative;z-index:1}
+
+.topbar{border-bottom:1px solid var(--rule);background:rgba(245,241,230,.86);backdrop-filter:blur(8px);position:sticky;top:0;z-index:10}
+.topbar .in{max-width:760px;margin:0 auto;padding:10px 26px;display:flex;gap:14px;align-items:baseline;font-size:12px;color:var(--muted);letter-spacing:.06em}
+.topbar b{font-family:var(--serif);font-size:14px;letter-spacing:.24em;color:var(--ink)}
+.topbar .sp{flex:1}
+
+header.mast{padding:56px 0 26px}
+.eyebrow{font-family:var(--mono);font-size:10px;letter-spacing:.24em;color:var(--muted);text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.eyebrow::after{content:"";flex:1;height:1px;background:var(--rule)}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(34px,6vw,52px);letter-spacing:.06em;line-height:1.1;margin:14px 0 6px}
+.sub{font-size:13px;color:var(--muted);letter-spacing:.22em}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;margin-top:22px;padding-top:14px;border-top:2px solid var(--ink);font-size:12.5px;color:var(--ink2)}
+.meta .no{font-family:var(--mono);color:var(--warm);letter-spacing:.1em}
+.meta .week{margin-left:auto;color:var(--muted)}
+
+.weekbar{margin:26px 0 0;padding:10px 14px;background:var(--soft);border-left:3px solid var(--warm);font-size:13px;color:var(--ink2)}
+.weekbar b{font-family:var(--serif);font-size:15px;letter-spacing:.06em}
+
+.question{padding:44px 0 10px}
+.q-label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--warm);text-transform:uppercase}
+.question h2{font-family:var(--serif);font-weight:900;font-size:clamp(26px,4.2vw,36px);line-height:1.45;margin:12px 0 0;letter-spacing:.01em}
+.answer{font-family:var(--serif);font-size:18px;line-height:2;color:var(--ink2);margin:22px 0 0;padding-left:18px;border-left:2px solid var(--accent)}
+.answer b{color:var(--ink)}
+
+section{padding-top:38px}
+h3.label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--warm);text-transform:uppercase;margin:0 0 10px;display:flex;align-items:center;gap:10px}
+h3.label::after{content:"";flex:1;height:1px;background:var(--rule)}
+h2.title{font-family:var(--serif);font-size:26px;line-height:1.5;margin:0 0 18px;font-weight:700}
+.body p{font-family:var(--serif);font-size:17px;line-height:2.05;margin:0 0 18px;text-align:justify}
+.dropcap{float:left;font-size:3.2em;line-height:.9;padding:8px 12px 0 0;color:var(--warm);font-weight:700}
+.body b{font-weight:700}
+
+.pull{margin:26px 0;padding:18px 20px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);font-family:var(--serif);font-size:19px;line-height:1.9;color:var(--ink);text-align:center}
+
+.counter{margin-top:22px;padding:18px 20px;border:1px solid var(--rule);background:var(--paper2);font-size:14px;line-height:1.9;color:var(--ink2)}
+.counter b{font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--warm);display:block;margin-bottom:6px}
+
+.world{margin-top:38px;padding:24px 0 8px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.world .w-label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--warm);text-transform:uppercase;display:flex;gap:10px;align-items:center}
+.world .w-label .date{color:var(--muted);letter-spacing:.1em}
+.world h3{font-family:var(--serif);font-size:23px;line-height:1.55;margin:10px 0 14px;font-weight:700}
+.world p{font-family:var(--serif);font-size:16.5px;line-height:2;margin:0 0 14px;text-align:justify;color:var(--ink2)}
+.world p b{color:var(--ink)}
+.world .miss{margin-top:16px;padding:12px 15px;background:var(--paper2);border-left:2px solid var(--warm);font-size:14px;line-height:1.85;color:var(--ink2)}
+.world .miss b{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--warm);display:block;margin-bottom:4px}
+
+.kid{margin-top:34px;padding:24px 24px 20px;background:var(--accent);color:#f4efe2;border-radius:2px}
+.kid .k-label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:#c9b48f;text-transform:uppercase}
+.kid h3{font-family:var(--serif);font-size:22px;margin:8px 0 14px;color:#fff;font-weight:700}
+.kid ol{margin:0;padding-left:20px;font-family:var(--serif);font-size:16.5px;line-height:1.95}
+.kid li{margin-bottom:10px}
+.kid .exp{margin-top:16px;padding-top:14px;border-top:1px solid rgba(244,239,226,.28);font-size:13.5px;color:#e4d8bf}
+.kid .exp b{color:#f0c9a8}
+
+.reading ul{list-style:none;margin:0;padding:0}
+.reading li{padding:14px 0;border-bottom:1px solid var(--rule)}
+.reading .out{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--warm);text-transform:uppercase}
+.reading .rt{font-family:var(--serif);font-size:17px;display:block;margin:3px 0 2px}
+.reading .rn{font-size:12.5px;color:var(--muted);line-height:1.7}
+
+.threads{margin-top:34px;padding-top:20px;border-top:2px solid var(--ink)}
+.threads h3{font-family:var(--serif);font-size:18px;margin:0 0 12px}
+.threads li{font-size:13.5px;color:var(--ink2);margin-bottom:8px;padding-left:16px;position:relative;line-height:1.75}
+.threads li::before{content:"○";position:absolute;left:0;top:2px;color:var(--warm);font-size:9px}
+.threads ul{list-style:none;margin:0;padding:0}
+
+footer{margin-top:56px;padding:22px 0 46px;border-top:1px solid var(--rule);font-size:12px;color:var(--muted);line-height:1.9}
+footer .fine{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+@media(max-width:640px){
+  .wrap{padding:0 18px}
+  header.mast{padding-top:36px}
+  .answer{font-size:16.5px}
+  .body p{font-size:16px}
+  .dropcap{font-size:2.4em;padding:4px 8px 0 0}
+  .kid{padding:20px 18px}
+  .meta .week{margin-left:0;width:100%}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff}
+  .kid{background:#eee;color:#000}
+  .kid h3,.kid li,.kid .exp{color:#000}
+}
+.arch{max-width:760px;margin:0 auto;padding:0 26px 60px}
+.arch a{display:block;padding:18px 0;border-bottom:1px solid var(--rule);border-left:none}
+.arch a:hover{background:var(--paper2)}
+.arch .d{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.08em}
+.arch .q{font-family:var(--serif);font-size:19px;line-height:1.6;margin:4px 0 2px;color:var(--ink)}
+.arch .t{font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body><div class="topbar"><div class="in">
+  <b>世界课</b><span>每日一课</span><span class="sp"></span>
+  <a href="2026-12-02.html">← 上一课</a><span></span><a href="archive.html">往期</a>
+  <span>第 029 课</span><span>2026-12-03</span>
+</div></div><div class="wrap">
+<header class="mast">
+  <div class="eyebrow"><span>WORLD LESSONS · FOR A CURIOUS NINE-YEAR-OLD</span></div>
+  <h1>世界课</h1>
+  <div class="sub">给 父 与 子 的 每 日 一 课</div>
+  <div class="meta">
+    <span>2026-12-03　星期四</span>
+    <span class="no">第 029 课</span>
+    <span>约 8 分钟</span>
+    <span class="week">第 05 周 · 权力</span>
+  </div>
+  <div class="weekbar"><b>本周主题：权力</b>　权力不只是让人服从，更是让人不需要解释。这一周，我们看权力如何隐藏自己。</div>
+</header>
+<div class="question">
+  <div class="q-label">今日一问 · Thursday , 科学</div>
+  <h2>为什么美国最高法院判案，有时两边都说自己会赢？</h2>
+  <p class="answer">因为最高法院不是在判“枪好不好”，而是在判“州有没有权这样禁”。双方都能从大法官的提问里找到支持自己的句子，于是都宣称乐观。不显然的机制是：口头辩论的真正听众往往不是当事人，而是摇摆的那一位大法官；律师的问答是写给中间票看的，媒体转述又把它变成双方各自的胜利叙事。所以“没人赢”不是含糊，而是判决尚未落地时，权力仍在移动。</p>
+</div>
+<section>
+  <h3 class="label">科学 · Science</h3>
+  <h2 class="title">真正的权力，常藏在程序细节里</h2>
+  <div class="body"><p><span class="dropcap">今</span>天有一条不显眼的新闻：美国最高法院就“州能否禁止AR-15这类步枪”举行口头辩论，报道的结论是“双方都没有稳赢”。同一天，联邦上诉法院推翻了下级法院的暂缓令，让胡德堡枪击案的死刑执行继续推进。两件事都发生在法庭里，都不靠街头动员，却直接决定一个人能否活着、一种枪能否被卖。这就是今天要看的权力：它不一定表现为喊话，更多时候表现为“谁有权按下那个按钮”。</p><p>机制在于程序本身就是分配权力的装置。一个案子先由地方法官发出暂缓令，再由上诉法院撤销，这不是“谁对谁错”的重复投票，而是不同层级在争夺“此刻谁说了算”。暂缓令（stay）是一种时间权力：它不改变最终结果，只改变结果何时生效。谁掌握时序，谁就掌握主动。同样，最高法院的“调卷令”决定听不听，本身就是一种筛选权——不被听审的争议，等于被默认维持。</p><p>例子就在胡德堡案里。2009年一名陆军少校在军事基地枪杀13人，被定罪多年；本周下级法院批准暂缓执行，上诉法院又推翻。公众看到的是“死刑是否恢复”，法律人看到的是人身保护令（habeas corpus）这道程序闸门开合。另一个例子是众议院计划用“快速程序”表决长期封杀中国汽车的议案——快速程序限制修正案数量和辩论时长，等于把否决权从少数议员手里收走。规则一改，权力的重心就挪了位。</p><p>但也要划边界：程序不是万能钥匙。法院能决定“何时”，却常常决定不了“是否”；暂缓令可以被反复申请，最终仍要回到实体判决。反过来，把一切归因于“程序操作”也会失真——胡德堡案的实质争议仍是死刑本身是否正当，程序只是让它更快或更慢地到来。程序权力有上限：它放大或延迟结果，不能凭空制造结果。看清这一点，才不会把技术细节误当成全部真相。</p><p>推论是：读新闻时，先问“这件事现在由谁决定、下一步在哪个环节”。看到“法院裁定”，要区分是临时措施还是终局判决；看到“快速程序”，要问谁的发言被压缩了。对9岁的孩子，可以这样讲：班里谁定游戏规则，谁就悄悄握着权力，哪怕他从不喊得最大声。权力研究的第一课，不是看谁声音大，而是看谁在写规则、谁在排时间表。</p><p></p></div>
+  <div class="pull">权力最安静的样子，是决定事情何时发生、由谁按下按钮。</div>
+  <div class="counter"><b>反方 · 最强的那个版本</b>最强的反方会说：把权力归结为程序和时序，是一种法律人的自我安慰。真正决定胡德堡案走向的，是政治气候与死刑存废的民意，法院只是把早已存在的力量翻译成判决书；把众议院快速程序说成权力重心，也高估了规则——多数党想推的议案，规则只是加速器，不是发动机。照这个说法，教孩子盯程序，可能让他错过更粗粝的事实：谁掌握暴力、金钱与选票，谁才真正说了算。程序视角若不与这些力量并置，就会变成精致的盲区。</div>
+</section>
+<section class="world">
+  <div class="w-label"><span>World Watch · 世界观察</span><span class="date">2026-12-03</span></div>
+  <h3>上诉法院为何能推翻暂缓令</h3>
+  <p>12月3日，美国联邦上诉法院推翻了一名法官本周稍早发出的暂缓令，裁准军方继续推进对胡德堡枪击案凶手的死刑执行。多家媒体报道措辞不同，但核心一致：下级法院此前批准了人身保护令申请期间的暂停执行，上诉法院认为这一批准有误。</p><p>机制是层级与时间。人身保护令是囚犯挑战羁押合法性的古老程序，暂缓执行只是让执行等一等。上诉法院审查的不是“该不该死”，而是“下级法院有没有权力在这时按下暂停”。一旦认定暂停缺乏依据，时间闸门重新打开，执行日程就恢复。</p><p>被忽略的是：这条新闻同时牵动三件事——死刑存废的实质争论、军事司法与民事司法的边界、以及“程序性裁决”如何被公众读成“实质判决”。多数转述只留下“批准执行”四个字，把中间的权力挪移抹平了。</p>
+  <div class="miss"><b>被忽略的一点</b>它提醒我们：国际新闻里大量“裁定”“表决”“程序”字眼，其实是权力在换手。学会分辨临时措施与终局结果，比记住结论更能看懂世界。</div>
+</section>
+<section class="kid">
+  <div class="k-label">For a nine-year-old · 今晚可以问的三个问题</div>
+  <h3>不用讲道理，只问他怎么看</h3>
+  <ol><li>如果班里的游戏规则是班长写的，他算不算有权力？</li><li>法院说“先暂停”，和说“永远不许”，你觉得差别在哪？</li><li>为什么同一条新闻，两边的人都说自己赢了？</li></ol>
+  <div class="exp"><b>一个五分钟的小实验</b>：拿一张纸写下家里三条“没写出来的规则”（比如谁先选电视节目），再问每个人：这条规则是谁定的？五分钟够用。</div>
+</section>
+<section class="reading"><h3 class="label">Read · 延伸</h3><ul><li>
+      <span class="out">最高法院AR-15案辩论报道</span>
+      <a class="rt" href="https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois" target="_blank" rel="noopener">In Supreme Court gun case arguments, no slam dunk for either side</a>
+      <span class="rn">看媒体如何把“没人稳赢”写成双方各自的胜利。</span>
+    </li><li>
+      <span class="out">胡德堡案程序报道</span>
+      <a class="rt" href="https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution?traffic_source=rss" target="_blank" rel="noopener">US appeals court clears the way for Nidal Hasan&#x27;s execution</a>
+      <span class="rn">对照两家媒体的措辞，注意“程序”与“实质”的混用。</span>
+    </li><li>
+      <span class="out">书</span>
+      <a class="rt" href="#" target="_blank" rel="noopener">《规则与权力》（可自选同主题读物）</a>
+      <span class="rn">读程序如何塑造结果，而非只记录结果。</span>
+    </li></ul></section>
+<div class="threads"><h3>长期线索 · 值得盯几年</h3><ul><li>各国法院在死刑与枪支议题上，程序性裁决与实质判决的边界如何移动。</li><li>立法“快速程序”的使用频率，以及它如何压缩少数派的发言空间。</li><li>军事司法与民事司法之间的管辖权争夺，会否成为下一个被忽视的战场。</li></ul></div>
+<footer><div class="fine">
+    <span>世界课 · 第 029 课 · 2026-12-03</span>
+    <span>事实 / 推断 / 猜测，三种语气已尽量分开。不构成任何建议。</span>
+  </div></footer>
+</div></body></html>
