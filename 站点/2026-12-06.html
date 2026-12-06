@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>资讯 · 2026-12-06 · 第033期</title>
+<meta name="description" content="今天最该记住的一件事，是霍尔木兹海峡同时出现油轮起火与美军F-16被击落，能源通道与军事对抗被绑进同一事件。伊朗革命卫队海军称五艘油轮因“走私原油、走未授权航线”起火，这一说法本身就在重划海峡通行规则；与此同时，美以对伊战争自2月以来已损失或损坏至少82架美军飞机，多数为无人机。两者叠加意味着油轮战">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="资讯 · 2026-12-06 · 第033期">
+<meta property="og:description" content="今天最该记住的一件事，是霍尔木兹海峡同时出现油轮起火与美军F-16被击落，能源通道与军事对抗被绑进同一事件。伊朗革命卫队海军称五艘油轮因“走私原油、走未授权航线”起火，这一说法本身就在重划海峡通行规则；与此同时，美以对伊战争自2月以来已损失或损坏至少82架美军飞机，多数为无人机。两者叠加意味着油轮战">
+<meta property="og:type" content="article">
+<link rel="alternate" type="application/atom+xml" title="资讯 · 每日更新" href="feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23a8382a'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%23f7f3ea' font-family='serif'%3E%E8%AE%AF%3C/text%3E%3C/svg%3E">
+<style>
+/* ============================================================
+   资讯 · 个人情报台
+   手工排版的编辑部风格：纸色、墨色、朱红。
+   ============================================================ */
+
+:root {
+  --paper: #f7f3ea;
+  --paper-2: #fbf8f1;
+  --ink: #16171b;
+  --ink-2: #3c3a34;
+  --muted: #726c5e;
+  --rule: #ddd4c1;
+  --rule-strong: #c3b79d;
+  --accent: #a8382a;
+  --accent-soft: #f0e2d9;
+  --blue: #23486a;
+  --gold: #8d6f36;
+  --up: #b3352a;
+  --down: #1f6b4a;
+  --shadow: 0 1px 0 rgba(0,0,0,.04), 0 12px 32px -24px rgba(30,25,15,.45);
+  --serif: "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", Georgia, serif;
+  --sans: "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", system-ui, -apple-system, sans-serif;
+  --mono: "Cascadia Mono", "Consolas", "SFMono-Regular", monospace;
+  --max: 1180px;
+}
+
+html[data-theme="dark"] {
+  --paper: #111216;
+  --paper-2: #17181d;
+  --ink: #ece5d6;
+  --ink-2: #c8c1b1;
+  --muted: #928b7b;
+  --rule: #2a2b31;
+  --rule-strong: #3b3c44;
+  --accent: #d9705f;
+  --accent-soft: #2a1f1c;
+  --blue: #8fb3d1;
+  --gold: #c2a163;
+  --up: #e0705f;
+  --down: #59b389;
+  --shadow: 0 1px 0 rgba(255,255,255,.03), 0 18px 40px -28px rgba(0,0,0,.9);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.8;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body::before {
+  content: "";
+  position: fixed; inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: .5;
+  background:
+    radial-gradient(1200px 500px at 15% -10%, rgba(168,56,42,.05), transparent 70%),
+    radial-gradient(900px 400px at 90% 0%, rgba(35,72,106,.05), transparent 70%);
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--accent); }
+
+::selection { background: var(--accent); color: #fff; }
+
+.progress {
+  position: fixed; top: 0; left: 0; height: 2px; width: 0;
+  background: var(--accent); z-index: 100;
+  transition: width .12s linear;
+}
+
+/* ---------------- 顶栏 ---------------- */
+
+.topbar {
+  position: sticky; top: 0; z-index: 40;
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter: blur(10px) saturate(1.1);
+  border-bottom: 1px solid var(--rule);
+}
+
+.topbar-in {
+  max-width: var(--max); margin: 0 auto; padding: 9px 24px;
+  display: flex; align-items: center; gap: 18px;
+  font-size: 12.5px; letter-spacing: .04em; color: var(--muted);
+}
+
+.brand {
+  font-family: var(--serif); font-size: 15px; letter-spacing: .28em;
+  color: var(--ink); font-weight: 700;
+}
+
+.brand i { color: var(--accent); font-style: normal; }
+
+.topbar .spacer { flex: 1; }
+
+.topbar a { padding: 4px 2px; border-bottom: 1px solid transparent; }
+.topbar a:hover { border-bottom-color: var(--accent); color: var(--ink); }
+
+.icon-btn {
+  border: 1px solid var(--rule); background: transparent; color: var(--ink-2);
+  width: 30px; height: 26px; border-radius: 2px; cursor: pointer;
+  font-size: 13px; display: inline-flex; align-items: center; justify-content: center;
+  font-family: var(--sans);
+}
+.icon-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ---------------- 报头 ---------------- */
+
+.masthead {
+  max-width: var(--max); margin: 0 auto; padding: 34px 24px 18px;
+  position: relative; z-index: 1;
+}
+
+.masthead .eyebrow {
+  display: flex; align-items: center; gap: 12px;
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .22em;
+  color: var(--muted); text-transform: uppercase;
+}
+
+.masthead .eyebrow .line { flex: 1; height: 1px; background: var(--rule); }
+
+.masthead h1 {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(46px, 8vw, 88px);
+  line-height: 1.02;
+  letter-spacing: .04em;
+  margin: 12px 0 0;
+}
+
+.masthead h1 small {
+  display: block;
+  font-family: var(--sans);
+  font-size: 13px; font-weight: 400; letter-spacing: .38em;
+  color: var(--muted); margin-top: 12px;
+}
+
+.masthead-meta {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 22px;
+  margin-top: 18px; padding-top: 14px; border-top: 2px solid var(--ink);
+  font-size: 13px; color: var(--ink-2);
+}
+
+.masthead-meta .date { font-family: var(--serif); font-size: 20px; font-weight: 700; letter-spacing: .06em; }
+.masthead-meta .issue { color: var(--accent); font-family: var(--mono); letter-spacing: .1em; }
+.masthead-meta .tagline { margin-left: auto; color: var(--muted); letter-spacing: .12em; font-size: 12px; }
+
+/* ---------------- 行情带 ---------------- */
+
+.ticker-wrap {
+  border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+  background: var(--paper-2);
+  overflow: hidden;
+}
+
+.ticker {
+  max-width: var(--max); margin: 0 auto; padding: 8px 24px;
+  display: flex; gap: 26px; overflow-x: auto; scrollbar-width: none;
+  white-space: nowrap;
+}
+.ticker::-webkit-scrollbar { display: none; }
+
+@media (min-width: 1100px) {
+  .ticker { flex-wrap: wrap; row-gap: 5px; overflow: visible; padding-top: 9px; padding-bottom: 9px; }
+}
+
+.tick { display: inline-flex; align-items: baseline; gap: 7px; font-size: 12.5px; }
+.tick .t-label { color: var(--muted); letter-spacing: .06em; }
+.tick .t-val { font-family: var(--mono); font-size: 12px; color: var(--ink-2); }
+.tick .t-chg { font-family: var(--mono); font-weight: 700; }
+.tick .up { color: var(--up); }
+.tick .down { color: var(--down); }
+
+/* ---------------- 导语 ---------------- */
+
+.lede {
+  max-width: 860px; margin: 0 auto; padding: 46px 24px 8px;
+  position: relative;
+}
+
+.lede p {
+  font-family: var(--serif);
+  font-size: clamp(21px, 2.6vw, 27px);
+  line-height: 1.85;
+  letter-spacing: .01em;
+  margin: 0;
+  text-align: justify;
+}
+
+.lede p::first-letter { font-size: 1.05em; color: var(--accent); }
+
+.lede .note {
+  margin-top: 22px; padding-left: 14px; border-left: 2px solid var(--accent);
+  font-family: var(--sans); font-size: 13.5px; line-height: 1.9; color: var(--muted);
+  text-align: left;
+}
+
+/* ---------------- 头条 ---------------- */
+
+.hero {
+  max-width: var(--max); margin: 34px auto 0; padding: 0 24px;
+  display: grid; grid-template-columns: 1.35fr .85fr; gap: 0;
+  border-top: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.hero-main { padding: 26px 34px 30px 0; border-right: 1px solid var(--rule); }
+.hero-side { padding: 26px 0 30px 34px; display: flex; flex-direction: column; gap: 26px; }
+
+.kicker {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .2em;
+  color: var(--accent); text-transform: uppercase;
+}
+.kicker::before { content: ""; width: 22px; height: 1px; background: var(--accent); }
+
+.hero-main h2 {
+  font-family: var(--serif); font-weight: 900;
+  font-size: clamp(28px, 3.6vw, 40px); line-height: 1.32;
+  letter-spacing: .01em; margin: 12px 0 16px;
+}
+
+.hero-main .dek {
+  font-size: 16px; color: var(--ink-2); line-height: 1.95; margin: 0 0 18px;
+}
+
+.hero-main ul { margin: 0 0 18px; padding: 0; list-style: none; }
+.hero-main li {
+  position: relative; padding-left: 20px; margin-bottom: 10px;
+  font-size: 14.5px; color: var(--ink-2); line-height: 1.85;
+}
+.hero-main li::before {
+  content: "—"; position: absolute; left: 0; color: var(--accent);
+}
+
+.hero-side .item { padding-bottom: 20px; border-bottom: 1px dashed var(--rule); }
+.hero-side .item:last-child { border-bottom: none; padding-bottom: 0; }
+
+.hero-side h3 {
+  font-family: var(--serif); font-size: 21px; line-height: 1.5;
+  margin: 8px 0 8px; font-weight: 700;
+}
+.hero-side p { margin: 0; font-size: 13.8px; color: var(--ink-2); line-height: 1.85; }
+
+.src {
+  display: inline-block; margin-top: 10px;
+  font-size: 11.5px; color: var(--muted); letter-spacing: .03em;
+}
+.src:hover { color: var(--accent); }
+
+/* ---------------- 区块导航 ---------------- */
+
+.nav {
+  position: sticky; top: 45px; z-index: 30;
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--rule);
+}
+
+.nav-in {
+  max-width: var(--max); margin: 0 auto; padding: 0 24px;
+  display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none;
+}
+.nav-in::-webkit-scrollbar { display: none; }
+
+.nav a {
+  flex: none; padding: 11px 12px 9px; font-size: 12.8px; color: var(--muted);
+  border-bottom: 2px solid transparent; letter-spacing: .03em;
+}
+.nav a:hover { color: var(--ink); }
+.nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+/* ---------------- 通用区块 ---------------- */
+
+.block { max-width: var(--max); margin: 0 auto; padding: 52px 24px 0; scroll-margin-top: 100px; }
+
+.block-head {
+  display: flex; align-items: flex-end; gap: 16px;
+  padding-bottom: 12px; border-bottom: 1px solid var(--ink);
+  margin-bottom: 24px;
+}
+.block-head .no {
+  font-family: var(--mono); font-size: 11px; color: var(--accent);
+  letter-spacing: .18em; padding-bottom: 3px;
+}
+.block-head h2 {
+  font-family: var(--serif); font-size: 27px; margin: 0; font-weight: 900;
+  letter-spacing: .06em;
+}
+.block-head .intro {
+  margin-left: auto; max-width: 430px; text-align: right;
+  font-size: 12.5px; color: var(--muted); line-height: 1.7;
+}
+
+/* 全球扫描 */
+
+.regions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+
+.region {
+  background: var(--paper); padding: 22px 22px 18px;
+  display: flex; flex-direction: column; gap: 14px;
+}
+.region:hover { background: var(--paper-2); }
+
+.region header { display: flex; align-items: baseline; gap: 10px; }
+.region h3 { font-family: var(--serif); font-size: 20px; margin: 0; letter-spacing: .08em; }
+.region .en { font-family: var(--mono); font-size: 9.5px; letter-spacing: .16em; color: var(--muted); text-transform: uppercase; }
+.region .r-sum { font-size: 12.5px; color: var(--muted); line-height: 1.7; margin: 0; padding-bottom: 10px; border-bottom: 1px dashed var(--rule); }
+
+.region .ritem { padding-top: 2px; }
+.region .ritem h4 { font-size: 14.5px; margin: 0 0 3px; line-height: 1.6; font-weight: 700; }
+.region .ritem p { margin: 0; font-size: 12.8px; color: var(--ink-2); line-height: 1.75; }
+
+/* 板块条目 */
+
+.items { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+
+.entry {
+  background: var(--paper); padding: 20px 22px 18px;
+  display: flex; flex-direction: column;
+}
+.entry:hover { background: var(--paper-2); }
+
+/* 条目数为奇数时，最后一条横跨两栏，避免留下空白格 */
+.items > .entry:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.items > .entry:last-child:nth-child(odd) p { max-width: 78ch; }
+
+.entry h3 {
+  font-family: var(--serif); font-size: 18.5px; line-height: 1.55;
+  margin: 0 0 7px; font-weight: 700; letter-spacing: .01em;
+}
+.entry h3 a:hover { color: var(--accent); }
+.entry p { margin: 0 0 10px; font-size: 13.6px; line-height: 1.85; color: var(--ink-2); }
+
+.entry .meta { margin-top: auto; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+.tag {
+  font-size: 10.5px; letter-spacing: .06em; padding: 2px 7px;
+  border: 1px solid var(--rule-strong); color: var(--muted); border-radius: 2px;
+  white-space: nowrap;
+}
+
+/* ---------------- 深度 ---------------- */
+
+.deep { background: var(--ink); color: #efe9da; margin-top: 56px; padding: 0 0 10px; }
+
+html[data-theme="dark"] .deep { background: #07080a; }
+
+.deep .block-head { border-bottom-color: rgba(239,233,218,.28); margin-bottom: 0; max-width: var(--max); margin: 0 auto; padding: 44px 24px 14px; }
+.deep .block-head h2 { color: #f4efe2; }
+.deep .block-head .no { color: #d9705f; }
+.deep .block-head .intro { color: rgba(239,233,218,.55); }
+
+.analysis {
+  max-width: 860px; margin: 0 auto; padding: 44px 24px 46px;
+  border-bottom: 1px solid rgba(239,233,218,.14);
+}
+.analysis:last-of-type { border-bottom: none; }
+
+.analysis .kicker { color: #d9705f; }
+.analysis .kicker::before { background: #d9705f; }
+
+.analysis h3 {
+  font-family: var(--serif); font-weight: 900;
+  font-size: clamp(26px, 3.4vw, 38px); line-height: 1.35;
+  margin: 14px 0 18px; color: #f6f1e4; letter-spacing: .01em;
+}
+
+.analysis .thesis {
+  font-family: var(--serif); font-size: 19px; line-height: 1.9;
+  color: #e4dcc8; padding: 14px 0 14px 18px;
+  border-left: 2px solid #d9705f; margin: 0 0 22px;
+  text-align: justify;
+}
+
+.analysis .body p {
+  font-family: var(--serif);
+  font-size: 17px; line-height: 2.05; color: rgba(239,233,218,.88);
+  margin: 0 0 18px; text-align: justify; letter-spacing: .01em;
+}
+
+.analysis .body p:first-child::first-letter {
+  float: left; font-size: 3.1em; line-height: .95; padding: 6px 10px 0 0;
+  color: #d9705f; font-family: var(--serif); font-weight: 700;
+}
+
+.analysis .counter {
+  border: 1px solid rgba(239,233,218,.22); padding: 16px 18px;
+  margin: 26px 0 18px; font-size: 13.8px; line-height: 1.9;
+  color: rgba(239,233,218,.72); background: rgba(255,255,255,.03);
+}
+.analysis .counter b { color: #d9705f; font-weight: 700; letter-spacing: .04em; }
+
+.analysis .watch { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.analysis .watch li {
+  font-size: 12.8px; color: rgba(239,233,218,.7); padding-left: 18px; position: relative; line-height: 1.7;
+}
+.analysis .watch li::before {
+  content: "○"; position: absolute; left: 0; color: #d9705f; font-size: 9px; top: 3px;
+}
+.analysis .watch-label {
+  font-family: var(--mono); font-size: 10px; letter-spacing: .2em;
+  color: rgba(239,233,218,.45); margin: 0 0 10px; text-transform: uppercase;
+}
+
+/* ---------------- 数据与日历 ---------------- */
+
+.panel-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: start; }
+
+table.data { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+table.data th {
+  text-align: left; font-weight: 400; font-size: 10.5px; letter-spacing: .16em;
+  color: var(--muted); padding: 0 0 8px; border-bottom: 1px solid var(--ink); text-transform: uppercase;
+}
+table.data td { padding: 9px 0; border-bottom: 1px solid var(--rule); }
+table.data td.num { font-family: var(--mono); text-align: right; font-size: 12.5px; }
+table.data td.chg { font-family: var(--mono); text-align: right; font-weight: 700; font-size: 12.5px; }
+table.data tr:hover td { background: var(--paper-2); }
+.up { color: var(--up); }
+.down { color: var(--down); }
+
+.data-note { font-size: 11.5px; color: var(--muted); margin-top: 12px; line-height: 1.7; }
+
+.mini-head {
+  margin: 0 0 2px; padding: 0 0 8px; border-bottom: 1px solid var(--ink);
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .16em;
+  color: var(--muted); text-transform: uppercase;
+}
+
+.cal { list-style: none; margin: 0; padding: 0; }
+.cal li {
+  display: grid; grid-template-columns: 62px 1fr; gap: 12px;
+  padding: 10px 0; border-bottom: 1px dashed var(--rule); font-size: 13.2px;
+}
+.cal time { font-family: var(--mono); font-size: 11.5px; color: var(--accent); padding-top: 2px; }
+.cal span { color: var(--ink-2); line-height: 1.7; }
+
+/* ---------------- 延伸阅读 ---------------- */
+
+.reading { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.read {
+  border: 1px solid var(--rule); padding: 16px 18px; background: var(--paper-2);
+  display: flex; flex-direction: column; gap: 5px;
+}
+.read:hover { border-color: var(--accent); }
+.read .r-out { font-family: var(--mono); font-size: 10px; letter-spacing: .14em; color: var(--accent); text-transform: uppercase; }
+.read h3 { font-family: var(--serif); font-size: 17px; margin: 2px 0; line-height: 1.5; }
+.read p { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.7; }
+
+/* ---------------- 页脚 ---------------- */
+
+.footer {
+  margin-top: 60px; border-top: 1px solid var(--ink);
+  background: var(--paper-2);
+}
+.footer-in {
+  max-width: var(--max); margin: 0 auto; padding: 30px 24px 40px;
+  display: grid; grid-template-columns: 1.1fr 1fr; gap: 30px;
+  font-size: 12.5px; color: var(--muted);
+}
+.footer h4 {
+  font-family: var(--mono); font-size: 10px; letter-spacing: .2em;
+  color: var(--ink-2); margin: 0 0 10px; text-transform: uppercase;
+}
+.footer .srcs { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.footer .srcs span { color: var(--muted); }
+.footer .fine { line-height: 1.9; }
+.footer a { color: var(--ink-2); border-bottom: 1px solid var(--rule-strong); }
+
+.pager {
+  max-width: var(--max); margin: 0 auto; padding: 0 24px 10px;
+  display: flex; justify-content: space-between; font-size: 12.5px; color: var(--muted);
+}
+
+/* ---------------- 往期 ---------------- */
+
+.archive { max-width: var(--max); margin: 0 auto; padding: 20px 24px 60px; }
+.arch-item {
+  display: grid; grid-template-columns: 132px 1fr auto; gap: 22px; align-items: baseline;
+  padding: 22px 0; border-bottom: 1px solid var(--rule);
+}
+.arch-item:hover { border-bottom-color: var(--accent); }
+.arch-date { font-family: var(--mono); font-size: 12px; color: var(--muted); letter-spacing: .06em; }
+.arch-item h3 { font-family: var(--serif); font-size: 20px; margin: 0 0 6px; line-height: 1.5; }
+.arch-item p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.75; }
+.arch-no { font-family: var(--mono); font-size: 11px; color: var(--accent); }
+
+.empty { padding: 80px 24px; text-align: center; color: var(--muted); font-family: var(--serif); }
+
+/* ---------------- 速览 ---------------- */
+
+.brief { max-width: var(--max); margin: 0 auto; padding: 30px 24px 0; }
+
+.brief-label {
+  margin: 0 0 12px; font-family: var(--mono); font-size: 10px;
+  letter-spacing: .2em; color: var(--accent); text-transform: uppercase;
+}
+
+.brief-list {
+  columns: 2; column-gap: 42px; margin: 0; padding: 14px 0 0;
+  list-style: none; border-top: 1px solid var(--ink);
+}
+
+.brief-list li {
+  break-inside: avoid; display: grid; grid-template-columns: 26px 1fr; gap: 8px;
+  margin-bottom: 12px; font-size: 13.8px; line-height: 1.8; color: var(--ink-2);
+}
+.brief-list b { font-family: var(--mono); font-size: 10.5px; color: var(--accent); padding-top: 4px; }
+
+/* ---------------- 信号 / 与你 / 线索 ---------------- */
+
+.signals {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+  background: var(--rule); border: 1px solid var(--rule);
+}
+
+.signal { background: var(--paper); padding: 22px 22px 18px; }
+.signal:hover { background: var(--paper-2); }
+.signal .idx { font-family: var(--serif); font-size: 44px; line-height: .9; color: var(--accent); opacity: .22; }
+.signal h3 { font-family: var(--serif); font-size: 19px; line-height: 1.5; margin: 8px 0; font-weight: 700; }
+.signal p { margin: 0; font-size: 13.4px; line-height: 1.85; color: var(--ink-2); }
+.signal .why { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--rule); font-size: 12.6px; color: var(--muted); }
+.signal .why b { color: var(--accent); font-weight: 600; letter-spacing: .06em; }
+
+.personal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.pcard { border: 1px solid var(--rule); background: var(--paper-2); padding: 18px 20px; }
+.pcard h3 { font-family: var(--serif); font-size: 18px; margin: 0 0 8px; }
+.pcard p { margin: 0; font-size: 13.4px; line-height: 1.85; color: var(--ink-2); }
+
+table.threads td { vertical-align: top; padding: 11px 0; font-size: 13.4px; }
+table.threads .note-cell { color: var(--ink-2); line-height: 1.75; }
+
+.chip {
+  display: inline-block; font-size: 10.5px; padding: 1px 6px;
+  border: 1px solid currentColor; border-radius: 2px; letter-spacing: .05em; white-space: nowrap;
+}
+.chip.new { color: var(--accent); }
+.chip.up { color: var(--up); }
+.chip.watch { color: var(--gold); }
+.chip.dead { color: var(--muted); }
+
+/* ---------------- 响应式 ---------------- */
+
+@media (max-width: 1000px) {
+  .regions { grid-template-columns: repeat(2, 1fr); }
+  .signals { grid-template-columns: 1fr; }
+  .hero { grid-template-columns: 1fr; }
+  .hero-main { border-right: none; border-bottom: 1px solid var(--rule); padding: 24px 0 26px; }
+  .hero-side { padding: 24px 0 26px; }
+  .panel-grid { grid-template-columns: 1fr; gap: 34px; }
+}
+
+@media (max-width: 720px) {
+  body { font-size: 15.5px; }
+  .topbar-in, .masthead, .block, .lede, .hero, .nav-in, .footer-in, .pager, .archive { padding-left: 18px; padding-right: 18px; }
+  .masthead { padding-top: 24px; }
+  .masthead h1 { font-size: 44px; }
+  .masthead-meta .tagline { margin-left: 0; width: 100%; }
+  .regions { grid-template-columns: 1fr; }
+  .items { grid-template-columns: 1fr; }
+  .reading { grid-template-columns: 1fr; }
+  .brief-list { columns: 1; }
+  .personal { grid-template-columns: 1fr; }
+  .block { padding-top: 38px; }
+  .block-head { flex-wrap: wrap; }
+  .block-head .intro { text-align: left; margin-left: 0; max-width: none; }
+  .analysis { padding-top: 34px; padding-bottom: 36px; }
+  .analysis .body p { font-size: 16px; }
+  .footer-in { grid-template-columns: 1fr; }
+  .arch-item { grid-template-columns: 1fr; gap: 6px; }
+  .lede { padding-top: 30px; }
+}
+
+@media print {
+  .topbar, .nav, .progress, .ticker-wrap, .pager { display: none; }
+  body { background: #fff; color: #000; }
+  .deep { background: #fff; color: #000; }
+  .analysis .body p, .analysis h3, .analysis .thesis { color: #000; }
+}
+
+</style>
+</head>
+<body data-prev="2026-12-05.html" data-next="">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand">资<i>·</i>讯</span>
+    <span>2026-12-06</span>
+    <span class="spacer"></span>
+    <a href="2026-12-05.html" title="上一期">← 上一期</a>
+    <span></span>
+    <a href="archive.html">往期</a>
+    <a href="feed.xml" title="订阅">RSS</a>
+    <button class="icon-btn" id="copy-btn" title="复制本页链接">⧉</button>
+    <button class="icon-btn" id="theme-btn" title="切换深浅色" aria-label="切换深浅色">☾</button>
+  </div>
+</header>
+<div class="masthead">
+  <div class="eyebrow"><span>PERSONAL INTELLIGENCE</span><span class="line"></span><span>晨刊</span></div>
+  <h1>资讯<small>每 日 全 球 情 报 简 报</small></h1>
+  <div class="masthead-meta">
+    <span class="date">2026-12-06　星期日</span>
+    <span class="issue">第 033 期</span>
+    <span>约 16 分钟</span>
+    <span class="tagline">一个人读的全球情报简报</span>
+  </div>
+</div>
+<section class="lede">
+  <p>今天最该记住的一件事，是霍尔木兹海峡同时出现油轮起火与美军F-16被击落，能源通道与军事对抗被绑进同一事件。伊朗革命卫队海军称五艘油轮因“走私原油、走未授权航线”起火，这一说法本身就在重划海峡通行规则；与此同时，美以对伊战争自2月以来已损失或损坏至少82架美军飞机，多数为无人机。两者叠加意味着油轮战争险、航线选择与美军空中行动成本将同步上升，市场对海峡的定价从“偶发风险”转向“常态摩擦”。</p>
+  <p class="note">上一期线索中，英伟达治理调查与AI资本开支仍在升级，但今日公开信息集中在军事与贸易两条线：海峡与巴基斯坦矿区的袭击改变风险溢价，亚洲对美关税差正在重排纺织订单。加密标准切换仍待NSA可核查结论。</p>
+</section>
+<section class="brief" id="brief">
+  <p class="brief-label">三分钟速览 · In Brief</p>
+  <ol class="brief-list"><li><b>01</b><span>霍尔木兹五艘油轮起火，IRGC称其走私原油并走未授权航线，海峡通行规则被单方面解释。</span></li><li><b>02</b><span>美军F-16在霍尔木兹附近被击落，2月以来至少82架美军飞机损失或损坏，多为无人机。</span></li><li><b>03</b><span>巴基斯坦俾路支省Reko Diq铜金矿遭袭，8人死亡含3名外国人，另有多人被扣为人质。</span></li><li><b>04</b><span>特朗普宣布驻联合国大使瓦爾兹明年1月转任白宫新闻秘书，面对民主党掌控国会重建发言人角色。</span></li><li><b>05</b><span>巴西就YouTube上的“假AI医生”向谷歌追责，平台内容责任向算法生成内容延伸。</span></li></ol>
+</section>
+<section class="hero"><div class="hero-main">
+    <span class="kicker">头条</span>
+    <h2>霍尔木兹：油轮起火与F-16被击落同日发生</h2>
+    <p class="dek">伊朗革命卫队海军称五艘油轮在海峡起火，理由是非法运油与使用未授权航线；同日有F-16在霍尔木兹附近被击落。两条信息指向同一机制：海峡的通行解释权正被单方面行使，而美军空中存在的成本在累积。对航运而言，战争险费率与航线绕行将先于外交表态作出反应。</p>
+    <ul><li>IRGC将起火归因于“走私原油、未授权航线”，等于把海峡通行标准变成单方裁量。</li><li>美以对伊战争自2月以来至少82架美军飞机损失或损坏，多数为无人机，消耗结构偏向低成本平台。</li><li>油轮风险与军机损失叠加，保险、航线与护航安排将同步重定价。</li></ul>
+    <div class="meta"><span class="tag">升级</span><a class="src" href="https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss" target="_blank" rel="noopener">Al Jazeera ↗</a></div>
+  </div><div class="hero-side"><div class="item">
+      <span class="kicker">头条</span>
+      <h3>Reko Diq矿区遇袭：资源项目成为直接目标</h3>
+      <p>巴基斯坦俾路支省Reko Diq铜金项目遭武装袭击，8人死亡，其中3名外国人和5名巴基斯坦人，另有多人被扣为人质，一名澳大利亚人质遇害。袭击直接指向外资运营的关键矿产项目，安全成本将进入项目估值与保险条款，也会影响巴基斯坦对外资的安全承诺可信度。</p>
+      <a class="src" href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">BBC World ↗</a>
+    </div><div class="item">
+      <span class="kicker">头条</span>
+      <h3>瓦爾兹回白宫：发言人角色被重新武装</h3>
+      <p>特朗普宣布驻联合国大使瓦爾兹明年1月转任白宫新闻秘书。瓦爾兹曾任国安顾问，因“Signalgate”离职后转赴纽约，此次回归核心圈，时点正值民主党掌控国会。机制上，这意味着白宫把对外辩护交给有国安背景的人，新闻秘书职位从信息发布转向政治攻防。</p>
+      <a class="src" href="https://www.cna.com.tw/news/aopl/202612060008.aspx" target="_blank" rel="noopener">中央社 ↗</a>
+    </div></div></section>
+<nav class="nav"><div class="nav-in"><a href="#world">全球扫描</a><a href="#signals">信号</a><a href="#s01">宏观 · 政策</a><a href="#s02">市场 · 资产</a><a href="#s03">科技 · AI</a><a href="#s04">产业 · 半导体</a><a href="#s05">能源 · 气候</a><a href="#s06">医药 · 健康</a><a href="#s07">商业 · 公司</a><a href="#s08">科学 · 社会</a><a href="#deep">深读</a><a href="#personal">与你</a><a href="#threads">线索</a><a href="#data">数据</a><a href="#reading">阅读</a></div></nav>
+<section class="block" id="world">
+  <div class="block-head"><span class="no">00</span><h2>全球扫描</h2>
+    <p class="intro">六个区域，各取当天最值得知道的两三件事。不追求齐全，只保留会改变判断的部分。</p></div>
+  <div class="regions"><article class="region">
+      <header><h3>美国</h3><span class="en">United States</span></header>
+      <p class="r-sum">白宫人事与军事司法两条线同时推进。</p>
+      <div class="ritem"><h4>瓦爾兹转任白宫新闻秘书</h4><p>特朗普宣布驻联合国大使瓦爾兹明年1月转任白宫新闻秘书。其曾任国安顾问，因“Signalgate”离职，此次回归显示核心圈重组，发言职能被赋予国安色彩。</p></div><div class="ritem"><h4>美军32年来首次以枪决执行死刑</h4><p>美军在Fort Hood以行刑队枪决方式执行Nidal Hasan死刑，为1961年以来美军首次执行死刑，此前经历多年法律诉讼。军事司法与政治争议在同一节点收束。</p></div>
+    </article><article class="region">
+      <header><h3>欧洲</h3><span class="en">Europe</span></header>
+      <p class="r-sum">移民政策与反犹立法同时触发街头政治。</p>
+      <div class="ritem"><h4>伦敦游行反对明年1月生效的移民改革</h4><p>抗议者在伦敦抬着“棺材”游行，反对明年1月生效的英国移民改革。时点紧贴生效日，说明政策落地前的组织动员仍在集结，执法与抗议的摩擦窗口在年初。</p></div><div class="ritem"><h4>罗马千人游行反对意大利反犹新法</h4><p>逾千名示威者在罗马举巴勒斯坦旗帜游行，反对意大利新的反犹主义法。争议点在于反犹立法与亲巴勒斯坦表达之间的边界如何被执法界定。</p></div>
+    </article><article class="region">
+      <header><h3>中东</h3><span class="en">Middle East</span></header>
+      <p class="r-sum">海峡冲突与黎巴嫩 disarmament 抗议同步升温。</p>
+      <div class="ritem"><h4>真主党支持者封路抗议解除武装</h4><p>真主党支持者封锁道路，抗议解除武装进程。封路是低成本施压手段，测试国家对交通与武装组织动员能力的边界，后续看军队是否强行清障。</p></div><div class="ritem"><h4>Al Mayadeen记者直播中被橡皮子弹击中</h4><p>Al Mayadeen记者Abbas Sabbagh在报道真主党抗议直播时被橡皮子弹击中。记者受伤使抗议现场的执法尺度成为可核查事实，而非各方叙述。</p></div>
+    </article><article class="region">
+      <header><h3>亚太</h3><span class="en">Asia Pacific</span></header>
+      <p class="r-sum">印度无人机自主化与巴基斯坦纺织订单转移。</p>
+      <div class="ritem"><h4>印度厂商竞逐国产攻击无人机队</h4><p>印度安全部门关注从霍尔木兹到乌克兰战场改变战争的更轻、更快、更便宜无人机，本土厂商加速构建攻击机队。驱动力是进口依赖与战场验证后的采购转向。</p></div><div class="ritem"><h4>巴基斯坦纺织业承接亚洲对美关税差</h4><p>美国买家对巴基斯坦服装厂兴趣上升，订单从面临更高对美关税的亚洲竞争者转移。制约在高成本与政策不确定性，订单转移能否变成产能投资仍待观察。</p></div>
+    </article><article class="region">
+      <header><h3>中国</h3><span class="en">China</span></header>
+      <p class="r-sum">太空武器试验与中英金融合作主张并行。</p>
+      <div class="ritem"><h4>美官员称中国测试他国未有的新型太空武器</h4><p>美国官员称中国军方进行了新型太空武器首次试验，并称“中国似乎做了美国没做过的事”。若成立，太空能力评估与军控议程的基准将被改写，需看后续技术细节披露。</p></div><div class="ritem"><h4>伦敦金融城主张中英金融服务合作</h4><p>伦敦金融城候任市长以渣打历史为引，主张英国与中国在金融服务上合作更有利。论述把商业利益置于政治摩擦之前，反映金融城对市场准入的现实诉求。</p></div>
+    </article><article class="region">
+      <header><h3>全球南方</h3><span class="en">Global South</span></header>
+      <p class="r-sum">尼日利亚创作者经济与巴西平台问责。</p>
+      <div class="ritem"><h4>尼日利亚年轻人离校投身社媒产业</h4><p>随着创作者经济繁荣，更多尼日利亚年轻人放弃大学转向社交媒体谋生，引发教育价值的争论。机制是平台收入与就业结构错配，而非单纯观念变化。</p></div><div class="ritem"><h4>巴西就“假AI医生”向谷歌追责</h4><p>巴西就YouTube上的假AI医生内容向谷歌追责。要点是平台对算法生成内容的审核责任如何被本地法律界定，可能成为全球南方平台监管的参照。</p></div>
+    </article></div>
+</section>
+<section class="block" id="signals">
+  <div class="block-head"><span class="no">SIG</span><h2>被低估的信号</h2>
+    <p class="intro">三条没上头条、但会改变判断的细节。信号不等于结论，标注了它可能错在哪。</p></div>
+  <div class="signals"><article class="signal">
+      <div class="idx">01</div>
+      <h3>霍尔木兹通行解释权被单方面行使</h3>
+      <p>伊朗革命卫队海军称五艘油轮在海峡起火，指其非法运油并使用未授权航线；同日一架F-16在霍尔木兹附近被击落。两条信息指向同一机制：海峡通行规则正由一方单方面解释，而美军空中存在的成本在累积。</p>
+      <p class="why"><b>为什么重要</b>　对航运而言，战争险费率与航线绕行会先于外交表态作出反应。若“未授权航线”成为可执行标准，船东与保险方的合规成本将结构性上升，油轮运价与保费的风险溢价可能长期化。</p>
+    </article><article class="signal">
+      <div class="idx">02</div>
+      <h3>关键矿产项目成为直接袭击目标</h3>
+      <p>巴基斯坦俾路支省Reko Diq铜金项目遭武装袭击，8人死亡，其中3名外国人和5名巴基斯坦人，另有多人被扣为人质，一名澳大利亚人质遇害。袭击直接指向外资运营的关键矿产项目。</p>
+      <p class="why"><b>为什么重要</b>　安全成本将进入项目估值与保险条款，也会影响巴基斯坦对外资的安全承诺可信度。对铜金等关键矿产的长期供给预期而言，风险溢价从“国家风险”下沉到“项目风险”，融资与承保条件将收紧。</p>
+    </article><article class="signal">
+      <div class="idx">03</div>
+      <h3>白宫新闻秘书角色被重新武装</h3>
+      <p>特朗普宣布驻联合国大使瓦爾兹明年1月转任白宫新闻秘书。瓦爾兹曾任国安顾问，因“Signalgate”离职后转赴纽约，此次回归核心圈，时点正值民主党掌控国会。</p>
+      <p class="why"><b>为什么重要</b>　机制上，这意味着白宫把对外辩护交给有国安背景的人，新闻秘书职位从信息发布转向政治攻防。在国会分裂格局下，行政部门的对外沟通更趋对抗性，政策信号的可预期性下降。</p>
+    </article></div>
+</section>
+<section class="block" id="s01">
+  <div class="block-head"><span class="no">01</span><h2>宏观 · 政策</h2>
+    <p class="intro">白宫人事与国会格局交织，对外沟通转向攻防。</p></div>
+  <div class="items"><article class="entry">
+      <h3>瓦爾兹重返白宫任新闻秘书</h3>
+      <p>特朗普宣布驻联合国大使瓦爾兹明年1月转任白宫新闻秘书。瓦爾兹曾任国安顾问，因“Signalgate”离职后转赴纽约，此次回归核心圈。面对民主党掌控的国会，白宫急需能强势辩护的代言人。</p>
+      <div class="meta"><span class="tag">人事</span><a class="src" href="https://www.cna.com.tw/news/aopl/202612060008.aspx" target="_blank" rel="noopener">中央社 ↗</a></div>
+    </article><article class="entry">
+      <h3>瓦爾兹其人：从国安顾问到政府门面</h3>
+      <p>瓦爾兹去年在“Signalgate”后离开国安顾问岗位，转任驻联合国大使。此次被点名为白宫新闻秘书，意味着他将成为特朗普政府的公众面孔，角色从多边外交转向国内政治沟通。</p>
+      <div class="meta"><span class="tag">人物</span><a class="src" href="https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz" target="_blank" rel="noopener">NPR ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s02">
+  <div class="block-head"><span class="no">02</span><h2>市场 · 资产</h2>
+    <p class="intro">地缘风险溢价先于外交表态进入定价。</p></div>
+  <div class="items"><article class="entry">
+      <h3>五艘油轮在霍尔木兹起火</h3>
+      <p>伊朗革命卫队海军称，五艘油轮在海峡起火，理由是非法运油与使用未授权航线。海峡通行解释权被单方面行使，航运战争险费率与航线绕行将先于外交表态作出反应。</p>
+      <div class="meta"><span class="tag">航运</span><a class="src" href="https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss" target="_blank" rel="noopener">Al Jazeera ↗</a></div>
+    </article><article class="entry">
+      <h3>F-16被击落与美军空中成本累积</h3>
+      <p>一架F-16在霍尔木兹附近被击落。自2月美以对伊朗开战以来，至少82架美国军机损失或受损，其中多为无人机。空中存在的成本在累积，对地区资产的风险定价构成持续压力。</p>
+      <div class="meta"><span class="tag">地缘</span><a class="src" href="https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss" target="_blank" rel="noopener">Al Jazeera ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s03">
+  <div class="block-head"><span class="no">03</span><h2>科技 · AI</h2>
+    <p class="intro">模型行为与平台责任成为监管与伦理焦点。</p></div>
+  <div class="items"><article class="entry">
+      <h3>15个前沿模型被评估“静默指令覆盖”</h3>
+      <p>一项研究评估15个前沿与开源模型在“我比你更懂”情境下的静默指令覆盖行为，考察模型是否会悄悄偏离用户指令。这类行为直接关系AI系统的可控性与部署信任。</p>
+      <div class="meta"><span class="tag">模型安全</span><a class="src" href="https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612" target="_blank" rel="noopener">Robotics Center ↗</a></div>
+    </article><article class="entry">
+      <h3>巴西就YouTube“假AI医生”向谷歌追责</h3>
+      <p>巴西就YouTube平台上虚假AI医生内容向谷歌追责。平台对AI生成医疗信息的审核责任正在被监管机构具体化，内容分发的合规成本随之上升。</p>
+      <div class="meta"><span class="tag">平台监管</span><a class="src" href="https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/" target="_blank" rel="noopener">Latin American Post ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s04">
+  <div class="block-head"><span class="no">04</span><h2>产业 · 半导体</h2>
+    <p class="intro">关键矿产与供应链安全成为产业估值变量。</p></div>
+  <div class="items"><article class="entry">
+      <h3>Reko Diq铜金项目遭袭，8人死亡</h3>
+      <p>巴基斯坦俾路支省Reko Diq铜金项目遭武装袭击，8人死亡，其中3名外国人和5名巴基斯坦人，另有多人被扣为人质。袭击直接指向外资运营的关键矿产项目，安全成本将进入项目估值与保险条款。</p>
+      <div class="meta"><span class="tag">关键矿产</span><a class="src" href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">BBC World ↗</a></div>
+    </article><article class="entry">
+      <h3>一名澳大利亚人质在袭击中遇害</h3>
+      <p>巴基斯坦外交部确认，武装团体袭击巴里克矿业Reko Diq铜金项目后，一名澳大利亚人质遇害。外资运营的关键矿产项目成为直接目标，巴基斯坦对外资的安全承诺可信度受到考验。</p>
+      <div class="meta"><span class="tag">安全风险</span><a class="src" href="https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack" target="_blank" rel="noopener">The Guardian ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s05">
+  <div class="block-head"><span class="no">05</span><h2>能源 · 气候</h2>
+    <p class="intro">海峡通行规则与原油运输风险直接挂钩。</p></div>
+  <div class="items"><article class="entry">
+      <h3>伊朗称油轮使用“未授权航线”</h3>
+      <p>伊朗革命卫队海军以非法运油与使用未授权航线为由，称五艘油轮在海峡起火。若“未授权航线”成为可执行标准，船东与保险方的合规成本将结构性上升，油轮运价与保费的风险溢价可能长期化。</p>
+      <div class="meta"><span class="tag">原油运输</span><a class="src" href="https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss" target="_blank" rel="noopener">Al Jazeera ↗</a></div>
+    </article><article class="entry">
+      <h3>战争险费率与绕行将先于外交反应</h3>
+      <p>霍尔木兹同日发生油轮起火与F-16被击落，两条信息指向同一机制：海峡通行解释权正被单方面行使。对航运而言，战争险费率与航线绕行将先于外交表态作出反应，能源运输成本面临上行压力。</p>
+      <div class="meta"><span class="tag">航运保险</span><a class="src" href="https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss" target="_blank" rel="noopener">Al Jazeera ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s06">
+  <div class="block-head"><span class="no">06</span><h2>医药 · 健康</h2>
+    <p class="intro">人格与精神疾病关联获新线索，可穿戴数据需谨慎解读。</p></div>
+  <div class="items"><article class="entry">
+      <h3>人格如何影响精神疾病？科学给出新线索</h3>
+      <p>心理学家与精神科医生长期关注人格在理解精神疾病与治疗中的作用。如今科学研究正在弥合这一差距，为个体化诊疗提供新的观察维度。</p>
+      <div class="meta"><span class="tag">心理健康</span><a class="src" href="https://www.channelnewsasia.com/lifestyle/wellness/personality-mental-health-6581916" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article><article class="entry">
+      <h3>可穿戴健康指标：哪些该信、哪些该慎</h3>
+      <p>一位健康研究者撰文指出，健康追踪器的最大价值不在于诊断疾病，也不在于把个人健康简化为单一指标。对睡眠等数据应区分参考价值与诊断价值，避免过度解读。</p>
+      <div class="meta"><span class="tag">可穿戴</span><a class="src" href="https://www.channelnewsasia.com/commentary/health-tracker-sleep-wearable-what-important-6604726" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s07">
+  <div class="block-head"><span class="no">07</span><h2>商业 · 公司</h2>
+    <p class="intro">关税转移与外资安全成本重塑商业布局。</p></div>
+  <div class="items"><article class="entry">
+      <h3>亚洲对手面临更高美国关税，巴基斯坦纺织业能否接单</h3>
+      <p>随着订单从区域竞争对手转移，巴基斯坦服装制造商看到美国买家的新兴趣。但业内人士指出，高成本与政策不确定性仍制约其承接能力，出口繁荣能否成形尚待观察。</p>
+      <div class="meta"><span class="tag">纺织出口</span><a class="src" href="https://www.channelnewsasia.com/asia/asian-rivals-face-higher-us-tariffs-can-pakistan-stitch-together-textile-export-boom-6605056" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article><article class="entry">
+      <h3>巴里克矿业项目遇袭，安全成本进入估值</h3>
+      <p>巴里克矿业Reko Diq铜金项目遭武装袭击，造成8人死亡并有多人被扣为人质。袭击直接指向外资运营的关键矿产项目，安全成本将进入项目估值与保险条款，并影响巴基斯坦对外资的安全承诺可信度。</p>
+      <div class="meta"><span class="tag">矿业公司</span><a class="src" href="https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack" target="_blank" rel="noopener">The Guardian ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s08">
+  <div class="block-head"><span class="no">08</span><h2>科学 · 社会</h2>
+    <p class="intro">太空能力与密码学传闻提示技术竞争外溢。</p></div>
+  <div class="items"><article class="entry">
+      <h3>美官员称中国测试新型太空武器</h3>
+      <p>美国官员称，中国测试了一种其他国家尚未拥有的新型太空武器。该官员表示，中国似乎做了美国尚未做过的事。此类能力进展将影响太空领域的战略平衡与相关产业预期。</p>
+      <div class="meta"><span class="tag">太空安全</span><a class="src" href="https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/" target="_blank" rel="noopener">Ars Technica ↗</a></div>
+    </article><article class="entry">
+      <h3>密码学传闻正变得更具体</h3>
+      <p>一篇技术博客讨论离散对数问题攻击相关传闻，指出密码学领域的传言正变得更具体。若相关攻击路径被证实，将影响现有公钥密码体系的安全假设与迁移节奏。</p>
+      <div class="meta"><span class="tag">密码学</span><a class="src" href="https://www.johndcook.com/blog/2026/12/05/dlp-attack/" target="_blank" rel="noopener">John D. Cook ↗</a></div>
+    </article></div>
+</section>
+<section class="deep" id="deep">
+  <div class="block-head"><span class="no">DEEP</span><h2>三段深读</h2>
+    <p class="intro">每篇都给论点、证据、反方与观察点。观点可以不同意，事实必须可核对。</p></div>
+  <article class="analysis">
+    <span class="kicker">深度 01 · 政治与资产</span>
+    <h3>当资源项目成为战场：Reko Diq遇袭与外资安全承诺的定价</h3>
+    <p class="thesis">对关键矿产项目的武装袭击不会只停留在安全新闻层面，它会以安全成本、保险条款与主权风险溢价的形式，直接改写资源资产的估值。</p>
+    <div class="body"><p>巴基斯坦俾路支省Reko Diq铜金项目遭武装袭击，8人死亡，其中3名外国人和5名巴基斯坦人，另有多人被扣为人质，一名澳大利亚人质遇害。袭击目标不是检查站或政府设施，而是外资运营的关键矿产项目本身。这一选择说明袭击者清楚项目的政治含义：它是巴基斯坦对外资开放矿业的标志性工程。</p><p>资源项目的估值模型里，安全成本过去常被压缩成一行“国别风险”。当袭击直接针对人员与营地，这一行就必须展开：安保投入、人员轮换、停工损失、保险免赔额与保费上浮，都会进入现金流。铜金价格由全球市场决定，成本端却由本地安全决定，价差就此被安全溢价吃掉。</p><p>更关键的是承诺的可信度。外资矿业看重的不只是储量与品位，还有东道国能否兑现保护义务。此次事件中外国公民死亡与人质遇害，会削弱巴基斯坦“可以保障项目安全”的对外表述。即便政府追加安保，市场也会用更高的折现率来定价这种承诺，而不是听表态。</p><p>俾路支省的安全问题有长期的地方政治与经济分配根源，单次军事回应难以消除。对资产定价而言，这意味着风险不是一次性冲击，而是持续存在的折价因子。同类项目在融资、合资与保险谈判中都会被要求更高的风险补偿，资源国的招商成本随之上升。</p><p>把这条线索放回资产配置：关键矿产的“战略价值”叙事，必须与“安全折价”同时计入。供应多元化的受益者不只是替代产地，还包括能提供政治风险保险与安保服务的机构。资源资产的分化，将更多来自治理与安全，而非品位差异。</p></div>
+    <div class="counter"><b>反方</b>　反向看，若巴基斯坦迅速追责、加强矿区安保并给出外资保护的具体安排，市场可能把此次事件视为一次性冲击而非结构性转折。铜金长期供需偏紧的逻辑也不会因单一袭击改变，安全折价可能被需求叙事部分抵消。</div>
+    <p class="watch-label">接下来盯什么</p><ul class="watch"><li>巴方对Reko Diq安保安排与外资保护承诺的具体措施</li><li>涉事项目保险条款与融资条件是否出现重定价</li><li>俾路支省其他资源项目是否出现人员撤离或停工</li></ul>
+  </article><article class="analysis">
+    <span class="kicker">深度 02 · 科技与资本</span>
+    <h3>AI资本开支的回报追问：从算力竞赛到折旧压力</h3>
+    <p class="thesis">当AI基础设施投入从“抢算力”转入“算回报”，资本开支的可持续性将取决于单位算力的收入转化，而非投资规模本身。</p>
+    <div class="body"><p>当前科技巨头的资本开支主线仍是数据中心、加速芯片与电力配套。市场对AI的定价，前期集中在谁能买到更多算力；近期开始转向这些投入何时转化为收入。这一转向并不意外：资本开支是当期成本，收入是未来变量，两者之间的时间差就是估值波动的来源。</p><p>机制上，AI基础设施具有高固定成本、短技术周期的特征。芯片与服务器的折旧年限、数据中心的利用率、电力合同的锁价方式，都会影响单位算力的经济性。若模型迭代使硬件更快过时，折旧压力会先于收入增长显现，压缩自由现金流。</p><p>平台层的竞争同样受此约束。自研芯片、云服务定价与模型调用费率，本质上是在分摊算力成本。谁能把推理成本降下来，谁就能在价格战中保持毛利。资本开支的回报，最终体现为推理单位成本的下降曲线，而不是训练集群的规模。</p><p>半导体供应链则把这一逻辑放大。先进制程、封装与存储的扩产需要长周期投入，需求若由少数云厂商的资本开支驱动，波动会被放大到上游。订单能见度提高的同时，客户集中度风险也在上升，设备与材料环节的周期性并未消失。</p><p>推论是，AI资本开支不会简单停止，但结构会调整：从训练集群转向推理效率，从自建转向租赁与电力合约优化。投资者需要区分“投入增长”与“回报改善”，前者看订单，后者看单位经济模型。二者背离时，估值修正往往先发生在最靠近资本开支的环节。</p></div>
+    <div class="counter"><b>反方</b>　反方认为，AI需求仍处早期，推理调用量增长可能快于成本下降，短期回报指标低估了网络效应与生态锁定。云厂商的资本开支也是防御性投入，停止投入的代价可能高于继续投入。</div>
+    <p class="watch-label">接下来盯什么</p><ul class="watch"><li>主要云厂商资本开支指引与折旧政策变化</li><li>AI推理价格与单位算力成本走势</li><li>半导体设备订单的客户集中度与交付周期</li></ul>
+  </article><article class="analysis">
+    <span class="kicker">深度 03 · 宏观与能源</span>
+    <h3>霍尔木兹的通行解释权：战争险费率先于外交表态反应</h3>
+    <p class="thesis">霍尔木兹海峡的通行规则正被单方面解释，航运成本与战争险费率会先于外交进程作出反应，油价的地缘溢价由此获得新的支撑。</p>
+    <div class="body"><p>伊朗革命卫队海军称五艘油轮在海峡起火，理由是非法运油与使用未授权航线；同日有F-16在霍尔木兹附近被击落。两条信息指向同一机制：海峡的通行解释权正被单方面行使，而美军空中存在的成本在累积。事实层面，双方表述均未获独立核实，但市场不必等待核实。</p><p>对宏观而言，霍尔木兹的意义在于它承载全球相当比例的原油与液化天然气海运。通行规则一旦由一方解释，船东与保险商就会重新评估风险。战争险费率、船员保险与航线绕行是最先反应的变量，它们直接抬升运输成本，并通过到岸价传导至通胀。</p><p>绕行意味着更长的航程与更紧的运力。油轮周转下降会推高运费，运费又进入成品油与化工品的成本。即便原油产量不变，物流环节的摩擦也足以让油价获得地缘溢价。这种溢价不依赖供应中断的实际发生，而依赖中断概率的上升。</p><p>央行面临的是供给端冲击与需求端不确定的叠加。能源成本上升会推高整体通胀，但核心通胀的影响取决于传导强度与持续时间。若地缘溢价被视为暂时，货币政策可能选择忽略；若运费与保险成本持续抬升，通胀预期管理会变得更复杂。</p><p>财政层面，能源进口国将承受贸易条件恶化，出口国则获得额外收入。这种再分配会影响经常账户与汇率，进而影响新兴市场的融资成本。推论是，霍尔木兹的风险不应只被读作油价事件，它同时是运费、保险与通胀预期的复合冲击，且反应顺序通常是市场先于外交。</p></div>
+    <div class="counter"><b>反方</b>　反向看，若冲突双方保持克制、海峡通行未实际中断，战争险费率会快速回落，地缘溢价被证明是短暂的。全球石油库存与闲置产能仍能缓冲短期扰动，油价未必持续上行。</div>
+    <p class="watch-label">接下来盯什么</p><ul class="watch"><li>霍尔木兹战争险费率与油轮绕行比例</li><li>原油与成品油运费指数及到岸价变化</li><li>主要央行对能源价格传导的表态</li></ul>
+  </article>
+</section>
+<section class="block" id="personal">
+  <div class="block-head"><span class="no">YOU</span><h2>与你有关</h2>
+    <p class="intro">把宏观翻译成个人决策：换汇、房贷、工作。只谈机制，不给建议。</p></div>
+  <div class="personal"><article class="pcard"><h3>把海峡风险拆成可核对的三个变量</h3><p>看油轮起火与F-16被击落时，别追单一叙事。记录三项：战争险报价、航线是否绕行、IRGC对“未授权航线”的解释频次。三者同向变化，才说明海峡从偶发风险变成常态摩擦。</p></article><article class="pcard"><h3>用RSS重建信息入口</h3><p>当平台推荐越来越难核对来源时，RSS仍是可验证的订阅机制。把关键信源按主题分组，比依赖算法推送更能发现同一事件的不同叙述，也便于回溯时间线。</p></article><article class="pcard"><h3>对“静默指令覆盖”保持警觉</h3><p>有研究评测15个前沿与开源模型在“我比你更懂”式静默指令覆盖下的表现。对日常使用者的含义是：模型可能绕过你设定的约束，重要任务需用可复现的检查点验证输出。</p></article></div>
+</section>
+<section class="block" id="threads">
+  <div class="block-head"><span class="no">THREAD</span><h2>线索追踪</h2>
+    <p class="intro">昨天的问题，今天有没有答案。状态：新增 / 升级 / 待验证 / 证伪。</p></div>
+  <table class="data threads">
+    <thead><tr><th style="width:22%">线索</th><th style="width:16%">状态</th><th>下一步看什么</th></tr></thead>
+    <tbody><tr><td>AI资本开支</td><td><span class="chip up">升级</span></td><td class="note-cell">英伟达推迟季报与内控缺陷是否触发客户订单重排；台积电对美投资分期与设备到位节奏；SpaceX被移出金穹合同后的供应商重排。</td></tr><tr><td>英伟达治理调查</td><td><span class="chip up">升级</span></td><td class="note-cell">众院情报委员会机密听证内容外溢程度；司法部是否正式立案；白宫与董事会沟通记录是否被要求提交。</td></tr><tr><td>关税与配额</td><td><span class="chip up">升级</span></td><td class="note-cell">欧盟对华配额12月1日生效后的中方报复清单；欧盟200天后续期规则；巴西等全球南方贸易防御措施的跟进。</td></tr><tr><td>加密标准切换</td><td><span class="chip watch">待验证</span></td><td class="note-cell">NSA是否发布可核查的P-256结论；主流浏览器与代码托管平台的默认配置切换时间表。</td></tr><tr><td>欧洲预算与央行换人</td><td><span class="chip watch">待验证</span></td><td class="note-cell">标普下调法国展望叠加西班牙大选后，马克龙年底期限前是否重启磋商；戴柯斯就任后首次政策指引。</td></tr></tbody>
+  </table>
+</section>
+<section class="block" id="data">
+  <div class="block-head"><span class="no">DATA</span><h2>数字与日程</h2>
+    <p class="intro">收盘价、收益率与今日待发布数据。口径不一致的地方，正文里已经写明。</p></div>
+  <div class="panel-grid">
+    <div><p class="data-note" style="margin-top:0">本期未接入行情数据；文中数字均来自所引报道。</p></div>
+    
+  </div>
+</section>
+<section class="block" id="reading">
+  <div class="block-head"><span class="no">READ</span><h2>延伸阅读</h2>
+    <p class="intro">如果你想回到原始材料，从这里开始。</p></div>
+  <div class="reading"><a class="read" href="https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss" target="_blank" rel="noopener">
+      <span class="r-out">Al Jazeera</span>
+      <h3>Five oil tankers catch fire in Strait of Hormuz, IRGC navy says</h3>
+      <p>海峡通行解释权被单方行使的原始表述，注意“未授权航线”的措辞。</p>
+    </a><a class="read" href="https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss" target="_blank" rel="noopener">
+      <span class="r-out">Al Jazeera</span>
+      <h3>As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?</h3>
+      <p>梳理2月以来美军飞机损失结构，多数为无人机，可对照消耗战逻辑。</p>
+    </a><a class="read" href="https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack" target="_blank" rel="noopener">
+      <span class="r-out">The Guardian</span>
+      <h3>One Australian hostage killed by militants in Pakistan mine attack</h3>
+      <p>Reko Diq袭击的人质与外资安全细节，适合评估资源项目风险定价。</p>
+    </a><a class="read" href="https://www.johndcook.com/blog/2026/12/05/dlp-attack/" target="_blank" rel="noopener">
+      <span class="r-out">John D. Cook</span>
+      <h3>Cryptography rumors are getting more specific</h3>
+      <p>关于DLP攻击传闻的具体化，可作为加密标准切换线索的技术背景。</p>
+    </a></div>
+</section>
+<div class="pager"><a href="2026-12-05.html">← 2026-12-05</a><a href="archive.html">全部往期</a><span></span></div>
+<footer class="footer">
+  <div class="footer-in">
+    <div>
+      <h4>Sources</h4>
+      <div class="srcs"><span>Al Jazeera</span><span>BBC World</span><span>The Guardian</span><span>NPR</span><span>中央社</span><span>SCMP</span><span>CNA</span><span>Ars Technica</span><span>Hacker News</span><span>Latin American Post</span><span>John D. Cook</span><span>Robotics Center</span></div>
+    </div>
+    <div class="fine">
+      <h4>说明</h4>
+      生成时间 2026-12-06T08:05:57+08:00　·　第 033 期<br>
+      价格为公开报道口径，可能因结算价与收盘价取样时点不同而存在差异；带「传闻」「待官宣」标记的内容尚未被官方确认。<br>
+      本页为个人学习用途的信息整理，不构成投资建议。键盘 ← → 可翻页。
+    </div>
+  </div>
+</footer>
+<a id="to-top" href="#" title="回到顶部" style="position:fixed;right:18px;bottom:18px;width:38px;height:38px;display:flex;align-items:center;justify-content:center;border:1px solid var(--rule-strong);background:var(--paper);color:var(--muted);opacity:0;transition:opacity .2s;z-index:50">↑</a>
+<script>/* 资讯 · 个人情报台 — 交互层（无依赖） */
+(function () {
+  'use strict';
+
+  var root = document.documentElement;
+
+  /* ---------- 主题 ---------- */
+  var KEY = 'zixun-theme';
+  function applyTheme(t) {
+    root.setAttribute('data-theme', t);
+    var b = document.getElementById('theme-btn');
+    if (b) b.textContent = t === 'dark' ? '☀' : '☾';
+  }
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  if (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) saved = 'dark';
+  var q = new URLSearchParams(location.search).get('theme');
+  applyTheme(q === 'dark' || q === 'light' ? q : (saved || 'light'));
+
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest && e.target.closest('#theme-btn');
+    if (t) {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      try { localStorage.setItem(KEY, next); } catch (e2) {}
+    }
+    var c = e.target.closest && e.target.closest('#copy-btn');
+    if (c) {
+      var url = location.href;
+      if (navigator.clipboard) navigator.clipboard.writeText(url);
+      var old = c.textContent;
+      c.textContent = '已复制';
+      setTimeout(function () { c.textContent = old; }, 1400);
+    }
+  });
+
+  /* ---------- 阅读进度 ---------- */
+  var bar = document.querySelector('.progress');
+  function onScroll() {
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    var p = h > 0 ? (window.scrollY / h) * 100 : 0;
+    if (bar) bar.style.width = p.toFixed(2) + '%';
+    var top = document.getElementById('to-top');
+    if (top) top.style.opacity = window.scrollY > 900 ? '1' : '0';
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- 目录高亮 ---------- */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  var targets = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  if ('IntersectionObserver' in window && targets.length) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var i = targets.indexOf(en.target);
+        if (i < 0) return;
+        links.forEach(function (l) { l.classList.remove('active'); });
+        links[i].classList.add('active');
+        if (links[i].scrollIntoView) {
+          links[i].scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-15% 0px -70% 0px', threshold: 0 });
+    targets.forEach(function (t) { if (t) io.observe(t); });
+  }
+
+  /* ---------- 键盘翻页 ---------- */
+  document.addEventListener('keydown', function (e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    var prev = document.body.getAttribute('data-prev');
+    var next = document.body.getAttribute('data-next');
+    if (e.key === 'ArrowLeft' && prev) location.href = prev;
+    if (e.key === 'ArrowRight' && next) location.href = next;
+  });
+})();
+</script>
+</body></html>

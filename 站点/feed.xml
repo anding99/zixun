@@ -5,8 +5,15 @@
   <link href="https://anding99.github.io/zixun/feed.xml" rel="self"/>
   <link href="https://anding99.github.io/zixun/"/>
   <id>https://anding99.github.io/zixun/</id>
-  <updated>2026-12-05T01:23:33+00:00</updated>
+  <updated>2026-12-06T00:05:57+00:00</updated>
   <author><name>个人情报台</name></author>
+  <entry>
+    <title>第033期 · 2026-12-06</title>
+    <link href="https://anding99.github.io/zixun/2026-12-06.html"/>
+    <id>https://anding99.github.io/zixun/2026-12-06.html</id>
+    <updated>2026-12-06T07:30:00+08:00</updated>
+    <summary type="html">今天最该记住的一件事，是霍尔木兹海峡同时出现油轮起火与美军F-16被击落，能源通道与军事对抗被绑进同一事件。伊朗革命卫队海军称五艘油轮因“走私原油、走未授权航线”起火，这一说法本身就在重划海峡通行规则；与此同时，美以对伊战争自2月以来已损失或损坏至少82架美军飞机，多数为无人机。两者叠加意味着油轮战争险、航线选择与美军空中行动成本将同步上升，市场对海峡的定价从“偶发风险”转向“常态摩擦”。</summary>
+  </entry>
   <entry>
     <title>第032期 · 2026-12-05</title>
     <link href="https://anding99.github.io/zixun/2026-12-05.html"/>
@@ -209,12 +216,5 @@
     <id>https://anding99.github.io/zixun/2026-11-07.html</id>
     <updated>2026-11-07T07:30:00+08:00</updated>
     <summary type="html">今天最该记住的是：AI 交易的定价逻辑正在从“算力无限需求”转向“资本开支可承受性”，而这一转折由政治事件触发——民主党中期选举大胜后，全球股市因“AI 大忧虑”下挫，随后又部分反弹，说明市场并未形成新共识，只是在重新给风险定价。同一逻辑链上，OpenAI 以 1.25 万亿美元估值融资 110 亿美元，阿姆斯特丹的微软数据中心工地被抗议者闯入，巴拉圭总统因银行危机被弹劾，三条新闻分别对应资本、社会许可与主权信用三个约束条件。</summary>
-  </entry>
-  <entry>
-    <title>第003期 · 2026-11-06</title>
-    <link href="https://anding99.github.io/zixun/2026-11-06.html"/>
-    <id>https://anding99.github.io/zixun/2026-11-06.html</id>
-    <updated>2026-11-06T07:30:00+08:00</updated>
-    <summary type="html">今天最该记住的一件事：AI 交易第一次因政治变量而非利率变量被迫重新定价。中期选举后市场预期数据中心建设与 AI 行业将面临更严审查，科技股单日蒸发约 2 万亿美元，标普 500 跌 4.4%，为 2025 年「解放日」以来最惨一天。这意味着过去两年支撑美股估值的算力叙事，开始被选举政治与监管不确定性折价；同时 Anthropic 的 IPO 时点被投资人质疑，IREN 推迟部分微软 AI 基础设施交付，产业链从叙事层向交付层传导。今晚英国央行决议与周五美伊谈判窗口，是另两条可验证线索。</summary>
   </entry>
 </feed>
