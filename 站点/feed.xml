@@ -5,8 +5,15 @@
   <link href="https://anding99.github.io/zixun/feed.xml" rel="self"/>
   <link href="https://anding99.github.io/zixun/"/>
   <id>https://anding99.github.io/zixun/</id>
-  <updated>2026-12-06T01:09:45+00:00</updated>
+  <updated>2026-12-07T04:23:21+00:00</updated>
   <author><name>个人情报台</name></author>
+  <entry>
+    <title>第034期 · 2026-12-07</title>
+    <link href="https://anding99.github.io/zixun/2026-12-07.html"/>
+    <id>https://anding99.github.io/zixun/2026-12-07.html</id>
+    <updated>2026-12-07T07:30:00+08:00</updated>
+    <summary type="html">今天最该记住的一件事：AI对现有加密体系的现实威胁已经开始被市场定价，而不是停留在论文里。比特币在近三年低点徘徊，直接原因是市场担忧AI进展可能破解当前加密系统，资金转向资安股等避险资产。这条线索与上一期“加密标准切换”的待验证状态咬合：真正决定资产价格的不是NSA是否发布P-256结论，而是主流浏览器与代码托管平台何时切换默认配置。同一天，纽约证交所与纳斯达克启动23小时交易，亚洲时段被纳入美股撮合，香港流动性面临分流。技术标准与交易时段这两项基础设施级变动同日推进，比任何单一政治新闻都更能定义接下来一个季度的市场结构。</summary>
+  </entry>
   <entry>
     <title>第033期 · 2026-12-06</title>
     <link href="https://anding99.github.io/zixun/2026-12-06.html"/>
@@ -209,12 +216,5 @@
     <id>https://anding99.github.io/zixun/2026-11-08.html</id>
     <updated>2026-11-08T07:30:00+08:00</updated>
     <summary type="html">今天最该记住的一件事：以色列总统把组阁优先权交给反对派艾森科特而非内坦雅胡，这可能是内坦雅胡时代结束的起点。赫佐格在周六晚宣布授权艾森科特28天组建联盟，前提是拿到61席；内坦雅胡阵营未获多数，但仍是议会最大单一政党之一，组阁失败则可能触发第三次选举。这一变化直接牵动加沙战后安排与美伊降级路径：若耶路撒冷进入看守状态，任何需要内阁批准的安全让步都会推迟，油价的风险溢价因此难以快速消退。</summary>
-  </entry>
-  <entry>
-    <title>第004期 · 2026-11-07</title>
-    <link href="https://anding99.github.io/zixun/2026-11-07.html"/>
-    <id>https://anding99.github.io/zixun/2026-11-07.html</id>
-    <updated>2026-11-07T07:30:00+08:00</updated>
-    <summary type="html">今天最该记住的是：AI 交易的定价逻辑正在从“算力无限需求”转向“资本开支可承受性”，而这一转折由政治事件触发——民主党中期选举大胜后，全球股市因“AI 大忧虑”下挫，随后又部分反弹，说明市场并未形成新共识，只是在重新给风险定价。同一逻辑链上，OpenAI 以 1.25 万亿美元估值融资 110 亿美元，阿姆斯特丹的微软数据中心工地被抗议者闯入，巴拉圭总统因银行危机被弹劾，三条新闻分别对应资本、社会许可与主权信用三个约束条件。</summary>
   </entry>
 </feed>

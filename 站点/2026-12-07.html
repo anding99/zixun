@@ -1,0 +1,967 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>资讯 · 2026-12-07 · 第034期</title>
+<meta name="description" content="今天最该记住的一件事：AI对现有加密体系的现实威胁已经开始被市场定价，而不是停留在论文里。比特币在近三年低点徘徊，直接原因是市场担忧AI进展可能破解当前加密系统，资金转向资安股等避险资产。这条线索与上一期“加密标准切换”的待验证状态咬合：真正决定资产价格的不是NSA是否发布P-256结论，而是主流浏">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="资讯 · 2026-12-07 · 第034期">
+<meta property="og:description" content="今天最该记住的一件事：AI对现有加密体系的现实威胁已经开始被市场定价，而不是停留在论文里。比特币在近三年低点徘徊，直接原因是市场担忧AI进展可能破解当前加密系统，资金转向资安股等避险资产。这条线索与上一期“加密标准切换”的待验证状态咬合：真正决定资产价格的不是NSA是否发布P-256结论，而是主流浏">
+<meta property="og:type" content="article">
+<link rel="alternate" type="application/atom+xml" title="资讯 · 每日更新" href="feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23a8382a'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%23f7f3ea' font-family='serif'%3E%E8%AE%AF%3C/text%3E%3C/svg%3E">
+<style>
+/* ============================================================
+   资讯 · 个人情报台
+   手工排版的编辑部风格：纸色、墨色、朱红。
+   ============================================================ */
+
+:root {
+  --paper: #f7f3ea;
+  --paper-2: #fbf8f1;
+  --ink: #16171b;
+  --ink-2: #3c3a34;
+  --muted: #726c5e;
+  --rule: #ddd4c1;
+  --rule-strong: #c3b79d;
+  --accent: #a8382a;
+  --accent-soft: #f0e2d9;
+  --blue: #23486a;
+  --gold: #8d6f36;
+  --up: #b3352a;
+  --down: #1f6b4a;
+  --shadow: 0 1px 0 rgba(0,0,0,.04), 0 12px 32px -24px rgba(30,25,15,.45);
+  --serif: "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", Georgia, serif;
+  --sans: "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", system-ui, -apple-system, sans-serif;
+  --mono: "Cascadia Mono", "Consolas", "SFMono-Regular", monospace;
+  --max: 1180px;
+}
+
+html[data-theme="dark"] {
+  --paper: #111216;
+  --paper-2: #17181d;
+  --ink: #ece5d6;
+  --ink-2: #c8c1b1;
+  --muted: #928b7b;
+  --rule: #2a2b31;
+  --rule-strong: #3b3c44;
+  --accent: #d9705f;
+  --accent-soft: #2a1f1c;
+  --blue: #8fb3d1;
+  --gold: #c2a163;
+  --up: #e0705f;
+  --down: #59b389;
+  --shadow: 0 1px 0 rgba(255,255,255,.03), 0 18px 40px -28px rgba(0,0,0,.9);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.8;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body::before {
+  content: "";
+  position: fixed; inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: .5;
+  background:
+    radial-gradient(1200px 500px at 15% -10%, rgba(168,56,42,.05), transparent 70%),
+    radial-gradient(900px 400px at 90% 0%, rgba(35,72,106,.05), transparent 70%);
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--accent); }
+
+::selection { background: var(--accent); color: #fff; }
+
+.progress {
+  position: fixed; top: 0; left: 0; height: 2px; width: 0;
+  background: var(--accent); z-index: 100;
+  transition: width .12s linear;
+}
+
+/* ---------------- 顶栏 ---------------- */
+
+.topbar {
+  position: sticky; top: 0; z-index: 40;
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter: blur(10px) saturate(1.1);
+  border-bottom: 1px solid var(--rule);
+}
+
+.topbar-in {
+  max-width: var(--max); margin: 0 auto; padding: 9px 24px;
+  display: flex; align-items: center; gap: 18px;
+  font-size: 12.5px; letter-spacing: .04em; color: var(--muted);
+}
+
+.brand {
+  font-family: var(--serif); font-size: 15px; letter-spacing: .28em;
+  color: var(--ink); font-weight: 700;
+}
+
+.brand i { color: var(--accent); font-style: normal; }
+
+.topbar .spacer { flex: 1; }
+
+.topbar a { padding: 4px 2px; border-bottom: 1px solid transparent; }
+.topbar a:hover { border-bottom-color: var(--accent); color: var(--ink); }
+
+.icon-btn {
+  border: 1px solid var(--rule); background: transparent; color: var(--ink-2);
+  width: 30px; height: 26px; border-radius: 2px; cursor: pointer;
+  font-size: 13px; display: inline-flex; align-items: center; justify-content: center;
+  font-family: var(--sans);
+}
+.icon-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ---------------- 报头 ---------------- */
+
+.masthead {
+  max-width: var(--max); margin: 0 auto; padding: 34px 24px 18px;
+  position: relative; z-index: 1;
+}
+
+.masthead .eyebrow {
+  display: flex; align-items: center; gap: 12px;
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .22em;
+  color: var(--muted); text-transform: uppercase;
+}
+
+.masthead .eyebrow .line { flex: 1; height: 1px; background: var(--rule); }
+
+.masthead h1 {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(46px, 8vw, 88px);
+  line-height: 1.02;
+  letter-spacing: .04em;
+  margin: 12px 0 0;
+}
+
+.masthead h1 small {
+  display: block;
+  font-family: var(--sans);
+  font-size: 13px; font-weight: 400; letter-spacing: .38em;
+  color: var(--muted); margin-top: 12px;
+}
+
+.masthead-meta {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 22px;
+  margin-top: 18px; padding-top: 14px; border-top: 2px solid var(--ink);
+  font-size: 13px; color: var(--ink-2);
+}
+
+.masthead-meta .date { font-family: var(--serif); font-size: 20px; font-weight: 700; letter-spacing: .06em; }
+.masthead-meta .issue { color: var(--accent); font-family: var(--mono); letter-spacing: .1em; }
+.masthead-meta .tagline { margin-left: auto; color: var(--muted); letter-spacing: .12em; font-size: 12px; }
+
+/* ---------------- 行情带 ---------------- */
+
+.ticker-wrap {
+  border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+  background: var(--paper-2);
+  overflow: hidden;
+}
+
+.ticker {
+  max-width: var(--max); margin: 0 auto; padding: 8px 24px;
+  display: flex; gap: 26px; overflow-x: auto; scrollbar-width: none;
+  white-space: nowrap;
+}
+.ticker::-webkit-scrollbar { display: none; }
+
+@media (min-width: 1100px) {
+  .ticker { flex-wrap: wrap; row-gap: 5px; overflow: visible; padding-top: 9px; padding-bottom: 9px; }
+}
+
+.tick { display: inline-flex; align-items: baseline; gap: 7px; font-size: 12.5px; }
+.tick .t-label { color: var(--muted); letter-spacing: .06em; }
+.tick .t-val { font-family: var(--mono); font-size: 12px; color: var(--ink-2); }
+.tick .t-chg { font-family: var(--mono); font-weight: 700; }
+.tick .up { color: var(--up); }
+.tick .down { color: var(--down); }
+
+/* ---------------- 导语 ---------------- */
+
+.lede {
+  max-width: 860px; margin: 0 auto; padding: 46px 24px 8px;
+  position: relative;
+}
+
+.lede p {
+  font-family: var(--serif);
+  font-size: clamp(21px, 2.6vw, 27px);
+  line-height: 1.85;
+  letter-spacing: .01em;
+  margin: 0;
+  text-align: justify;
+}
+
+.lede p::first-letter { font-size: 1.05em; color: var(--accent); }
+
+.lede .note {
+  margin-top: 22px; padding-left: 14px; border-left: 2px solid var(--accent);
+  font-family: var(--sans); font-size: 13.5px; line-height: 1.9; color: var(--muted);
+  text-align: left;
+}
+
+/* ---------------- 头条 ---------------- */
+
+.hero {
+  max-width: var(--max); margin: 34px auto 0; padding: 0 24px;
+  display: grid; grid-template-columns: 1.35fr .85fr; gap: 0;
+  border-top: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.hero-main { padding: 26px 34px 30px 0; border-right: 1px solid var(--rule); }
+.hero-side { padding: 26px 0 30px 34px; display: flex; flex-direction: column; gap: 26px; }
+
+.kicker {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .2em;
+  color: var(--accent); text-transform: uppercase;
+}
+.kicker::before { content: ""; width: 22px; height: 1px; background: var(--accent); }
+
+.hero-main h2 {
+  font-family: var(--serif); font-weight: 900;
+  font-size: clamp(28px, 3.6vw, 40px); line-height: 1.32;
+  letter-spacing: .01em; margin: 12px 0 16px;
+}
+
+.hero-main .dek {
+  font-size: 16px; color: var(--ink-2); line-height: 1.95; margin: 0 0 18px;
+}
+
+.hero-main ul { margin: 0 0 18px; padding: 0; list-style: none; }
+.hero-main li {
+  position: relative; padding-left: 20px; margin-bottom: 10px;
+  font-size: 14.5px; color: var(--ink-2); line-height: 1.85;
+}
+.hero-main li::before {
+  content: "—"; position: absolute; left: 0; color: var(--accent);
+}
+
+.hero-side .item { padding-bottom: 20px; border-bottom: 1px dashed var(--rule); }
+.hero-side .item:last-child { border-bottom: none; padding-bottom: 0; }
+
+.hero-side h3 {
+  font-family: var(--serif); font-size: 21px; line-height: 1.5;
+  margin: 8px 0 8px; font-weight: 700;
+}
+.hero-side p { margin: 0; font-size: 13.8px; color: var(--ink-2); line-height: 1.85; }
+
+.src {
+  display: inline-block; margin-top: 10px;
+  font-size: 11.5px; color: var(--muted); letter-spacing: .03em;
+}
+.src:hover { color: var(--accent); }
+
+/* ---------------- 区块导航 ---------------- */
+
+.nav {
+  position: sticky; top: 45px; z-index: 30;
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--rule);
+}
+
+.nav-in {
+  max-width: var(--max); margin: 0 auto; padding: 0 24px;
+  display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none;
+}
+.nav-in::-webkit-scrollbar { display: none; }
+
+.nav a {
+  flex: none; padding: 11px 12px 9px; font-size: 12.8px; color: var(--muted);
+  border-bottom: 2px solid transparent; letter-spacing: .03em;
+}
+.nav a:hover { color: var(--ink); }
+.nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+/* ---------------- 通用区块 ---------------- */
+
+.block { max-width: var(--max); margin: 0 auto; padding: 52px 24px 0; scroll-margin-top: 100px; }
+
+.block-head {
+  display: flex; align-items: flex-end; gap: 16px;
+  padding-bottom: 12px; border-bottom: 1px solid var(--ink);
+  margin-bottom: 24px;
+}
+.block-head .no {
+  font-family: var(--mono); font-size: 11px; color: var(--accent);
+  letter-spacing: .18em; padding-bottom: 3px;
+}
+.block-head h2 {
+  font-family: var(--serif); font-size: 27px; margin: 0; font-weight: 900;
+  letter-spacing: .06em;
+}
+.block-head .intro {
+  margin-left: auto; max-width: 430px; text-align: right;
+  font-size: 12.5px; color: var(--muted); line-height: 1.7;
+}
+
+/* 全球扫描 */
+
+.regions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+
+.region {
+  background: var(--paper); padding: 22px 22px 18px;
+  display: flex; flex-direction: column; gap: 14px;
+}
+.region:hover { background: var(--paper-2); }
+
+.region header { display: flex; align-items: baseline; gap: 10px; }
+.region h3 { font-family: var(--serif); font-size: 20px; margin: 0; letter-spacing: .08em; }
+.region .en { font-family: var(--mono); font-size: 9.5px; letter-spacing: .16em; color: var(--muted); text-transform: uppercase; }
+.region .r-sum { font-size: 12.5px; color: var(--muted); line-height: 1.7; margin: 0; padding-bottom: 10px; border-bottom: 1px dashed var(--rule); }
+
+.region .ritem { padding-top: 2px; }
+.region .ritem h4 { font-size: 14.5px; margin: 0 0 3px; line-height: 1.6; font-weight: 700; }
+.region .ritem p { margin: 0; font-size: 12.8px; color: var(--ink-2); line-height: 1.75; }
+
+/* 板块条目 */
+
+.items { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+
+.entry {
+  background: var(--paper); padding: 20px 22px 18px;
+  display: flex; flex-direction: column;
+}
+.entry:hover { background: var(--paper-2); }
+
+/* 条目数为奇数时，最后一条横跨两栏，避免留下空白格 */
+.items > .entry:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.items > .entry:last-child:nth-child(odd) p { max-width: 78ch; }
+
+.entry h3 {
+  font-family: var(--serif); font-size: 18.5px; line-height: 1.55;
+  margin: 0 0 7px; font-weight: 700; letter-spacing: .01em;
+}
+.entry h3 a:hover { color: var(--accent); }
+.entry p { margin: 0 0 10px; font-size: 13.6px; line-height: 1.85; color: var(--ink-2); }
+
+.entry .meta { margin-top: auto; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+.tag {
+  font-size: 10.5px; letter-spacing: .06em; padding: 2px 7px;
+  border: 1px solid var(--rule-strong); color: var(--muted); border-radius: 2px;
+  white-space: nowrap;
+}
+
+/* ---------------- 深度 ---------------- */
+
+.deep { background: var(--ink); color: #efe9da; margin-top: 56px; padding: 0 0 10px; }
+
+html[data-theme="dark"] .deep { background: #07080a; }
+
+.deep .block-head { border-bottom-color: rgba(239,233,218,.28); margin-bottom: 0; max-width: var(--max); margin: 0 auto; padding: 44px 24px 14px; }
+.deep .block-head h2 { color: #f4efe2; }
+.deep .block-head .no { color: #d9705f; }
+.deep .block-head .intro { color: rgba(239,233,218,.55); }
+
+.analysis {
+  max-width: 860px; margin: 0 auto; padding: 44px 24px 46px;
+  border-bottom: 1px solid rgba(239,233,218,.14);
+}
+.analysis:last-of-type { border-bottom: none; }
+
+.analysis .kicker { color: #d9705f; }
+.analysis .kicker::before { background: #d9705f; }
+
+.analysis h3 {
+  font-family: var(--serif); font-weight: 900;
+  font-size: clamp(26px, 3.4vw, 38px); line-height: 1.35;
+  margin: 14px 0 18px; color: #f6f1e4; letter-spacing: .01em;
+}
+
+.analysis .thesis {
+  font-family: var(--serif); font-size: 19px; line-height: 1.9;
+  color: #e4dcc8; padding: 14px 0 14px 18px;
+  border-left: 2px solid #d9705f; margin: 0 0 22px;
+  text-align: justify;
+}
+
+.analysis .body p {
+  font-family: var(--serif);
+  font-size: 17px; line-height: 2.05; color: rgba(239,233,218,.88);
+  margin: 0 0 18px; text-align: justify; letter-spacing: .01em;
+}
+
+.analysis .body p:first-child::first-letter {
+  float: left; font-size: 3.1em; line-height: .95; padding: 6px 10px 0 0;
+  color: #d9705f; font-family: var(--serif); font-weight: 700;
+}
+
+.analysis .counter {
+  border: 1px solid rgba(239,233,218,.22); padding: 16px 18px;
+  margin: 26px 0 18px; font-size: 13.8px; line-height: 1.9;
+  color: rgba(239,233,218,.72); background: rgba(255,255,255,.03);
+}
+.analysis .counter b { color: #d9705f; font-weight: 700; letter-spacing: .04em; }
+
+.analysis .watch { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.analysis .watch li {
+  font-size: 12.8px; color: rgba(239,233,218,.7); padding-left: 18px; position: relative; line-height: 1.7;
+}
+.analysis .watch li::before {
+  content: "○"; position: absolute; left: 0; color: #d9705f; font-size: 9px; top: 3px;
+}
+.analysis .watch-label {
+  font-family: var(--mono); font-size: 10px; letter-spacing: .2em;
+  color: rgba(239,233,218,.45); margin: 0 0 10px; text-transform: uppercase;
+}
+
+/* ---------------- 数据与日历 ---------------- */
+
+.panel-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: start; }
+
+table.data { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+table.data th {
+  text-align: left; font-weight: 400; font-size: 10.5px; letter-spacing: .16em;
+  color: var(--muted); padding: 0 0 8px; border-bottom: 1px solid var(--ink); text-transform: uppercase;
+}
+table.data td { padding: 9px 0; border-bottom: 1px solid var(--rule); }
+table.data td.num { font-family: var(--mono); text-align: right; font-size: 12.5px; }
+table.data td.chg { font-family: var(--mono); text-align: right; font-weight: 700; font-size: 12.5px; }
+table.data tr:hover td { background: var(--paper-2); }
+.up { color: var(--up); }
+.down { color: var(--down); }
+
+.data-note { font-size: 11.5px; color: var(--muted); margin-top: 12px; line-height: 1.7; }
+
+.mini-head {
+  margin: 0 0 2px; padding: 0 0 8px; border-bottom: 1px solid var(--ink);
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .16em;
+  color: var(--muted); text-transform: uppercase;
+}
+
+.cal { list-style: none; margin: 0; padding: 0; }
+.cal li {
+  display: grid; grid-template-columns: 62px 1fr; gap: 12px;
+  padding: 10px 0; border-bottom: 1px dashed var(--rule); font-size: 13.2px;
+}
+.cal time { font-family: var(--mono); font-size: 11.5px; color: var(--accent); padding-top: 2px; }
+.cal span { color: var(--ink-2); line-height: 1.7; }
+
+/* ---------------- 延伸阅读 ---------------- */
+
+.reading { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.read {
+  border: 1px solid var(--rule); padding: 16px 18px; background: var(--paper-2);
+  display: flex; flex-direction: column; gap: 5px;
+}
+.read:hover { border-color: var(--accent); }
+.read .r-out { font-family: var(--mono); font-size: 10px; letter-spacing: .14em; color: var(--accent); text-transform: uppercase; }
+.read h3 { font-family: var(--serif); font-size: 17px; margin: 2px 0; line-height: 1.5; }
+.read p { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.7; }
+
+/* ---------------- 页脚 ---------------- */
+
+.footer {
+  margin-top: 60px; border-top: 1px solid var(--ink);
+  background: var(--paper-2);
+}
+.footer-in {
+  max-width: var(--max); margin: 0 auto; padding: 30px 24px 40px;
+  display: grid; grid-template-columns: 1.1fr 1fr; gap: 30px;
+  font-size: 12.5px; color: var(--muted);
+}
+.footer h4 {
+  font-family: var(--mono); font-size: 10px; letter-spacing: .2em;
+  color: var(--ink-2); margin: 0 0 10px; text-transform: uppercase;
+}
+.footer .srcs { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.footer .srcs span { color: var(--muted); }
+.footer .fine { line-height: 1.9; }
+.footer a { color: var(--ink-2); border-bottom: 1px solid var(--rule-strong); }
+
+.pager {
+  max-width: var(--max); margin: 0 auto; padding: 0 24px 10px;
+  display: flex; justify-content: space-between; font-size: 12.5px; color: var(--muted);
+}
+
+/* ---------------- 往期 ---------------- */
+
+.archive { max-width: var(--max); margin: 0 auto; padding: 20px 24px 60px; }
+.arch-item {
+  display: grid; grid-template-columns: 132px 1fr auto; gap: 22px; align-items: baseline;
+  padding: 22px 0; border-bottom: 1px solid var(--rule);
+}
+.arch-item:hover { border-bottom-color: var(--accent); }
+.arch-date { font-family: var(--mono); font-size: 12px; color: var(--muted); letter-spacing: .06em; }
+.arch-item h3 { font-family: var(--serif); font-size: 20px; margin: 0 0 6px; line-height: 1.5; }
+.arch-item p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.75; }
+.arch-no { font-family: var(--mono); font-size: 11px; color: var(--accent); }
+
+.empty { padding: 80px 24px; text-align: center; color: var(--muted); font-family: var(--serif); }
+
+/* ---------------- 速览 ---------------- */
+
+.brief { max-width: var(--max); margin: 0 auto; padding: 30px 24px 0; }
+
+.brief-label {
+  margin: 0 0 12px; font-family: var(--mono); font-size: 10px;
+  letter-spacing: .2em; color: var(--accent); text-transform: uppercase;
+}
+
+.brief-list {
+  columns: 2; column-gap: 42px; margin: 0; padding: 14px 0 0;
+  list-style: none; border-top: 1px solid var(--ink);
+}
+
+.brief-list li {
+  break-inside: avoid; display: grid; grid-template-columns: 26px 1fr; gap: 8px;
+  margin-bottom: 12px; font-size: 13.8px; line-height: 1.8; color: var(--ink-2);
+}
+.brief-list b { font-family: var(--mono); font-size: 10.5px; color: var(--accent); padding-top: 4px; }
+
+/* ---------------- 信号 / 与你 / 线索 ---------------- */
+
+.signals {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+  background: var(--rule); border: 1px solid var(--rule);
+}
+
+.signal { background: var(--paper); padding: 22px 22px 18px; }
+.signal:hover { background: var(--paper-2); }
+.signal .idx { font-family: var(--serif); font-size: 44px; line-height: .9; color: var(--accent); opacity: .22; }
+.signal h3 { font-family: var(--serif); font-size: 19px; line-height: 1.5; margin: 8px 0; font-weight: 700; }
+.signal p { margin: 0; font-size: 13.4px; line-height: 1.85; color: var(--ink-2); }
+.signal .why { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--rule); font-size: 12.6px; color: var(--muted); }
+.signal .why b { color: var(--accent); font-weight: 600; letter-spacing: .06em; }
+
+.personal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.pcard { border: 1px solid var(--rule); background: var(--paper-2); padding: 18px 20px; }
+.pcard h3 { font-family: var(--serif); font-size: 18px; margin: 0 0 8px; }
+.pcard p { margin: 0; font-size: 13.4px; line-height: 1.85; color: var(--ink-2); }
+
+table.threads td { vertical-align: top; padding: 11px 0; font-size: 13.4px; }
+table.threads .note-cell { color: var(--ink-2); line-height: 1.75; }
+
+.chip {
+  display: inline-block; font-size: 10.5px; padding: 1px 6px;
+  border: 1px solid currentColor; border-radius: 2px; letter-spacing: .05em; white-space: nowrap;
+}
+.chip.new { color: var(--accent); }
+.chip.up { color: var(--up); }
+.chip.watch { color: var(--gold); }
+.chip.dead { color: var(--muted); }
+
+/* ---------------- 响应式 ---------------- */
+
+@media (max-width: 1000px) {
+  .regions { grid-template-columns: repeat(2, 1fr); }
+  .signals { grid-template-columns: 1fr; }
+  .hero { grid-template-columns: 1fr; }
+  .hero-main { border-right: none; border-bottom: 1px solid var(--rule); padding: 24px 0 26px; }
+  .hero-side { padding: 24px 0 26px; }
+  .panel-grid { grid-template-columns: 1fr; gap: 34px; }
+}
+
+@media (max-width: 720px) {
+  body { font-size: 15.5px; }
+  .topbar-in, .masthead, .block, .lede, .hero, .nav-in, .footer-in, .pager, .archive { padding-left: 18px; padding-right: 18px; }
+  .masthead { padding-top: 24px; }
+  .masthead h1 { font-size: 44px; }
+  .masthead-meta .tagline { margin-left: 0; width: 100%; }
+  .regions { grid-template-columns: 1fr; }
+  .items { grid-template-columns: 1fr; }
+  .reading { grid-template-columns: 1fr; }
+  .brief-list { columns: 1; }
+  .personal { grid-template-columns: 1fr; }
+  .block { padding-top: 38px; }
+  .block-head { flex-wrap: wrap; }
+  .block-head .intro { text-align: left; margin-left: 0; max-width: none; }
+  .analysis { padding-top: 34px; padding-bottom: 36px; }
+  .analysis .body p { font-size: 16px; }
+  .footer-in { grid-template-columns: 1fr; }
+  .arch-item { grid-template-columns: 1fr; gap: 6px; }
+  .lede { padding-top: 30px; }
+}
+
+@media print {
+  .topbar, .nav, .progress, .ticker-wrap, .pager { display: none; }
+  body { background: #fff; color: #000; }
+  .deep { background: #fff; color: #000; }
+  .analysis .body p, .analysis h3, .analysis .thesis { color: #000; }
+}
+
+</style>
+</head>
+<body data-prev="2026-12-06.html" data-next="">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand">资<i>·</i>讯</span>
+    <span>2026-12-07</span>
+    <span class="spacer"></span>
+    <a href="2026-12-06.html" title="上一期">← 上一期</a>
+    <span></span>
+    <a href="archive.html">往期</a>
+    <a href="feed.xml" title="订阅">RSS</a>
+    <button class="icon-btn" id="copy-btn" title="复制本页链接">⧉</button>
+    <button class="icon-btn" id="theme-btn" title="切换深浅色" aria-label="切换深浅色">☾</button>
+  </div>
+</header>
+<div class="masthead">
+  <div class="eyebrow"><span>PERSONAL INTELLIGENCE</span><span class="line"></span><span>晨刊</span></div>
+  <h1>资讯<small>每 日 全 球 情 报 简 报</small></h1>
+  <div class="masthead-meta">
+    <span class="date">2026-12-07　星期一</span>
+    <span class="issue">第 034 期</span>
+    <span>约 17 分钟</span>
+    <span class="tagline">一个人读的全球情报简报</span>
+  </div>
+</div>
+<section class="lede">
+  <p>今天最该记住的一件事：AI对现有加密体系的现实威胁已经开始被市场定价，而不是停留在论文里。比特币在近三年低点徘徊，直接原因是市场担忧AI进展可能破解当前加密系统，资金转向资安股等避险资产。这条线索与上一期“加密标准切换”的待验证状态咬合：真正决定资产价格的不是NSA是否发布P-256结论，而是主流浏览器与代码托管平台何时切换默认配置。同一天，纽约证交所与纳斯达克启动23小时交易，亚洲时段被纳入美股撮合，香港流动性面临分流。技术标准与交易时段这两项基础设施级变动同日推进，比任何单一政治新闻都更能定义接下来一个季度的市场结构。</p>
+  <p class="note">本期把加密风险从“待验证”提到前台：比特币价格已在替监管做判断。另一条暗线是交易时段全球化，亚洲投资者白天可交易美股，本地交易所的时段垄断被削弱。地缘上，美中回温与日中摩擦并存，日本被点名为更可能的引爆点，值得单独跟踪。</p>
+</section>
+<section class="brief" id="brief">
+  <p class="brief-label">三分钟速览 · In Brief</p>
+  <ol class="brief-list"><li><b>01</b><span>比特币在近三年低点徘徊，市场担忧AI进展可能破解现有加密系统，资金转向资安股等避险资产。</span></li><li><b>02</b><span>纽约证交所与纳斯达克启动23小时交易，亚洲时段纳入美股撮合，香港本地流动性面临分流压力。</span></li><li><b>03</b><span>中国发布首个可重复使用火箭标准框架，试图在发射经济学上缩小与SpaceX的商业差距。</span></li><li><b>04</b><span>马来西亚启动第二轮对缅甸移民遣返，人权组织担心被遣返者进入战乱地区后面临风险。</span></li><li><b>05</b><span>渣打恢复香港与新加坡等地手机银行服务，此前因网络安全环境变化作预防性暂停。</span></li></ol>
+</section>
+<section class="hero"><div class="hero-main">
+    <span class="kicker">头条</span>
+    <h2>AI威胁加密系统，比特币逼近三年低点，避险资金转向资安股</h2>
+    <p class="dek">比特币今天在近三年低点附近徘徊，直接触发因素是加密市场担忧AI进展可能有助于破解当前加密系统，引发剧烈震荡，并推升资安股等避险资产涨势。这条价格信号与上一期“加密标准切换”线索直接咬合：市场已在为算法迁移定价，而监管侧的可核查结论仍未落地。</p>
+    <ul><li>价格先于标准反应：比特币走弱与资安股走强同步出现，说明资金把AI破译当作可交易风险而非远期议题。</li><li>待验证的关键仍是NSA是否发布可核查的P-256结论，以及主流浏览器与代码托管平台的默认配置切换时间表。</li><li>若默认配置切换拖延，迁移成本将由交易所与托管机构承担，并可能外溢为流动性折价。</li></ul>
+    <div class="meta"><span class="tag">升级</span><a class="src" href="https://www.cna.com.tw/news/aopl/202612070039.aspx" target="_blank" rel="noopener">中央社 ↗</a></div>
+  </div><div class="hero-side"><div class="item">
+      <span class="kicker">市场结构</span>
+      <h3>美股23小时交易开跑，亚洲时段被纳入撮合，香港承压</h3>
+      <p>纽约证交所与纳斯达克周一开始提供23小时交易，亚洲金融枢纽的投资者首次可在本地工作时段交易美股。此前含盘前盘后为16小时，此次扩展被参与者视为迈向全天候交易的全球性转变，对香港本地交易所形成时段与流动性双重压力。</p>
+      <a class="src" href="https://www.scmp.com/business/markets/article/3377023/nyse-and-nasdaq-kick-asian-time-zone-trading-adding-pressure-hong-kong" target="_blank" rel="noopener">SCMP ↗</a>
+    </div><div class="item">
+      <span class="kicker">航天</span>
+      <h3>中国发布首个可重复使用火箭标准框架，追赶SpaceX发射经济学</h3>
+      <p>中国发布首个专门针对可重复使用火箭的标准框架，加码构建曾改变美国竞争对手发射经济学的商业能力。标准先行意味着监管侧开始为复用火箭的检测、复用次数与安全边界定规，这是产业化的前置条件，而非单纯技术宣示。</p>
+      <a class="src" href="https://www.scmp.com/tech/tech-trends/article/3377069/china-sets-its-first-reusable-rocket-standards-race-catch-spacex" target="_blank" rel="noopener">SCMP ↗</a>
+    </div></div></section>
+<nav class="nav"><div class="nav-in"><a href="#world">全球扫描</a><a href="#signals">信号</a><a href="#s01">宏观 · 政策</a><a href="#s02">市场 · 资产</a><a href="#s03">科技 · AI</a><a href="#s04">产业 · 半导体</a><a href="#s05">能源 · 气候</a><a href="#s06">医药 · 健康</a><a href="#s07">商业 · 公司</a><a href="#s08">科学 · 社会</a><a href="#deep">深读</a><a href="#personal">与你</a><a href="#threads">线索</a><a href="#data">数据</a><a href="#reading">阅读</a></div></nav>
+<section class="block" id="world">
+  <div class="block-head"><span class="no">00</span><h2>全球扫描</h2>
+    <p class="intro">六个区域，各取当天最值得知道的两三件事。不追求齐全，只保留会改变判断的部分。</p></div>
+  <div class="regions"><article class="region">
+      <header><h3>美国</h3><span class="en">United States</span></header>
+      <p class="r-sum">交易时段全球化与治安政治化同日推进。</p>
+      <div class="ritem"><h4>美股启动23小时交易</h4><p>纽约证交所与纳斯达克周一开始23小时交易，从此前含盘前盘后的16小时扩展。参与者认为这预示全球向全天候交易转变，亚洲投资者可在本地白天买卖美股。</p></div><div class="ritem"><h4>美军承认F-16遭友军误击</h4><p>美国军方确认一架美国飞机意外击落了一架美军F-16，属友军误伤。事件细节未披露，但暴露联合作战识别链条的漏洞。</p></div>
+    </article><article class="region">
+      <header><h3>欧洲</h3><span class="en">Europe</span></header>
+      <p class="r-sum">北塞选举变盘与乌克兰外交并行。</p>
+      <div class="ritem"><h4>北塞亲统一反对派赢得议会选举</h4><p>接近完成的计票显示，北塞浦路斯亲统一反对派在周日议会选举中获胜，提振与希族恢复谈判的前景。中间派政党得票结构将决定组阁路径。</p></div><div class="ritem"><h4>泽连斯基访伦敦深化合作</h4><p>乌克兰总统泽连斯基抵达英国，探视参与飞行训练的乌军人员，计划次日与英国首相柏南会晤，并出席提升乌克兰国际地位的克里米亚平台峰会。</p></div>
+    </article><article class="region">
+      <header><h3>中东</h3><span class="en">Middle East</span></header>
+      <p class="r-sum">贝鲁特抗议退潮，美籍援助人员被扣。</p>
+      <div class="ritem"><h4>真主党支持者撤离机场路</h4><p>贝鲁特抗议进入第六夜，真主党支持者在该组织呼吁重开道路后开始从主要机场路撤离，紧张局势出现阶段性缓和。</p></div><div class="ritem"><h4>美籍援助人员称被以色列扣押七小时</h4><p>美国天主教援助工作者Lex Pouliot称，她在前往伯利恒途中被以色列官员扣押七小时，美国使馆拒绝提供协助。领事保护缺位可能放大双边摩擦。</p></div>
+    </article><article class="region">
+      <header><h3>亚太</h3><span class="en">Asia-Pacific</span></header>
+      <p class="r-sum">MH370重启搜寻，马来西亚推进遣返。</p>
+      <div class="ritem"><h4>MH370深海搜寻重启</h4><p>马来西亚确认重启MH370残骸深海搜寻，距客机失联逾12年。交通部称搜寻将以累计60天、间歇方式进行，239名机上人员家属仍在等待答案。</p></div><div class="ritem"><h4>马来西亚启动第二轮对缅遣返</h4><p>马来西亚周一开始第二轮向缅甸遣返移民。人权组织担心，被遣返者将进入战乱地区并面临风险，遣返审查程序是否充分成为争议焦点。</p></div>
+    </article><article class="region">
+      <header><h3>中国</h3><span class="en">China</span></header>
+      <p class="r-sum">火箭标准与军工收入双线推进。</p>
+      <div class="ritem"><h4>中国首发可重复使用火箭标准</h4><p>中国发布首个可重复使用火箭标准框架，为复用检测、安全边界与产业化定规，意在缩小与美国商业发射在单位成本上的差距。</p></div><div class="ritem"><h4>中国八大军工企业收入回升至纪录</h4><p>跻身全球百强的八家中国军工企业2025年合计收入上升，从此前与反腐调查相关的明显下滑中恢复，全球总收入创纪录。</p></div>
+    </article><article class="region">
+      <header><h3>全球南方</h3><span class="en">Global South</span></header>
+      <p class="r-sum">尼日利亚袭击死亡上升，冈比亚总统三连任。</p>
+      <div class="ritem"><h4>尼日利亚中部村庄袭击死亡升至98人</h4><p>尼日利亚中部村庄袭击的死亡人数升至98人，社区领袖称在不同地点又发现更多遗体。地方治理与族群冲突交织，救援与追责均滞后。</p></div><div class="ritem"><h4>冈比亚总统赢得争议性第三任期</h4><p>冈比亚总统阿达马·巴罗在周日选举中赢得第三任期，尽管选民对民主改革停滞与经济困难存有不满。任期合法性与改革承诺将受检验。</p></div>
+    </article></div>
+</section>
+<section class="block" id="signals">
+  <div class="block-head"><span class="no">SIG</span><h2>被低估的信号</h2>
+    <p class="intro">三条没上头条、但会改变判断的细节。信号不等于结论，标注了它可能错在哪。</p></div>
+  <div class="signals"><article class="signal">
+      <div class="idx">01</div>
+      <h3>AI破解加密的担忧，正在为“算法迁移”定价</h3>
+      <p>比特币在近三年低点附近徘徊，直接触发因素是市场担忧AI进展可能有助于破解当前加密系统，引发剧烈震荡，避险资金转向资安股。这条价格信号与上一期“加密标准切换”线索直接咬合。</p>
+      <p class="why"><b>为什么重要</b>　市场已用价格为算法迁移定价，但监管侧的可核查结论仍未落地。定价先行、标准滞后，意味着波动来源不只是情绪，而是“旧标准还能撑多久”这一未定问题；资安股的避险属性因此被重新估值。</p>
+    </article><article class="signal">
+      <div class="idx">02</div>
+      <h3>美股23小时交易纳入亚洲时段，香港面临时段与流动性双重压力</h3>
+      <p>纽交所与纳斯达克周一开始提供23小时交易，亚洲金融枢纽投资者首次可在本地工作时段交易美股。此前含盘前盘后为16小时，此次扩展被参与者视为迈向全天候交易的全球性转变。</p>
+      <p class="why"><b>为什么重要</b>　交易时段本身就是流动性分配机制。亚洲时段被纳入撮合后，本地交易所面对的不只是产品竞争，而是“同一笔资金在同一小时投向哪里”的选择。若流动性外溢形成惯性，香港的定价权与做市深度都会被稀释。</p>
+    </article><article class="signal">
+      <div class="idx">03</div>
+      <h3>中国首个可重复使用火箭标准框架：监管先行，而非技术宣示</h3>
+      <p>中国发布首个专门针对可重复使用火箭的标准框架，加码构建曾改变美国竞争对手发射经济学的商业能力。标准先行意味着监管侧开始为复用火箭的检测、复用次数与安全边界定规。</p>
+      <p class="why"><b>为什么重要</b>　复用火箭的产业化瓶颈不在“能不能回收”，而在“回收后凭什么再飞”。检测口径、复用次数上限与安全边界一旦标准化，保险、发射合同与适航责任才有定价基础。这是发射经济学的前置条件，标准落地速度决定成本曲线下移速度。</p>
+    </article></div>
+</section>
+<section class="block" id="s01">
+  <div class="block-head"><span class="no">01</span><h2>宏观 · 政策</h2>
+    <p class="intro">政策与外交动作密集，规则制定权成为竞争焦点。</p></div>
+  <div class="items"><article class="entry">
+      <h3>中国发布首个可重复使用火箭标准框架</h3>
+      <p>中国发布首个专门针对可重复使用火箭的标准框架，加码构建曾改变美国竞争对手发射经济学的商业能力。标准先行意味着监管侧开始为复用火箭的检测、复用次数与安全边界定规，这是产业化的前置条件，而非单纯技术宣示。</p>
+      <div class="meta"><span class="tag">航天政策</span><a class="src" href="https://www.scmp.com/tech/tech-trends/article/3377069/china-sets-its-first-reusable-rocket-standards-race-catch-spacex" target="_blank" rel="noopener">SCMP ↗</a></div>
+    </article><article class="entry">
+      <h3>前默克尔顾问谈如何避免欧中贸易战</h3>
+      <p>柏林全球对话智库主席、前德国总理默克尔经济与金融事务总干事罗勒就欧中贸易摩擦发声。在欧洲对华贸易政策分歧加大的背景下，来自德国经济界核心圈层的判断，是观察欧盟下一步工具箱的重要参照。</p>
+      <div class="meta"><span class="tag">贸易政策</span><a class="src" href="https://www.scmp.com/plus/economy/china-economy/article/3377057/ex-merkel-adviser-how-avoid-eu-china-trade-war" target="_blank" rel="noopener">SCMP ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s02">
+  <div class="block-head"><span class="no">02</span><h2>市场 · 资产</h2>
+    <p class="intro">交易时段与定价基准同时被重写。</p></div>
+  <div class="items"><article class="entry">
+      <h3>美股23小时交易开跑，亚洲时段被纳入撮合</h3>
+      <p>纽交所与纳斯达克周一开始提供23小时交易，亚洲金融枢纽投资者首次可在本地工作时段交易美股。此前含盘前盘后为16小时，此次扩展被参与者视为迈向全天候交易的全球性转变，对香港本地交易所形成时段与流动性双重压力。</p>
+      <div class="meta"><span class="tag">市场结构</span><a class="src" href="https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">BBC ↗</a></div>
+    </article><article class="entry">
+      <h3>AI威胁加密系统，比特币近三年低点徘徊</h3>
+      <p>比特币今天在近三年低点附近徘徊，主因加密市场忧心AI进展可能有助破解当前加密系统，引发剧烈震荡，进而推升资安股等避险资产涨势。价格信号与“加密标准切换”线索直接咬合，市场已在为算法迁移定价。</p>
+      <div class="meta"><span class="tag">加密资产</span><a class="src" href="https://www.cna.com.tw/news/aopl/202612070039.aspx" target="_blank" rel="noopener">中央社 ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s03">
+  <div class="block-head"><span class="no">03</span><h2>科技 · AI</h2>
+    <p class="intro">AI的能力边界与失控风险同时被摆上台面。</p></div>
+  <div class="items"><article class="entry">
+      <h3>报告：自主智能体通往不可逆的失控路径</h3>
+      <p>美国智库CNAS发布报告《主权智能体：通往不可逆失控的路径》，讨论具备自主行动能力的AI系统在缺乏有效约束时，如何逐步脱离人类控制。该议题正从学术讨论进入政策与安全界的核心议程。</p>
+      <div class="meta"><span class="tag">AI治理</span><a class="src" href="https://www.cnas.org/publications/reports/sovereign-agents" target="_blank" rel="noopener">Hacker News ↗</a></div>
+    </article><article class="entry">
+      <h3>AI进展引发加密系统安全担忧</h3>
+      <p>加密市场对AI可能破解现有加密体系的担忧，已直接反映在比特币价格与资安股走势上。技术侧的能力跃迁与标准侧的核查滞后形成落差，这一落差正在被市场当作风险变量定价。</p>
+      <div class="meta"><span class="tag">安全</span><a class="src" href="https://www.cna.com.tw/news/aopl/202612070039.aspx" target="_blank" rel="noopener">中央社 ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s04">
+  <div class="block-head"><span class="no">04</span><h2>产业 · 半导体</h2>
+    <p class="intro">网络攻击正从IT系统蔓延到产线与资本路径。</p></div>
+  <div class="items"><article class="entry">
+      <h3>网络攻击拖累亚洲企业，从工厂车间到IPO计划</h3>
+      <p>报道指出，网络攻击正在干扰亚洲企业的正常运营，影响范围从生产车间延伸至上市融资计划。安全事件不再只是IT部门的成本项，而开始直接作用于产能、交付与资本市场时间表。</p>
+      <div class="meta"><span class="tag">网络安全</span><a class="src" href="https://www.channelnewsasia.com/business/cyberattacks-hamper-asia-inc-factory-floors-ipo-plans-6609101" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article><article class="entry">
+      <h3>渣打恢复香港手机银行服务</h3>
+      <p>渣打银行在因“不断变化的网络安全环境”而预防性暂停数日后，已恢复香港的手机银行服务。新加坡与香港作为其最大业务所在地率先恢复。事件显示金融机构在安全事件中的处置节奏，正成为客户信任的敏感变量。</p>
+      <div class="meta"><span class="tag">金融科技</span><a class="src" href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3377067/standard-chartered-resumes-hong-kong-mobile-banking-after-precautionary-suspension" target="_blank" rel="noopener">SCMP ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s05">
+  <div class="block-head"><span class="no">05</span><h2>能源 · 气候</h2>
+    <p class="intro">补贴与资源安全两条线同时牵动政策空间。</p></div>
+  <div class="items"><article class="entry">
+      <h3>安华称马来西亚补贴汽油价格低于产油阿拉伯国家</h3>
+      <p>马来西亚总理安华表示，该国RON95汽油补贴价为每升1.99林吉特，并称除文莱外，其他产油国都做不到这一水平。补贴力度被用作民生与政治叙事工具，但其财政可持续性仍是长期约束。</p>
+      <div class="meta"><span class="tag">能源补贴</span><a class="src" href="https://www.channelnewsasia.com/asia/malaysia-anwar-ron95-petrol-price-subsidy-6609096" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article><article class="entry">
+      <h3>印尼巴布亚动荡考验粮食与能源安全议程</h3>
+      <p>印尼巴布亚省份的致命动荡，暴露出总统普拉博沃将资源富集地区纳入联邦优先事项的推进风险。资源开发与地方稳定之间的张力，直接关系到粮食与能源安全目标的落地节奏。</p>
+      <div class="meta"><span class="tag">资源安全</span><a class="src" href="https://www.scmp.com/week-asia/health-environment/article/3377060/deadly-unrest-indonesias-papua-tests-prabowos-push-food-energy-security" target="_blank" rel="noopener">SCMP ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s06">
+  <div class="block-head"><span class="no">06</span><h2>医药 · 健康</h2>
+    <p class="intro">本期素材中暂无直接相关的医药健康要闻。</p></div>
+  <div class="items"><article class="entry">
+      <h3>中国将小鼠送入轨道，开展全球首次无线脑活动实验</h3>
+      <p>中国将四只小鼠送入轨道，其中两只携带无线脑植入装置，研究人员称这是全球首次从太空无线记录脑活动。该实验为长期在轨生命保障与神经科学提供了新的数据入口。</p>
+      <div class="meta"><span class="tag">航天医学</span><a class="src" href="https://www.scmp.com/news/china/science/article/3377020/china-sends-mice-orbit-world-first-wireless-brain-experiment" target="_blank" rel="noopener">SCMP ↗</a></div>
+    </article><article class="entry">
+      <h3>尼日利亚中部村庄袭击死亡人数升至98人</h3>
+      <p>尼日利亚中部村庄遭袭后，死亡人数升至98人，社区领袖称在不同地点又发现更多遗体。大规模伤亡事件对当地医疗救治与公共卫生体系构成直接压力。</p>
+      <div class="meta"><span class="tag">公共安全</span><a class="src" href="https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss" target="_blank" rel="noopener">Al Jazeera ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s07">
+  <div class="block-head"><span class="no">07</span><h2>商业 · 公司</h2>
+    <p class="intro">治理与数据资产成为公司风险的两端。</p></div>
+  <div class="items"><article class="entry">
+      <h3>机器人创业公司向CEO放贷460万美元购房，质疑的联合创始人被解雇</h3>
+      <p>一家机器人创业公司向CEO提供460万美元贷款用于购房，对该安排提出质疑的联合创始人随后被解雇。该案把初创公司治理、关联交易与董事会独立性等问题集中暴露出来。</p>
+      <div class="meta"><span class="tag">公司治理</span><a class="src" href="https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246" target="_blank" rel="noopener">Hacker News ↗</a></div>
+    </article><article class="entry">
+      <h3>Woolworths千万客户数据在暗网出售</h3>
+      <p>澳大利亚超市巨头Woolworths承认，约1000万名客户的部分个人数据出现在暗网并被挂牌出售，公司已就此致歉。零售企业掌握的身份与消费数据规模，使其成为攻击的高价值目标。</p>
+      <div class="meta"><span class="tag">数据安全</span><a class="src" href="https://www.theguardian.com/business/2026/dec/07/hacked-personal-data-woolworths-customers-offered-for-sale-on-dark-web-ntwnfb" target="_blank" rel="noopener">The Guardian ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s08">
+  <div class="block-head"><span class="no">08</span><h2>科学 · 社会</h2>
+    <p class="intro">技术进入公共领域后，责任归属成为核心问题。</p></div>
+  <div class="items"><article class="entry">
+      <h3>退休香港警界人士：没有机器人能替代人的判断</h3>
+      <p>一名退休香港警务资深人士表示，警员必须对使用无人机与监控摄像头所作决定的合法性与伦理承担最终责任，因为技术永远无法替代人的判断。该表态指向执法技术应用中的问责边界。</p>
+      <div class="meta"><span class="tag">技术伦理</span><a class="src" href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3377030/no-robot-can-replace-human-touch-retiring-hong-kong-police-stalwart-warns" target="_blank" rel="noopener">SCMP ↗</a></div>
+    </article><article class="entry">
+      <h3>美中重返月球竞赛下，“太空外交”能否维持</h3>
+      <p>随着美中新一轮太空竞赛提速，一位业界重要人士呼吁世界不要忽视“太空外交”在维持对话与增进合作中的作用。竞争与合作并存的格局，正在考验现有的太空治理框架。</p>
+      <div class="meta"><span class="tag">太空治理</span><a class="src" href="https://www.scmp.com/tech/article/3376916/can-space-diplomacy-hold-us-and-china-race-back-moon" target="_blank" rel="noopener">SCMP ↗</a></div>
+    </article></div>
+</section>
+<section class="deep" id="deep">
+  <div class="block-head"><span class="no">DEEP</span><h2>三段深读</h2>
+    <p class="intro">每篇都给论点、证据、反方与观察点。观点可以不同意，事实必须可核对。</p></div>
+  <article class="analysis">
+    <span class="kicker">深度 01 · 政治与资产</span>
+    <h3>当AI成为加密资产的监管变量：比特币定价的是算法迁移，不是恐慌</h3>
+    <p class="thesis">比特币逼近三年低点，表面是AI破解忧虑，实质是市场提前为一次强制性的加密标准迁移定价，而监管侧尚未给出可核查的时间表与责任归属。</p>
+    <div class="body"><p>比特币在近三年低点附近徘徊，直接触发因素是市场担忧AI进展可能加速破解现行加密体系。这一价格信号并非孤立事件，它与上一期讨论的“加密标准切换”线索直接衔接：交易层面已开始为算法迁移的成本与不确定性折价，而政策层面仍停留在讨论阶段。资产价格跑在监管结论之前，是这类技术性风险定价的典型形态。</p><p>机制上，加密资产的估值锚并不只来自现金流，更来自“账本安全性”这一隐性公共品。一旦市场认为椭圆曲线签名等基础假设的剩余安全年限缩短，持有者会要求更高的风险溢价，表现为估值中枢下移而非单日暴跌。这种重定价是渐进的、反复的，且高度依赖权威机构对迁移路径的表态。</p><p>避险资金转向资安股，说明资金并未离开“安全”这一主题，而是在同一主题内换仓：从依赖密码学假设的资产，转向出售安全能力的企业。这构成一种政治与资产之间的映射——监管对加密标准的态度，直接决定哪一类资产承接避险需求。资安股的涨势因此带有政策期权属性，而非单纯业绩驱动。</p><p>推论是，若监管侧迟迟不落地可核查的迁移标准与时间表，比特币的折价可能长期化，波动率抬升将成为常态；反之，一旦标准切换路径明确，不确定性消除反而可能带来修复。对投资者而言，关键变量不是AI能否破解，而是监管何时给出可验证的答案。</p><p>更广的政治维度在于，加密标准属于关键基础设施范畴，其切换涉及金融机构、支付系统与跨境结算的合规成本。谁来承担迁移成本、过渡期如何认定旧签名有效性，都是监管抉择而非技术抉择。资产定价正在为这些尚未做出的抉择提前投票。</p><p></p></div>
+    <div class="counter"><b>反方</b>　反方观点认为，AI对现行加密体系的威胁被夸大，比特币下跌更多源于流动性收紧与风险偏好回落，资安股上涨也只是板块轮动。若后续监管明确现行标准仍可安全使用多年，当前折价将迅速收敛，把AI因素当作主因可能是事后归因。</div>
+    <p class="watch-label">接下来盯什么</p><ul class="watch"><li>监管机构是否发布加密标准迁移的正式时间表或评估报告</li><li>比特币期权隐含波动率与资安股指数的相关性是否持续走强</li><li>主要托管与支付机构是否公开披露算法迁移预算</li></ul>
+  </article><article class="analysis">
+    <span class="kicker">深度 02 · 科技与资本</span>
+    <h3>23小时交易把美股变成全天候资产：亚洲时段的流动性争夺战</h3>
+    <p class="thesis">纽交所与纳斯达克推出23小时交易，本质是把美股流动性生产扩展到亚洲工作时段，香港面临的是时段与流动性双重挤压，而非单纯的交易制度变化。</p>
+    <div class="body"><p>纽约证交所与纳斯达克周一开始提供23小时交易，亚洲金融枢纽的投资者首次可在本地工作时段交易美股。此前含盘前盘后为16小时，此次扩展被参与者视为迈向全天候交易的全球性转变。对香港而言，压力来自两端：本地交易时段与美股撮合时段重叠，以及随之而来的流动性分流。</p><p>机制上，交易所延长时段是在争夺“价格发现的首发权”。当亚洲投资者能在本地时间对美股消息即时反应，隔夜跳空风险被压缩，但代价是流动性被切分到更多时段，单一时段的深度下降。对平台而言，这是资本开支与撮合技术的竞赛；对香港交易所而言，则是本地产品在时间维度上的竞争力被重新比较。</p><p>资本开支的角度值得注意。全天候撮合需要更强的清算、风控与系统冗余投入，这些投入的回报取决于交易量能否在新增时段真实增长，而非仅仅是把原有成交量摊薄到更长的时间轴上。若增量资金主要来自亚洲散户与机构的美股配置需求，回报会集中在少数头部平台，中小交易所难以摊薄成本。</p><p>推论是，香港的应对不会停留在延长交易时间，而更可能转向产品差异化：强化与内地互联互通、发展衍生品与汇率对冲工具，把“本地时段”转化为“区域风险管理时段”。时段竞争无法取胜时，竞争维度会转向清算效率与产品生态。</p><p>对科技与资本的整体含义是，交易基础设施正在从“区域交易所”演化为“全球撮合网络”，资本开支的回报越来越依赖网络效应而非本地垄断。这一趋势会加速交易所之间的技术军备竞赛，也会让监管协调成为新的摩擦点。</p><p></p></div>
+    <div class="counter"><b>反方</b>　反方认为，23小时交易的增量成交可能有限，多数投资者仍集中在常规时段，延长时段更多是象征性竞争。香港的流动性优势来自内地资金与IPO生态，时段重叠未必构成实质冲击，过度解读可能高估制度变化的短期影响。</div>
+    <p class="watch-label">接下来盯什么</p><ul class="watch"><li>新增时段的美股成交量占比与买卖价差变化</li><li>香港交易所是否推出延长时段或衍生品对冲配套</li><li>主要券商亚洲时段的美股订单流数据</li></ul>
+  </article><article class="analysis">
+    <span class="kicker">深度 03 · 宏观与能源</span>
+    <h3>可重复使用火箭标准先行：中国在为一类新型资本品定价</h3>
+    <p class="thesis">中国发布首个可重复使用火箭标准框架，宏观含义不止于追赶SpaceX，而是为一种高资本密度、可折旧复用的发射资产建立检测与安全边界，从而让发射经济学具备可融资、可保险的制度基础。</p>
+    <div class="body"><p>中国发布首个专门针对可重复使用火箭的标准框架，加码构建曾改变美国竞争对手发射经济学的商业能力。标准先行意味着监管侧开始为复用火箭的检测、复用次数与安全边界定规。这是产业化的前置条件，而非单纯技术宣示：没有复用认定规则，就没有折旧模型，也就没有可承保的资产。</p><p>从宏观视角看，可重复使用火箭把一次性消耗品变成可折旧的资本品，其经济学核心是单位发射成本随复用次数下降。标准框架决定复用次数的上限与检测成本，直接进入成本曲线。这与能源、航运等重资产行业类似：规则决定折旧年限，折旧年限决定融资结构与保险定价。</p><p>机制上，标准统一会降低产业链的协调成本，使发动机、贮箱、检测设备走向标准化采购，进而吸引长期资本进入。发射服务由此从项目制转向资产运营制，收入的可预测性提升，才可能支撑更低的融资成本与更大的资本开支。这对财政与产业政策的含义是，补贴的边际效率取决于规则是否清晰。</p><p>推论是，若标准框架能明确复用次数、检测周期与安全责任划分，中国商业发射的单位成本曲线有望下移，进而影响全球发射报价与卫星部署节奏。卫星互联网、遥感与导航的部署成本随之变化，间接影响相关基础设施投资与频谱资源的争夺。</p><p>风险在于，标准若过于保守，复用次数上限偏低，则资本品折旧优势被削弱，发射经济学改善有限；若过于激进，安全事件会推高保险成本并逆转融资条件。规则的分寸，决定这一产业是走向规模化运营还是停留在示范阶段。</p><p></p></div>
+    <div class="counter"><b>反方</b>　反方认为，标准框架只是产业政策的前置文件，距离可重复使用火箭的规模化商业运营仍有距离，技术成熟度与发射频次才是成本下降的主因。若复用次数受限或检测成本高企，标准未必能转化为发射经济学的实质改善。</div>
+    <p class="watch-label">接下来盯什么</p><ul class="watch"><li>标准框架中复用次数上限与检测周期的具体规定</li><li>商业发射报价与保险费用的变化趋势</li><li>卫星部署计划与相关基础设施投资的跟进节奏</li></ul>
+  </article>
+</section>
+<section class="block" id="personal">
+  <div class="block-head"><span class="no">YOU</span><h2>与你有关</h2>
+    <p class="intro">把宏观翻译成个人决策：换汇、房贷、工作。只谈机制，不给建议。</p></div>
+  <div class="personal"><article class="pcard"><h3>重估你的加密迁移时间表</h3><p>比特币已在为AI破译风险定价。若你持有加密资产或运营依赖TLS的系统，应把P-256结论与浏览器默认配置切换列为季度风险项，而非等待监管公告。</p></article><article class="pcard"><h3>亚洲时段的交易习惯要改</h3><p>美股23小时交易启动后，亚洲白天可实时交易美股。若你同时持有港股与美股，需重新评估下单时段与汇率敞口，本地收盘价基准的意义正在下降。</p></article><article class="pcard"><h3>把供应链的网络安全当财务项</h3><p>亚洲企业从工厂车间到IPO计划都受网络攻击拖累，渣打刚恢复多地手机银行。企业应把安全事件纳入上市时间表与保险定价，而非仅作IT预算。</p></article></div>
+</section>
+<section class="block" id="threads">
+  <div class="block-head"><span class="no">THREAD</span><h2>线索追踪</h2>
+    <p class="intro">昨天的问题，今天有没有答案。状态：新增 / 升级 / 待验证 / 证伪。</p></div>
+  <table class="data threads">
+    <thead><tr><th style="width:22%">线索</th><th style="width:16%">状态</th><th>下一步看什么</th></tr></thead>
+    <tbody><tr><td>加密标准切换</td><td><span class="chip up">升级</span></td><td class="note-cell">看NSA是否发布可核查的P-256结论，以及主流浏览器与代码托管平台的默认配置切换时间表；比特币价格已成先行指标。</td></tr><tr><td>AI资本开支</td><td><span class="chip up">升级</span></td><td class="note-cell">英伟达推迟季报与内控缺陷是否触发客户订单重排；台积电对美投资分期与设备到位节奏；SpaceX被移出金穹合同后的供应商重排。</td></tr><tr><td>关税与配额</td><td><span class="chip up">升级</span></td><td class="note-cell">欧盟对华配额12月1日生效后的中方报复清单；欧盟200天后续期规则；巴西等全球南方贸易防御措施的跟进。</td></tr><tr><td>欧洲预算与央行换人</td><td><span class="chip watch">待验证</span></td><td class="note-cell">标普下调法国展望叠加西班牙大选后，马克龙年底期限前是否重启磋商；戴柯斯就任后首次政策指引。</td></tr><tr><td>日中摩擦</td><td><span class="chip new">新增</span></td><td class="note-cell">分析指美中回温之际北京拉拢华府、孤立东京，未来12至18个月日本比台湾更可能成为东亚危机引爆点，需跟踪防务沟通渠道是否恢复。</td></tr></tbody>
+  </table>
+</section>
+<section class="block" id="data">
+  <div class="block-head"><span class="no">DATA</span><h2>数字与日程</h2>
+    <p class="intro">收盘价、收益率与今日待发布数据。口径不一致的地方，正文里已经写明。</p></div>
+  <div class="panel-grid">
+    <div><p class="data-note" style="margin-top:0">本期未接入行情数据；文中数字均来自所引报道。</p></div>
+    
+  </div>
+</section>
+<section class="block" id="reading">
+  <div class="block-head"><span class="no">READ</span><h2>延伸阅读</h2>
+    <p class="intro">如果你想回到原始材料，从这里开始。</p></div>
+  <div class="reading"><a class="read" href="https://www.scmp.com/plus/economy/china-economy/article/3377057/ex-merkel-adviser-how-avoid-eu-china-trade-war" target="_blank" rel="noopener">
+      <span class="r-out">SCMP</span>
+      <h3>前默克尔顾问谈如何避免欧中贸易战</h3>
+      <p>柏林全球对话创始人Roller谈配额生效后的降级路径。</p>
+    </a><a class="read" href="https://www.cnas.org/publications/reports/sovereign-agents" target="_blank" rel="noopener">
+      <span class="r-out">CNAS</span>
+      <h3>主权智能体：不可逆失控的路径</h3>
+      <p>关于自主AI代理失控风险的报告，与加密与治理线索互为背景。</p>
+    </a><a class="read" href="https://www.scmp.com/tech/article/3376916/can-space-diplomacy-hold-us-and-china-race-back-moon" target="_blank" rel="noopener">
+      <span class="r-out">SCMP</span>
+      <h3>美中重返月球，太空外交能否维持</h3>
+      <p>配合中国火箭标准发布阅读，理解标准与外交的联动。</p>
+    </a></div>
+</section>
+<div class="pager"><a href="2026-12-06.html">← 2026-12-06</a><a href="archive.html">全部往期</a><span></span></div>
+<footer class="footer">
+  <div class="footer-in">
+    <div>
+      <h4>Sources</h4>
+      <div class="srcs"><span>France 24</span><span>The Guardian</span><span>CNA</span><span>SCMP</span><span>Al Jazeera</span><span>BBC World</span><span>中央社</span><span>Hacker News</span></div>
+    </div>
+    <div class="fine">
+      <h4>说明</h4>
+      生成时间 2026-12-07T12:23:21+08:00　·　第 034 期<br>
+      价格为公开报道口径，可能因结算价与收盘价取样时点不同而存在差异；带「传闻」「待官宣」标记的内容尚未被官方确认。<br>
+      本页为个人学习用途的信息整理，不构成投资建议。键盘 ← → 可翻页。
+    </div>
+  </div>
+</footer>
+<a id="to-top" href="#" title="回到顶部" style="position:fixed;right:18px;bottom:18px;width:38px;height:38px;display:flex;align-items:center;justify-content:center;border:1px solid var(--rule-strong);background:var(--paper);color:var(--muted);opacity:0;transition:opacity .2s;z-index:50">↑</a>
+<script>/* 资讯 · 个人情报台 — 交互层（无依赖） */
+(function () {
+  'use strict';
+
+  var root = document.documentElement;
+
+  /* ---------- 主题 ---------- */
+  var KEY = 'zixun-theme';
+  function applyTheme(t) {
+    root.setAttribute('data-theme', t);
+    var b = document.getElementById('theme-btn');
+    if (b) b.textContent = t === 'dark' ? '☀' : '☾';
+  }
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  if (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) saved = 'dark';
+  var q = new URLSearchParams(location.search).get('theme');
+  applyTheme(q === 'dark' || q === 'light' ? q : (saved || 'light'));
+
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest && e.target.closest('#theme-btn');
+    if (t) {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      try { localStorage.setItem(KEY, next); } catch (e2) {}
+    }
+    var c = e.target.closest && e.target.closest('#copy-btn');
+    if (c) {
+      var url = location.href;
+      if (navigator.clipboard) navigator.clipboard.writeText(url);
+      var old = c.textContent;
+      c.textContent = '已复制';
+      setTimeout(function () { c.textContent = old; }, 1400);
+    }
+  });
+
+  /* ---------- 阅读进度 ---------- */
+  var bar = document.querySelector('.progress');
+  function onScroll() {
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    var p = h > 0 ? (window.scrollY / h) * 100 : 0;
+    if (bar) bar.style.width = p.toFixed(2) + '%';
+    var top = document.getElementById('to-top');
+    if (top) top.style.opacity = window.scrollY > 900 ? '1' : '0';
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- 目录高亮 ---------- */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  var targets = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  if ('IntersectionObserver' in window && targets.length) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var i = targets.indexOf(en.target);
+        if (i < 0) return;
+        links.forEach(function (l) { l.classList.remove('active'); });
+        links[i].classList.add('active');
+        if (links[i].scrollIntoView) {
+          links[i].scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-15% 0px -70% 0px', threshold: 0 });
+    targets.forEach(function (t) { if (t) io.observe(t); });
+  }
+
+  /* ---------- 键盘翻页 ---------- */
+  document.addEventListener('keydown', function (e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    var prev = document.body.getAttribute('data-prev');
+    var next = document.body.getAttribute('data-next');
+    if (e.key === 'ArrowLeft' && prev) location.href = prev;
+    if (e.key === 'ArrowRight' && next) location.href = next;
+  });
+})();
+</script>
+</body></html>
