@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>世界课 · 第034课 · 一条河的水，为什么不能由住在河边的人说了算？</title>
+<meta name="description" content="一条河的水，为什么不能由住在河边的人说了算？">
+<meta property="og:title" content="世界课 · 第034课 · 一条河的水，为什么不能由住在河边的人说了算？">
+<style>
+:root{
+  --paper:#f5f1e6; --paper2:#faf7ee; --ink:#1b1a17; --ink2:#3d3a33;
+  --muted:#7a7365; --rule:#dbd2bd; --accent:#24405e; --warm:#a9502c; --soft:#e9e1cf;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC",Georgia,serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+  --mono:"Cascadia Mono",Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.9;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;
+  background:radial-gradient(900px 420px at 12% -8%,rgba(36,64,94,.07),transparent 70%),
+             radial-gradient(700px 380px at 95% 4%,rgba(169,80,44,.05),transparent 70%);
+}
+a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+::selection{background:var(--accent);color:#fff}
+
+.wrap{max-width:760px;margin:0 auto;padding:0 26px;position:relative;z-index:1}
+
+.topbar{border-bottom:1px solid var(--rule);background:rgba(245,241,230,.86);backdrop-filter:blur(8px);position:sticky;top:0;z-index:10}
+.topbar .in{max-width:760px;margin:0 auto;padding:10px 26px;display:flex;gap:14px;align-items:baseline;font-size:12px;color:var(--muted);letter-spacing:.06em}
+.topbar b{font-family:var(--serif);font-size:14px;letter-spacing:.24em;color:var(--ink)}
+.topbar .sp{flex:1}
+
+header.mast{padding:56px 0 26px}
+.eyebrow{font-family:var(--mono);font-size:10px;letter-spacing:.24em;color:var(--muted);text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.eyebrow::after{content:"";flex:1;height:1px;background:var(--rule)}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(34px,6vw,52px);letter-spacing:.06em;line-height:1.1;margin:14px 0 6px}
+.sub{font-size:13px;color:var(--muted);letter-spacing:.22em}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;margin-top:22px;padding-top:14px;border-top:2px solid var(--ink);font-size:12.5px;color:var(--ink2)}
+.meta .no{font-family:var(--mono);color:var(--warm);letter-spacing:.1em}
+.meta .week{margin-left:auto;color:var(--muted)}
+
+.weekbar{margin:26px 0 0;padding:10px 14px;background:var(--soft);border-left:3px solid var(--warm);font-size:13px;color:var(--ink2)}
+.weekbar b{font-family:var(--serif);font-size:15px;letter-spacing:.06em}
+
+.question{padding:44px 0 10px}
+.q-label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--warm);text-transform:uppercase}
+.question h2{font-family:var(--serif);font-weight:900;font-size:clamp(26px,4.2vw,36px);line-height:1.45;margin:12px 0 0;letter-spacing:.01em}
+.answer{font-family:var(--serif);font-size:18px;line-height:2;color:var(--ink2);margin:22px 0 0;padding-left:18px;border-left:2px solid var(--accent)}
+.answer b{color:var(--ink)}
+
+section{padding-top:38px}
+h3.label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--warm);text-transform:uppercase;margin:0 0 10px;display:flex;align-items:center;gap:10px}
+h3.label::after{content:"";flex:1;height:1px;background:var(--rule)}
+h2.title{font-family:var(--serif);font-size:26px;line-height:1.5;margin:0 0 18px;font-weight:700}
+.body p{font-family:var(--serif);font-size:17px;line-height:2.05;margin:0 0 18px;text-align:justify}
+.dropcap{float:left;font-size:3.2em;line-height:.9;padding:8px 12px 0 0;color:var(--warm);font-weight:700}
+.body b{font-weight:700}
+
+.pull{margin:26px 0;padding:18px 20px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);font-family:var(--serif);font-size:19px;line-height:1.9;color:var(--ink);text-align:center}
+
+.counter{margin-top:22px;padding:18px 20px;border:1px solid var(--rule);background:var(--paper2);font-size:14px;line-height:1.9;color:var(--ink2)}
+.counter b{font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--warm);display:block;margin-bottom:6px}
+
+.world{margin-top:38px;padding:24px 0 8px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.world .w-label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--warm);text-transform:uppercase;display:flex;gap:10px;align-items:center}
+.world .w-label .date{color:var(--muted);letter-spacing:.1em}
+.world h3{font-family:var(--serif);font-size:23px;line-height:1.55;margin:10px 0 14px;font-weight:700}
+.world p{font-family:var(--serif);font-size:16.5px;line-height:2;margin:0 0 14px;text-align:justify;color:var(--ink2)}
+.world p b{color:var(--ink)}
+.world .miss{margin-top:16px;padding:12px 15px;background:var(--paper2);border-left:2px solid var(--warm);font-size:14px;line-height:1.85;color:var(--ink2)}
+.world .miss b{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--warm);display:block;margin-bottom:4px}
+
+.kid{margin-top:34px;padding:24px 24px 20px;background:var(--accent);color:#f4efe2;border-radius:2px}
+.kid .k-label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:#c9b48f;text-transform:uppercase}
+.kid h3{font-family:var(--serif);font-size:22px;margin:8px 0 14px;color:#fff;font-weight:700}
+.kid ol{margin:0;padding-left:20px;font-family:var(--serif);font-size:16.5px;line-height:1.95}
+.kid li{margin-bottom:10px}
+.kid .exp{margin-top:16px;padding-top:14px;border-top:1px solid rgba(244,239,226,.28);font-size:13.5px;color:#e4d8bf}
+.kid .exp b{color:#f0c9a8}
+
+.reading ul{list-style:none;margin:0;padding:0}
+.reading li{padding:14px 0;border-bottom:1px solid var(--rule)}
+.reading .out{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--warm);text-transform:uppercase}
+.reading .rt{font-family:var(--serif);font-size:17px;display:block;margin:3px 0 2px}
+.reading .rn{font-size:12.5px;color:var(--muted);line-height:1.7}
+
+.threads{margin-top:34px;padding-top:20px;border-top:2px solid var(--ink)}
+.threads h3{font-family:var(--serif);font-size:18px;margin:0 0 12px}
+.threads li{font-size:13.5px;color:var(--ink2);margin-bottom:8px;padding-left:16px;position:relative;line-height:1.75}
+.threads li::before{content:"○";position:absolute;left:0;top:2px;color:var(--warm);font-size:9px}
+.threads ul{list-style:none;margin:0;padding:0}
+
+footer{margin-top:56px;padding:22px 0 46px;border-top:1px solid var(--rule);font-size:12px;color:var(--muted);line-height:1.9}
+footer .fine{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+@media(max-width:640px){
+  .wrap{padding:0 18px}
+  header.mast{padding-top:36px}
+  .answer{font-size:16.5px}
+  .body p{font-size:16px}
+  .dropcap{font-size:2.4em;padding:4px 8px 0 0}
+  .kid{padding:20px 18px}
+  .meta .week{margin-left:0;width:100%}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff}
+  .kid{background:#eee;color:#000}
+  .kid h3,.kid li,.kid .exp{color:#000}
+}
+.arch{max-width:760px;margin:0 auto;padding:0 26px 60px}
+.arch a{display:block;padding:18px 0;border-bottom:1px solid var(--rule);border-left:none}
+.arch a:hover{background:var(--paper2)}
+.arch .d{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.08em}
+.arch .q{font-family:var(--serif);font-size:19px;line-height:1.6;margin:4px 0 2px;color:var(--ink)}
+.arch .t{font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body><div class="topbar"><div class="in">
+  <b>世界课</b><span>每日一课</span><span class="sp"></span>
+  <a href="2026-12-07.html">← 上一课</a><span></span><a href="archive.html">往期</a>
+  <span>第 034 课</span><span>2026-12-08</span>
+</div></div><div class="wrap">
+<header class="mast">
+  <div class="eyebrow"><span>WORLD LESSONS · FOR A CURIOUS NINE-YEAR-OLD</span></div>
+  <h1>世界课</h1>
+  <div class="sub">给 父 与 子 的 每 日 一 课</div>
+  <div class="meta">
+    <span>2026-12-08　星期二</span>
+    <span class="no">第 034 课</span>
+    <span>约 8 分钟</span>
+    <span class="week">第 05 周 · 权力</span>
+  </div>
+  <div class="weekbar"><b>本周主题：权力</b>　权力不只是让人服从，更是让人不需要解释。这一周，我们看权力如何隐藏自己。</div>
+</header>
+<div class="question">
+  <div class="q-label">今日一问 · Tuesday , 历史</div>
+  <h2>一条河的水，为什么不能由住在河边的人说了算？</h2>
+  <p class="answer">因为河流会跨国界，上游国家修坝或引水，下游国家就受影响。印度和孟加拉国共享恒河，1996年签了30年分水条约，本周到期。条约把水量按规则分配，但没解决根本问题：上游印度法拉卡坝的调度权在印度手里。机制是：水权谈判表面谈水量，实际谈的是“谁掌握闸门”。掌握物理控制权的一方，即使签了条约，也能通过操作节奏影响下游。所以条约到期不是终点，而是重新确认谁有闸门钥匙的时刻。</p>
+</div>
+<section>
+  <h3 class="label">历史 · History</h3>
+  <h2 class="title">水条约到期，闸门还在上游手里</h2>
+  <div class="body"><p>2026年12月8日，印度与孟加拉国之间那份签了30年的恒河分水条约正式到期。两国没有谈成续约。孟加拉国处于下游，恒河枯水期流量的大头靠印度法拉卡坝放水。条约原本规定在旱季按比例分配，但过去这些年，两国关系因孟加拉国前总理哈西娜下台、引渡争议而紧张，谈判一直拖着。条约到期意味着，从本周起，下游能拿到多少水，不再有一份白纸黑字的规则可依。</p><p>为什么一条河的水不能由住在河边的人自己说了算？因为河流不认国界。上游修一座坝、开一道闸，下游的稻田和地下水就跟着变。分水条约看起来在谈水量，实际在谈控制权：谁手里有闸门，谁就能决定放水的节奏。条约只是把这种控制权暂时写下来，让下游有个预期。一旦条约失效，预期就没了，下游只能看上游的实际操作。所以水权的核心不是“分多少”，而是“谁掌握开关”。</p><p>1996年那份条约之所以能签成，是因为当时两国政府都有政治意愿，且印度需要稳定周边。条约运行期间，孟加拉国在旱季能获得相对可预测的流量。但条约没有解决一个根本问题：法拉卡坝的调度权始终在印度手里。2010年代多次出现旱季流量低于条约预期的情况，孟加拉国抗议，印度解释为降雨不足。这说明纸面规则和物理控制之间，始终存在一道缝。</p><p>反过来说，条约也不是没用。没有条约，下游连抗议的依据都没有。国际法上，共享河流的“公平合理利用”原则需要具体协议来落地。条约到期后，两国仍受习惯国际法约束，但执行起来模糊得多。另一个边界是：孟加拉国并非完全没有筹码，它可以通过国际舆论、区域合作机制施压，但这些都不如闸门来得直接。所以条约是弱者的盾牌，不是强者的枷锁。</p><p>推论是：看水权争端，不要只看签没签条约，要看谁掌握物理节点。条约到期只是把原本藏在纸面下的控制权暴露出来。对下游国家来说，真正的安全不是一份续约文件，而是减少对单一闸门的依赖，比如发展替代水源、改善灌溉效率。对上游国家来说，闸门是权力，也是负担，因为每一次放水都会被下游解读为政治信号。</p></div>
+  <div class="pull">条约写的是水量，闸门握的是节奏；纸面权力到期，物理权力才露出来。</div>
+  <div class="counter"><b>反方 · 最强的那个版本</b>反方可以说：把水权简化为“谁有闸门谁说了算”过于悲观，也低估了国际制度的作用。条约到期后，两国仍受习惯国际法约束，孟加拉国可以诉诸国际仲裁或区域机制；印度也并非完全不受制约，因为下游不稳定会反噬上游安全。历史上，印度在旱季多次被指未按条约放水，但条约本身提供了谈判框架，没有条约反而可能迫使双方更认真谈。此外，孟加拉国也可以通过国内水利建设降低依赖，并非只能被动等待。所以，闸门是重要变量，但不是唯一变量，制度惯性、互惠需求和国内能力同样塑造结果。</div>
+</section>
+<section class="world">
+  <div class="w-label"><span>World Watch · 世界观察</span><span class="date">2026-12-08</span></div>
+  <h3>恒河条约到期，下游的确定性没了</h3>
+  <p>12月8日，印度与孟加拉国的恒河分水条约到期，两国未能续约。孟加拉国是下游国家，旱季农业和饮用水高度依赖印度法拉卡坝放水。条约到期正值两国关系紧张：孟加拉国前总理哈西娜下台后滞留印度，引渡问题悬而未决。条约失效意味着下游失去了一份可预期的分水规则。</p><p>机制在于：共享河流的条约本质上是把上游的物理控制权部分制度化。条约有效时，下游可以依据条款要求上游按比例放水；条约失效后，下游只能依赖习惯国际法和外交交涉，执行力度大打折扣。印度掌握法拉卡坝的调度权，这是物理事实，不会因为条约到期而改变。条约到期只是让这种不对称更公开。</p><p>被忽略的是：孟加拉国并非没有替代方案，但替代成本很高。地下水超采、雨季蓄水、灌溉效率提升都需要时间和投资。短期看，下游农民只能承受不确定性。同时，印度也需要考虑下游稳定，因为水流量骤减可能引发跨境移民和区域紧张，这对印度自身也是成本。</p>
+  <div class="miss"><b>被忽略的一点</b>理解世界的一个用处：看国际争端，别只看签字仪式，要看谁握着物理开关。条约是纸，闸门是铁。</div>
+</section>
+<section class="kid">
+  <div class="k-label">For a nine-year-old · 今晚可以问的三个问题</div>
+  <h3>不用讲道理，只问他怎么看</h3>
+  <ol><li>如果一条河从你家门口流过，但上游的人可以决定放多少水，你觉得你会怎么跟上游的人商量？</li><li>条约到期了，你觉得下游的人最担心的是什么？是水少了，还是不知道明天有没有水？</li><li>如果你手里有闸门，你会怎么用？会不会担心下游的人不高兴？</li></ol>
+  <div class="exp"><b>一个五分钟的小实验</b>：用两个杯子、一根吸管和一点水，模拟上游和下游：把吸管当河道，让孩子控制上游杯子的水位，观察下游杯子接到的水量变化，记录三次不同水位的结果。</div>
+</section>
+<section class="reading"><h3 class="label">Read · 延伸</h3><ul><li>
+      <span class="out">Al Jazeera</span>
+      <a class="rt" href="https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss" target="_blank" rel="noopener">Bangladesh and India face a Ganges dilemma as water treaty nears expiry</a>
+      <span class="rn">报道条约到期背景与两国关系紧张，适合了解事件全貌。</span>
+    </li><li>
+      <span class="out">SCMP</span>
+      <a class="rt" href="https://www.scmp.com/week-asia/politics/article/3377310/ganges-water-deadlock-adds-india-bangladesh-friction-over-hasina" target="_blank" rel="noopener">Ganges water deadlock adds to India–Bangladesh friction over Hasina</a>
+      <span class="rn">从哈西娜引渡争议切入，补充政治背景。</span>
+    </li><li>
+      <span class="out">书</span>
+      <a class="rt" href="#" target="_blank" rel="noopener">《水：财富、权力与文明》</a>
+      <span class="rn">可只写书名，不提供链接。</span>
+    </li></ul></section>
+<div class="threads"><h3>长期线索 · 值得盯几年</h3><ul><li>恒河条约到期后的临时安排：两国是否会在2027年前达成过渡协议，还是进入无条约状态。</li><li>印度法拉卡坝的调度数据公开程度：下游能否获得实时流量信息，这比条约文本更影响实际。</li><li>孟加拉国的替代水源投资：地下水、蓄水池和灌溉效率的进展，决定其谈判底气。</li></ul></div>
+<footer><div class="fine">
+    <span>世界课 · 第 034 课 · 2026-12-08</span>
+    <span>事实 / 推断 / 猜测，三种语气已尽量分开。不构成任何建议。</span>
+  </div></footer>
+</div></body></html>
