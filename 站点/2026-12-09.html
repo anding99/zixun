@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>资讯 · 2026-12-09 · 第036期</title>
+<meta name="description" content="今天最该记住的判断是：主要央行同步转向紧缩，正把2026年末的宏观叙事从“软着陆”改写为“再紧缩”。美联储预计周三加息25个基点以对抗顽固通胀，日本央行行长植田和男重申将继续加息并聚焦通胀风险，两者叠加意味着全球无风险利率中枢再度上移。对高估值资产、新兴市场资本流动与日元套息交易而言，这是一次方向性">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="资讯 · 2026-12-09 · 第036期">
+<meta property="og:description" content="今天最该记住的判断是：主要央行同步转向紧缩，正把2026年末的宏观叙事从“软着陆”改写为“再紧缩”。美联储预计周三加息25个基点以对抗顽固通胀，日本央行行长植田和男重申将继续加息并聚焦通胀风险，两者叠加意味着全球无风险利率中枢再度上移。对高估值资产、新兴市场资本流动与日元套息交易而言，这是一次方向性">
+<meta property="og:type" content="article">
+<link rel="alternate" type="application/atom+xml" title="资讯 · 每日更新" href="feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23a8382a'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%23f7f3ea' font-family='serif'%3E%E8%AE%AF%3C/text%3E%3C/svg%3E">
+<style>
+/* ============================================================
+   资讯 · 个人情报台
+   手工排版的编辑部风格：纸色、墨色、朱红。
+   ============================================================ */
+
+:root {
+  --paper: #f7f3ea;
+  --paper-2: #fbf8f1;
+  --ink: #16171b;
+  --ink-2: #3c3a34;
+  --muted: #726c5e;
+  --rule: #ddd4c1;
+  --rule-strong: #c3b79d;
+  --accent: #a8382a;
+  --accent-soft: #f0e2d9;
+  --blue: #23486a;
+  --gold: #8d6f36;
+  --up: #b3352a;
+  --down: #1f6b4a;
+  --shadow: 0 1px 0 rgba(0,0,0,.04), 0 12px 32px -24px rgba(30,25,15,.45);
+  --serif: "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", Georgia, serif;
+  --sans: "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", system-ui, -apple-system, sans-serif;
+  --mono: "Cascadia Mono", "Consolas", "SFMono-Regular", monospace;
+  --max: 1180px;
+}
+
+html[data-theme="dark"] {
+  --paper: #111216;
+  --paper-2: #17181d;
+  --ink: #ece5d6;
+  --ink-2: #c8c1b1;
+  --muted: #928b7b;
+  --rule: #2a2b31;
+  --rule-strong: #3b3c44;
+  --accent: #d9705f;
+  --accent-soft: #2a1f1c;
+  --blue: #8fb3d1;
+  --gold: #c2a163;
+  --up: #e0705f;
+  --down: #59b389;
+  --shadow: 0 1px 0 rgba(255,255,255,.03), 0 18px 40px -28px rgba(0,0,0,.9);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.8;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body::before {
+  content: "";
+  position: fixed; inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: .5;
+  background:
+    radial-gradient(1200px 500px at 15% -10%, rgba(168,56,42,.05), transparent 70%),
+    radial-gradient(900px 400px at 90% 0%, rgba(35,72,106,.05), transparent 70%);
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--accent); }
+
+::selection { background: var(--accent); color: #fff; }
+
+.progress {
+  position: fixed; top: 0; left: 0; height: 2px; width: 0;
+  background: var(--accent); z-index: 100;
+  transition: width .12s linear;
+}
+
+/* ---------------- 顶栏 ---------------- */
+
+.topbar {
+  position: sticky; top: 0; z-index: 40;
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter: blur(10px) saturate(1.1);
+  border-bottom: 1px solid var(--rule);
+}
+
+.topbar-in {
+  max-width: var(--max); margin: 0 auto; padding: 9px 24px;
+  display: flex; align-items: center; gap: 18px;
+  font-size: 12.5px; letter-spacing: .04em; color: var(--muted);
+}
+
+.brand {
+  font-family: var(--serif); font-size: 15px; letter-spacing: .28em;
+  color: var(--ink); font-weight: 700;
+}
+
+.brand i { color: var(--accent); font-style: normal; }
+
+.topbar .spacer { flex: 1; }
+
+.topbar a { padding: 4px 2px; border-bottom: 1px solid transparent; }
+.topbar a:hover { border-bottom-color: var(--accent); color: var(--ink); }
+
+.icon-btn {
+  border: 1px solid var(--rule); background: transparent; color: var(--ink-2);
+  width: 30px; height: 26px; border-radius: 2px; cursor: pointer;
+  font-size: 13px; display: inline-flex; align-items: center; justify-content: center;
+  font-family: var(--sans);
+}
+.icon-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ---------------- 报头 ---------------- */
+
+.masthead {
+  max-width: var(--max); margin: 0 auto; padding: 34px 24px 18px;
+  position: relative; z-index: 1;
+}
+
+.masthead .eyebrow {
+  display: flex; align-items: center; gap: 12px;
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .22em;
+  color: var(--muted); text-transform: uppercase;
+}
+
+.masthead .eyebrow .line { flex: 1; height: 1px; background: var(--rule); }
+
+.masthead h1 {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(46px, 8vw, 88px);
+  line-height: 1.02;
+  letter-spacing: .04em;
+  margin: 12px 0 0;
+}
+
+.masthead h1 small {
+  display: block;
+  font-family: var(--sans);
+  font-size: 13px; font-weight: 400; letter-spacing: .38em;
+  color: var(--muted); margin-top: 12px;
+}
+
+.masthead-meta {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 22px;
+  margin-top: 18px; padding-top: 14px; border-top: 2px solid var(--ink);
+  font-size: 13px; color: var(--ink-2);
+}
+
+.masthead-meta .date { font-family: var(--serif); font-size: 20px; font-weight: 700; letter-spacing: .06em; }
+.masthead-meta .issue { color: var(--accent); font-family: var(--mono); letter-spacing: .1em; }
+.masthead-meta .tagline { margin-left: auto; color: var(--muted); letter-spacing: .12em; font-size: 12px; }
+
+/* ---------------- 行情带 ---------------- */
+
+.ticker-wrap {
+  border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+  background: var(--paper-2);
+  overflow: hidden;
+}
+
+.ticker {
+  max-width: var(--max); margin: 0 auto; padding: 8px 24px;
+  display: flex; gap: 26px; overflow-x: auto; scrollbar-width: none;
+  white-space: nowrap;
+}
+.ticker::-webkit-scrollbar { display: none; }
+
+@media (min-width: 1100px) {
+  .ticker { flex-wrap: wrap; row-gap: 5px; overflow: visible; padding-top: 9px; padding-bottom: 9px; }
+}
+
+.tick { display: inline-flex; align-items: baseline; gap: 7px; font-size: 12.5px; }
+.tick .t-label { color: var(--muted); letter-spacing: .06em; }
+.tick .t-val { font-family: var(--mono); font-size: 12px; color: var(--ink-2); }
+.tick .t-chg { font-family: var(--mono); font-weight: 700; }
+.tick .up { color: var(--up); }
+.tick .down { color: var(--down); }
+
+/* ---------------- 导语 ---------------- */
+
+.lede {
+  max-width: 860px; margin: 0 auto; padding: 46px 24px 8px;
+  position: relative;
+}
+
+.lede p {
+  font-family: var(--serif);
+  font-size: clamp(21px, 2.6vw, 27px);
+  line-height: 1.85;
+  letter-spacing: .01em;
+  margin: 0;
+  text-align: justify;
+}
+
+.lede p::first-letter { font-size: 1.05em; color: var(--accent); }
+
+.lede .note {
+  margin-top: 22px; padding-left: 14px; border-left: 2px solid var(--accent);
+  font-family: var(--sans); font-size: 13.5px; line-height: 1.9; color: var(--muted);
+  text-align: left;
+}
+
+/* ---------------- 头条 ---------------- */
+
+.hero {
+  max-width: var(--max); margin: 34px auto 0; padding: 0 24px;
+  display: grid; grid-template-columns: 1.35fr .85fr; gap: 0;
+  border-top: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.hero-main { padding: 26px 34px 30px 0; border-right: 1px solid var(--rule); }
+.hero-side { padding: 26px 0 30px 34px; display: flex; flex-direction: column; gap: 26px; }
+
+.kicker {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .2em;
+  color: var(--accent); text-transform: uppercase;
+}
+.kicker::before { content: ""; width: 22px; height: 1px; background: var(--accent); }
+
+.hero-main h2 {
+  font-family: var(--serif); font-weight: 900;
+  font-size: clamp(28px, 3.6vw, 40px); line-height: 1.32;
+  letter-spacing: .01em; margin: 12px 0 16px;
+}
+
+.hero-main .dek {
+  font-size: 16px; color: var(--ink-2); line-height: 1.95; margin: 0 0 18px;
+}
+
+.hero-main ul { margin: 0 0 18px; padding: 0; list-style: none; }
+.hero-main li {
+  position: relative; padding-left: 20px; margin-bottom: 10px;
+  font-size: 14.5px; color: var(--ink-2); line-height: 1.85;
+}
+.hero-main li::before {
+  content: "—"; position: absolute; left: 0; color: var(--accent);
+}
+
+.hero-side .item { padding-bottom: 20px; border-bottom: 1px dashed var(--rule); }
+.hero-side .item:last-child { border-bottom: none; padding-bottom: 0; }
+
+.hero-side h3 {
+  font-family: var(--serif); font-size: 21px; line-height: 1.5;
+  margin: 8px 0 8px; font-weight: 700;
+}
+.hero-side p { margin: 0; font-size: 13.8px; color: var(--ink-2); line-height: 1.85; }
+
+.src {
+  display: inline-block; margin-top: 10px;
+  font-size: 11.5px; color: var(--muted); letter-spacing: .03em;
+}
+.src:hover { color: var(--accent); }
+
+/* ---------------- 区块导航 ---------------- */
+
+.nav {
+  position: sticky; top: 45px; z-index: 30;
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--rule);
+}
+
+.nav-in {
+  max-width: var(--max); margin: 0 auto; padding: 0 24px;
+  display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none;
+}
+.nav-in::-webkit-scrollbar { display: none; }
+
+.nav a {
+  flex: none; padding: 11px 12px 9px; font-size: 12.8px; color: var(--muted);
+  border-bottom: 2px solid transparent; letter-spacing: .03em;
+}
+.nav a:hover { color: var(--ink); }
+.nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+/* ---------------- 通用区块 ---------------- */
+
+.block { max-width: var(--max); margin: 0 auto; padding: 52px 24px 0; scroll-margin-top: 100px; }
+
+.block-head {
+  display: flex; align-items: flex-end; gap: 16px;
+  padding-bottom: 12px; border-bottom: 1px solid var(--ink);
+  margin-bottom: 24px;
+}
+.block-head .no {
+  font-family: var(--mono); font-size: 11px; color: var(--accent);
+  letter-spacing: .18em; padding-bottom: 3px;
+}
+.block-head h2 {
+  font-family: var(--serif); font-size: 27px; margin: 0; font-weight: 900;
+  letter-spacing: .06em;
+}
+.block-head .intro {
+  margin-left: auto; max-width: 430px; text-align: right;
+  font-size: 12.5px; color: var(--muted); line-height: 1.7;
+}
+
+/* 全球扫描 */
+
+.regions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+
+.region {
+  background: var(--paper); padding: 22px 22px 18px;
+  display: flex; flex-direction: column; gap: 14px;
+}
+.region:hover { background: var(--paper-2); }
+
+.region header { display: flex; align-items: baseline; gap: 10px; }
+.region h3 { font-family: var(--serif); font-size: 20px; margin: 0; letter-spacing: .08em; }
+.region .en { font-family: var(--mono); font-size: 9.5px; letter-spacing: .16em; color: var(--muted); text-transform: uppercase; }
+.region .r-sum { font-size: 12.5px; color: var(--muted); line-height: 1.7; margin: 0; padding-bottom: 10px; border-bottom: 1px dashed var(--rule); }
+
+.region .ritem { padding-top: 2px; }
+.region .ritem h4 { font-size: 14.5px; margin: 0 0 3px; line-height: 1.6; font-weight: 700; }
+.region .ritem p { margin: 0; font-size: 12.8px; color: var(--ink-2); line-height: 1.75; }
+
+/* 板块条目 */
+
+.items { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+
+.entry {
+  background: var(--paper); padding: 20px 22px 18px;
+  display: flex; flex-direction: column;
+}
+.entry:hover { background: var(--paper-2); }
+
+/* 条目数为奇数时，最后一条横跨两栏，避免留下空白格 */
+.items > .entry:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.items > .entry:last-child:nth-child(odd) p { max-width: 78ch; }
+
+.entry h3 {
+  font-family: var(--serif); font-size: 18.5px; line-height: 1.55;
+  margin: 0 0 7px; font-weight: 700; letter-spacing: .01em;
+}
+.entry h3 a:hover { color: var(--accent); }
+.entry p { margin: 0 0 10px; font-size: 13.6px; line-height: 1.85; color: var(--ink-2); }
+
+.entry .meta { margin-top: auto; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+.tag {
+  font-size: 10.5px; letter-spacing: .06em; padding: 2px 7px;
+  border: 1px solid var(--rule-strong); color: var(--muted); border-radius: 2px;
+  white-space: nowrap;
+}
+
+/* ---------------- 深度 ---------------- */
+
+.deep { background: var(--ink); color: #efe9da; margin-top: 56px; padding: 0 0 10px; }
+
+html[data-theme="dark"] .deep { background: #07080a; }
+
+.deep .block-head { border-bottom-color: rgba(239,233,218,.28); margin-bottom: 0; max-width: var(--max); margin: 0 auto; padding: 44px 24px 14px; }
+.deep .block-head h2 { color: #f4efe2; }
+.deep .block-head .no { color: #d9705f; }
+.deep .block-head .intro { color: rgba(239,233,218,.55); }
+
+.analysis {
+  max-width: 860px; margin: 0 auto; padding: 44px 24px 46px;
+  border-bottom: 1px solid rgba(239,233,218,.14);
+}
+.analysis:last-of-type { border-bottom: none; }
+
+.analysis .kicker { color: #d9705f; }
+.analysis .kicker::before { background: #d9705f; }
+
+.analysis h3 {
+  font-family: var(--serif); font-weight: 900;
+  font-size: clamp(26px, 3.4vw, 38px); line-height: 1.35;
+  margin: 14px 0 18px; color: #f6f1e4; letter-spacing: .01em;
+}
+
+.analysis .thesis {
+  font-family: var(--serif); font-size: 19px; line-height: 1.9;
+  color: #e4dcc8; padding: 14px 0 14px 18px;
+  border-left: 2px solid #d9705f; margin: 0 0 22px;
+  text-align: justify;
+}
+
+.analysis .body p {
+  font-family: var(--serif);
+  font-size: 17px; line-height: 2.05; color: rgba(239,233,218,.88);
+  margin: 0 0 18px; text-align: justify; letter-spacing: .01em;
+}
+
+.analysis .body p:first-child::first-letter {
+  float: left; font-size: 3.1em; line-height: .95; padding: 6px 10px 0 0;
+  color: #d9705f; font-family: var(--serif); font-weight: 700;
+}
+
+.analysis .counter {
+  border: 1px solid rgba(239,233,218,.22); padding: 16px 18px;
+  margin: 26px 0 18px; font-size: 13.8px; line-height: 1.9;
+  color: rgba(239,233,218,.72); background: rgba(255,255,255,.03);
+}
+.analysis .counter b { color: #d9705f; font-weight: 700; letter-spacing: .04em; }
+
+.analysis .watch { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.analysis .watch li {
+  font-size: 12.8px; color: rgba(239,233,218,.7); padding-left: 18px; position: relative; line-height: 1.7;
+}
+.analysis .watch li::before {
+  content: "○"; position: absolute; left: 0; color: #d9705f; font-size: 9px; top: 3px;
+}
+.analysis .watch-label {
+  font-family: var(--mono); font-size: 10px; letter-spacing: .2em;
+  color: rgba(239,233,218,.45); margin: 0 0 10px; text-transform: uppercase;
+}
+
+/* ---------------- 数据与日历 ---------------- */
+
+.panel-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: start; }
+
+table.data { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+table.data th {
+  text-align: left; font-weight: 400; font-size: 10.5px; letter-spacing: .16em;
+  color: var(--muted); padding: 0 0 8px; border-bottom: 1px solid var(--ink); text-transform: uppercase;
+}
+table.data td { padding: 9px 0; border-bottom: 1px solid var(--rule); }
+table.data td.num { font-family: var(--mono); text-align: right; font-size: 12.5px; }
+table.data td.chg { font-family: var(--mono); text-align: right; font-weight: 700; font-size: 12.5px; }
+table.data tr:hover td { background: var(--paper-2); }
+.up { color: var(--up); }
+.down { color: var(--down); }
+
+.data-note { font-size: 11.5px; color: var(--muted); margin-top: 12px; line-height: 1.7; }
+
+.mini-head {
+  margin: 0 0 2px; padding: 0 0 8px; border-bottom: 1px solid var(--ink);
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .16em;
+  color: var(--muted); text-transform: uppercase;
+}
+
+.cal { list-style: none; margin: 0; padding: 0; }
+.cal li {
+  display: grid; grid-template-columns: 62px 1fr; gap: 12px;
+  padding: 10px 0; border-bottom: 1px dashed var(--rule); font-size: 13.2px;
+}
+.cal time { font-family: var(--mono); font-size: 11.5px; color: var(--accent); padding-top: 2px; }
+.cal span { color: var(--ink-2); line-height: 1.7; }
+
+/* ---------------- 延伸阅读 ---------------- */
+
+.reading { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.read {
+  border: 1px solid var(--rule); padding: 16px 18px; background: var(--paper-2);
+  display: flex; flex-direction: column; gap: 5px;
+}
+.read:hover { border-color: var(--accent); }
+.read .r-out { font-family: var(--mono); font-size: 10px; letter-spacing: .14em; color: var(--accent); text-transform: uppercase; }
+.read h3 { font-family: var(--serif); font-size: 17px; margin: 2px 0; line-height: 1.5; }
+.read p { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.7; }
+
+/* ---------------- 页脚 ---------------- */
+
+.footer {
+  margin-top: 60px; border-top: 1px solid var(--ink);
+  background: var(--paper-2);
+}
+.footer-in {
+  max-width: var(--max); margin: 0 auto; padding: 30px 24px 40px;
+  display: grid; grid-template-columns: 1.1fr 1fr; gap: 30px;
+  font-size: 12.5px; color: var(--muted);
+}
+.footer h4 {
+  font-family: var(--mono); font-size: 10px; letter-spacing: .2em;
+  color: var(--ink-2); margin: 0 0 10px; text-transform: uppercase;
+}
+.footer .srcs { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.footer .srcs span { color: var(--muted); }
+.footer .fine { line-height: 1.9; }
+.footer a { color: var(--ink-2); border-bottom: 1px solid var(--rule-strong); }
+
+.pager {
+  max-width: var(--max); margin: 0 auto; padding: 0 24px 10px;
+  display: flex; justify-content: space-between; font-size: 12.5px; color: var(--muted);
+}
+
+/* ---------------- 往期 ---------------- */
+
+.archive { max-width: var(--max); margin: 0 auto; padding: 20px 24px 60px; }
+.arch-item {
+  display: grid; grid-template-columns: 132px 1fr auto; gap: 22px; align-items: baseline;
+  padding: 22px 0; border-bottom: 1px solid var(--rule);
+}
+.arch-item:hover { border-bottom-color: var(--accent); }
+.arch-date { font-family: var(--mono); font-size: 12px; color: var(--muted); letter-spacing: .06em; }
+.arch-item h3 { font-family: var(--serif); font-size: 20px; margin: 0 0 6px; line-height: 1.5; }
+.arch-item p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.75; }
+.arch-no { font-family: var(--mono); font-size: 11px; color: var(--accent); }
+
+.empty { padding: 80px 24px; text-align: center; color: var(--muted); font-family: var(--serif); }
+
+/* ---------------- 速览 ---------------- */
+
+.brief { max-width: var(--max); margin: 0 auto; padding: 30px 24px 0; }
+
+.brief-label {
+  margin: 0 0 12px; font-family: var(--mono); font-size: 10px;
+  letter-spacing: .2em; color: var(--accent); text-transform: uppercase;
+}
+
+.brief-list {
+  columns: 2; column-gap: 42px; margin: 0; padding: 14px 0 0;
+  list-style: none; border-top: 1px solid var(--ink);
+}
+
+.brief-list li {
+  break-inside: avoid; display: grid; grid-template-columns: 26px 1fr; gap: 8px;
+  margin-bottom: 12px; font-size: 13.8px; line-height: 1.8; color: var(--ink-2);
+}
+.brief-list b { font-family: var(--mono); font-size: 10.5px; color: var(--accent); padding-top: 4px; }
+
+/* ---------------- 信号 / 与你 / 线索 ---------------- */
+
+.signals {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+  background: var(--rule); border: 1px solid var(--rule);
+}
+
+.signal { background: var(--paper); padding: 22px 22px 18px; }
+.signal:hover { background: var(--paper-2); }
+.signal .idx { font-family: var(--serif); font-size: 44px; line-height: .9; color: var(--accent); opacity: .22; }
+.signal h3 { font-family: var(--serif); font-size: 19px; line-height: 1.5; margin: 8px 0; font-weight: 700; }
+.signal p { margin: 0; font-size: 13.4px; line-height: 1.85; color: var(--ink-2); }
+.signal .why { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--rule); font-size: 12.6px; color: var(--muted); }
+.signal .why b { color: var(--accent); font-weight: 600; letter-spacing: .06em; }
+
+.personal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.pcard { border: 1px solid var(--rule); background: var(--paper-2); padding: 18px 20px; }
+.pcard h3 { font-family: var(--serif); font-size: 18px; margin: 0 0 8px; }
+.pcard p { margin: 0; font-size: 13.4px; line-height: 1.85; color: var(--ink-2); }
+
+table.threads td { vertical-align: top; padding: 11px 0; font-size: 13.4px; }
+table.threads .note-cell { color: var(--ink-2); line-height: 1.75; }
+
+.chip {
+  display: inline-block; font-size: 10.5px; padding: 1px 6px;
+  border: 1px solid currentColor; border-radius: 2px; letter-spacing: .05em; white-space: nowrap;
+}
+.chip.new { color: var(--accent); }
+.chip.up { color: var(--up); }
+.chip.watch { color: var(--gold); }
+.chip.dead { color: var(--muted); }
+
+/* ---------------- 响应式 ---------------- */
+
+@media (max-width: 1000px) {
+  .regions { grid-template-columns: repeat(2, 1fr); }
+  .signals { grid-template-columns: 1fr; }
+  .hero { grid-template-columns: 1fr; }
+  .hero-main { border-right: none; border-bottom: 1px solid var(--rule); padding: 24px 0 26px; }
+  .hero-side { padding: 24px 0 26px; }
+  .panel-grid { grid-template-columns: 1fr; gap: 34px; }
+}
+
+@media (max-width: 720px) {
+  body { font-size: 15.5px; }
+  .topbar-in, .masthead, .block, .lede, .hero, .nav-in, .footer-in, .pager, .archive { padding-left: 18px; padding-right: 18px; }
+  .masthead { padding-top: 24px; }
+  .masthead h1 { font-size: 44px; }
+  .masthead-meta .tagline { margin-left: 0; width: 100%; }
+  .regions { grid-template-columns: 1fr; }
+  .items { grid-template-columns: 1fr; }
+  .reading { grid-template-columns: 1fr; }
+  .brief-list { columns: 1; }
+  .personal { grid-template-columns: 1fr; }
+  .block { padding-top: 38px; }
+  .block-head { flex-wrap: wrap; }
+  .block-head .intro { text-align: left; margin-left: 0; max-width: none; }
+  .analysis { padding-top: 34px; padding-bottom: 36px; }
+  .analysis .body p { font-size: 16px; }
+  .footer-in { grid-template-columns: 1fr; }
+  .arch-item { grid-template-columns: 1fr; gap: 6px; }
+  .lede { padding-top: 30px; }
+}
+
+@media print {
+  .topbar, .nav, .progress, .ticker-wrap, .pager { display: none; }
+  body { background: #fff; color: #000; }
+  .deep { background: #fff; color: #000; }
+  .analysis .body p, .analysis h3, .analysis .thesis { color: #000; }
+}
+
+</style>
+</head>
+<body data-prev="2026-12-08.html" data-next="">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="brand">资<i>·</i>讯</span>
+    <span>2026-12-09</span>
+    <span class="spacer"></span>
+    <a href="2026-12-08.html" title="上一期">← 上一期</a>
+    <span></span>
+    <a href="archive.html">往期</a>
+    <a href="feed.xml" title="订阅">RSS</a>
+    <button class="icon-btn" id="copy-btn" title="复制本页链接">⧉</button>
+    <button class="icon-btn" id="theme-btn" title="切换深浅色" aria-label="切换深浅色">☾</button>
+  </div>
+</header>
+<div class="masthead">
+  <div class="eyebrow"><span>PERSONAL INTELLIGENCE</span><span class="line"></span><span>晨刊</span></div>
+  <h1>资讯<small>每 日 全 球 情 报 简 报</small></h1>
+  <div class="masthead-meta">
+    <span class="date">2026-12-09　星期三</span>
+    <span class="issue">第 036 期</span>
+    <span>约 14 分钟</span>
+    <span class="tagline">一个人读的全球情报简报</span>
+  </div>
+</div>
+<section class="lede">
+  <p>今天最该记住的判断是：主要央行同步转向紧缩，正把2026年末的宏观叙事从“软着陆”改写为“再紧缩”。美联储预计周三加息25个基点以对抗顽固通胀，日本央行行长植田和男重申将继续加息并聚焦通胀风险，两者叠加意味着全球无风险利率中枢再度上移。对高估值资产、新兴市场资本流动与日元套息交易而言，这是一次方向性重定价，而非一次数据波动。</p>
+  <p class="note">今日线索集中在货币政策与联盟政治：美日央行同步偏鹰，美日围绕核反应堆与关键矿产融资出现公开摩擦；黎巴嫩司法争议升级为全国停摆。欧洲极右翼与法国预算仍待验证。</p>
+</section>
+<section class="brief" id="brief">
+  <p class="brief-label">三分钟速览 · In Brief</p>
+  <ol class="brief-list"><li><b>01</b><span>美联储预计周三加息25个基点，顽固通胀与强劲增长迫使政策转向再紧缩。</span></li><li><b>02</b><span>日本央行行长植田和男重申继续加息、聚焦通胀风险，日元疲软考验东京神经。</span></li><li><b>03</b><span>日本抗议美国要求其为小型模块化核反应堆与关键矿产项目出资，称责任未决。</span></li><li><b>04</b><span>黎巴嫩真主党号召全国停摆，贝鲁特道路瘫痪，抗议政府司法追查。</span></li><li><b>05</b><span>韩国执政党提交弹劾最高法院首席法官赵熙大的动议，司法与行政冲突升级。</span></li></ol>
+</section>
+<section class="hero"><div class="hero-main">
+    <span class="kicker">头条</span>
+    <h2>美联储与日本央行同步转鹰，全球利率中枢再度上移</h2>
+    <p class="dek">美联储预计周三加息25个基点以对抗持续通胀，日本央行行长植田和男同日重申将继续加息并聚焦通胀风险。两大央行方向一致，意味着2026年末的宽松预期被系统性修正。对依赖低利率的高估值资产、新兴市场资本流动和日元套息交易而言，这是方向性重定价。</p>
+    <ul><li>美联储加息25个基点的预期由顽固通胀与强劲增长共同支撑。</li><li>植田和男明确继续加息路径，日元疲软与输入型通胀形成压力。</li><li>美日同步紧缩将抬升全球无风险利率，压缩风险资产估值空间。</li></ul>
+    <div class="meta"><span class="tag">新增</span><a class="src" href="https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966" target="_blank" rel="noopener">CNA ↗</a></div>
+  </div><div class="hero-side"><div class="item">
+      <span class="kicker">联盟摩擦</span>
+      <h3>日本抗议美国要求其为核反应堆与关键矿产项目出资</h3>
+      <p>日本已就美国要求其为小型模块化核反应堆和关键矿产项目提供资金提出抗议，理由是核事故责任尚未解决、商业可行性存疑。这一摩擦发生在美日安全同盟强化与对美投资承诺扩大的背景下，显示盟友间在产业政策成本分摊上的分歧正在公开化。</p>
+      <a class="src" href="https://www.scmp.com/news/asia/east-asia/article/3377410/japan-resists-unreasonable-us-demands-fund-nuclear-reactors-mineral-projects" target="_blank" rel="noopener">SCMP ↗</a>
+    </div><div class="item">
+      <span class="kicker">中东</span>
+      <h3>真主党号召全国停摆，贝鲁特道路瘫痪</h3>
+      <p>真主党号召自12月9日07:00 GMT起全国停摆并举行大规模示威，抗议政府对其爆炸物案件的司法追查。贝鲁特及贝卡地区道路被封锁，安全部队与抗议者对峙。此举把司法争议转化为对黎巴嫩国家权威的正面挑战，扩大范围动荡的风险上升。</p>
+      <a class="src" href="https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss" target="_blank" rel="noopener">Al Jazeera ↗</a>
+    </div></div></section>
+<nav class="nav"><div class="nav-in"><a href="#world">全球扫描</a><a href="#signals">信号</a><a href="#s01">宏观 · 政策</a><a href="#s02">市场 · 资产</a><a href="#s03">科技 · AI</a><a href="#s04">产业 · 半导体</a><a href="#s05">能源 · 气候</a><a href="#s06">医药 · 健康</a><a href="#s07">商业 · 公司</a><a href="#s08">科学 · 社会</a><a href="#deep">深读</a><a href="#personal">与你</a><a href="#threads">线索</a><a href="#data">数据</a><a href="#reading">阅读</a></div></nav>
+<section class="block" id="world">
+  <div class="block-head"><span class="no">00</span><h2>全球扫描</h2>
+    <p class="intro">六个区域，各取当天最值得知道的两三件事。不追求齐全，只保留会改变判断的部分。</p></div>
+  <div class="regions"><article class="region">
+      <header><h3>美国</h3><span class="en">United States</span></header>
+      <p class="r-sum">货币政策再紧缩与国会 farewell 交织，国内政治进入代际更替。</p>
+      <div class="ritem"><h4>美联储预计周三加息25个基点</h4><p>顽固通胀与强劲增长使美联储转向加息，市场预期25个基点。这修正了此前的宽松路径，利率敏感型资产面临重定价。</p></div><div class="ritem"><h4>佩洛西向国会发表告别演说</h4><p>首位女性众议院议长佩洛西结束近40年政治生涯，在国会发表告别演说，标志民主党一个时代的收束与领导层代际更替。</p></div>
+    </article><article class="region">
+      <header><h3>欧洲</h3><span class="en">Europe</span></header>
+      <p class="r-sum">英国加码进攻性网络能力，欧元区对AI的实际采用仍显迟缓。</p>
+      <div class="ritem"><h4>英国投入25亿英镑强化进攻性网络能力</h4><p>英国宣布25亿英镑投资以提升进攻性网络能力，并同步推出网络安全计划应对AI风险。近年图书馆、皇家邮政等遭勒索攻击，暴露公共服务暴露面。</p></div><div class="ritem"><h4>欧洲央行调查：仅半数欧元区劳动者认为AI有用</h4><p>欧洲央行调查显示，仅约一半欧元区劳动者认为AI对工作有用。采用率与生产率转化之间的落差，将影响欧洲在AI投资周期中的竞争力定位。</p></div>
+    </article><article class="region">
+      <header><h3>中东</h3><span class="en">Middle East</span></header>
+      <p class="r-sum">黎巴嫩司法争议升级为全国停摆，叙利亚革命两周年仍面临重建难题。</p>
+      <div class="ritem"><h4>真主党支持者封锁贝鲁特与贝卡道路</h4><p>真主党号召全国停摆，抗议政府推进爆炸物案件司法追查。贝鲁特道路瘫痪，安全部队与抗议者对峙，扩大范围动荡风险上升。</p></div><div class="ritem"><h4>叙利亚纪念革命两周年，重大挑战仍在</h4><p>叙利亚人纪念阿萨德出逃两周年，但重建、教派和解与外部制裁等重大障碍仍未解决，过渡政治的合法性建设进展有限。</p></div>
+    </article><article class="region">
+      <header><h3>亚太</h3><span class="en">Asia-Pacific</span></header>
+      <p class="r-sum">韩国司法与行政冲突升级，日本央行继续加息路径。</p>
+      <div class="ritem"><h4>韩国执政党提交弹劾最高法院首席法官动议</h4><p>共同民主党指控首席法官赵熙大违宪，推动弹劾。此举把围绕前总统戒严案司法处理的长期冲突推向宪政层面，司法独立性争议升温。</p></div><div class="ritem"><h4>日本央行行长重申继续加息</h4><p>植田和男表示将继续加息并聚焦通胀风险。日元疲软与输入型通胀并存，东京在汇率与利率之间的政策腾挪空间收窄。</p></div>
+    </article><article class="region">
+      <header><h3>中国</h3><span class="en">China</span></header>
+      <p class="r-sum">中俄蒙战略对齐与电动车出海并行推进。</p>
+      <div class="ritem"><h4>中俄蒙承诺抵制“外部干涉”并加强互联互通</h4><p>中俄蒙高官在北京会谈，承诺抵制外部干涉、强化战略对齐与互联互通。三方协调在能源、交通与安全议题上进一步机制化。</p></div><div class="ritem"><h4>中国车企瞄准加拿大，比亚迪吉利显韧性</h4><p>中国电动车企将加拿大视为潜在市场，比亚迪与吉利在放缓市场中保持韧性。出海布局与贸易壁垒之间的博弈将持续塑造行业格局。</p></div>
+    </article><article class="region">
+      <header><h3>全球南方</h3><span class="en">Global South</span></header>
+      <p class="r-sum">马来西亚 deforestation 案获准推进，波兰团体在非洲引发争议。</p>
+      <div class="ritem"><h4>马来西亚法院允许 landmark 毁林案继续审理</h4><p>马来西亚法院裁定一起标志性毁林案可继续推进，政府以林业属公共政策、超出法院管辖为由反对。该案将检验司法对土地与森林治理的边界。</p></div><div class="ritem"><h4>波兰团体被指在非洲对堕胎与LGBTQ组织“猎巫”</h4><p>波兰法律组织Ordo Iuris在坦桑尼亚设办事处，并向32个非洲国家的权利组织发出“名单”调查，被指针对堕胎与LGBTQ权利团体。跨国保守网络的组织化值得关注。</p></div>
+    </article></div>
+</section>
+<section class="block" id="signals">
+  <div class="block-head"><span class="no">SIG</span><h2>被低估的信号</h2>
+    <p class="intro">三条没上头条、但会改变判断的细节。信号不等于结论，标注了它可能错在哪。</p></div>
+  <div class="signals"><article class="signal">
+      <div class="idx">01</div>
+      <h3>美日央行同步转鹰，低利率时代被系统性修正</h3>
+      <p>美联储预计周三加息25个基点以对抗持续通胀，日本央行行长植田和男同日重申将继续加息并聚焦通胀风险。两大央行方向罕见一致，意味着2026年末的宽松预期被系统性修正。</p>
+      <p class="why"><b>为什么重要</b>　这是全球利率中枢再度上移的方向性信号。对依赖低利率的高估值资产、新兴市场资本流动和日元套息交易而言，这不是短期波动，而是贴现率与风险偏好的重定价起点，需重新评估久期与杠杆。</p>
+    </article><article class="signal">
+      <div class="idx">02</div>
+      <h3>日本抗议美国要求其为核反应堆与关键矿产出资</h3>
+      <p>日本已就美国要求其为小型模块化核反应堆和关键矿产项目提供资金提出抗议，理由是核事故责任尚未解决、商业可行性存疑。摩擦发生在美日安全同盟强化与对美投资承诺扩大的背景下。</p>
+      <p class="why"><b>为什么重要</b>　盟友间产业政策成本分摊的分歧正在公开化。这说明同盟关系并不自动转化为无条件出资，关键矿产与核能的供应链合作将更多受商业与法律责任约束，相关项目的融资节奏与政策溢价需重估。</p>
+    </article><article class="signal">
+      <div class="idx">03</div>
+      <h3>真主党号召全国停摆，黎巴嫩国家权威受正面挑战</h3>
+      <p>真主党号召自12月9日07:00 GMT起全国停摆并举行大规模示威，抗议政府对其爆炸物案件的司法追查。贝鲁特及贝卡地区道路被封锁，安全部队与抗议者对峙。</p>
+      <p class="why"><b>为什么重要</b>　此举把司法争议转化为对国家权威的正面挑战。若停摆持续，黎巴嫩本已脆弱的经济与金融稳定将承压，并可能外溢为地区风险溢价，影响能源通道与周边市场情绪。</p>
+    </article></div>
+</section>
+<section class="block" id="s01">
+  <div class="block-head"><span class="no">01</span><h2>宏观 · 政策</h2>
+    <p class="intro">全球利率与盟友成本分摊同时生变。</p></div>
+  <div class="items"><article class="entry">
+      <h3>美联储预计周三加息25个基点</h3>
+      <p>顽固通胀与强劲增长使美联储走上周三加息25个基点的轨道。市场需重新定价终端利率与降息时点，全球美元流动性边际收紧。</p>
+      <div class="meta"><span class="tag">货币政策</span><a class="src" href="https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article><article class="entry">
+      <h3>日本央行行长重申继续加息</h3>
+      <p>植田和男表示将继续加息并聚焦通胀风险。与美联储方向一致，日元套息交易的基础被削弱，日本利率正常化进入更明确阶段。</p>
+      <div class="meta"><span class="tag">货币政策</span><a class="src" href="https://www.channelnewsasia.com/business/bojs-ueda-vows-keep-raising-rates-focus-inflation-risks-6646856" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s02">
+  <div class="block-head"><span class="no">02</span><h2>市场 · 资产</h2>
+    <p class="intro">利率重定价下，汇率与风险资产承压。</p></div>
+  <div class="items"><article class="entry">
+      <h3>日元 quietly 瓦解，考验东京神经</h3>
+      <p>分析指出日元正经历安静的瓦解，叠加日本央行加息预期，汇率波动可能加剧，并测试当局干预意愿与政策沟通的可信度。</p>
+      <div class="meta"><span class="tag">外汇</span><a class="src" href="https://www.channelnewsasia.com/business/analysisyens-quiet-unraveling-set-test-tokyos-nerve-6646236" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article><article class="entry">
+      <h3>韩国第三季经济季增1.1%优于预期</h3>
+      <p>出口与投资强劲带动韩国第三季环比增长1.1%，好于市场预期。在利率上行环境中，外需韧性为韩元资产提供一定缓冲。</p>
+      <div class="meta"><span class="tag">宏观数据</span><a class="src" href="https://www.cna.com.tw/news/aopl/202612090146.aspx" target="_blank" rel="noopener">中央社 ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s03">
+  <div class="block-head"><span class="no">03</span><h2>科技 · AI</h2>
+    <p class="intro">AI 应用与安全治理同步推进。</p></div>
+  <div class="items"><article class="entry">
+      <h3>英国推出网络安全计划应对AI风险</h3>
+      <p>近年勒索软件频袭企业与公共服务，大英图书馆、皇家邮政均曾中招。英国新计划将AI风险纳入网络安全框架，强化防御与披露。</p>
+      <div class="meta"><span class="tag">网络安全</span><a class="src" href="https://www.channelnewsasia.com/world/uk-cybersecurity-plan-ai-risks-6647531" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article><article class="entry">
+      <h3>欧元区仅半数工人认为AI有用</h3>
+      <p>欧洲央行调查显示，仅约一半欧元区劳动者认为AI对工作有用。采用率分化意味着AI生产率红利释放不均，政策需关注技能与信任缺口。</p>
+      <div class="meta"><span class="tag">AI采用</span><a class="src" href="https://www.channelnewsasia.com/business/only-half-euro-zone-workers-find-ai-useful-ecb-poll-shows-6647451" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s04">
+  <div class="block-head"><span class="no">04</span><h2>产业 · 半导体</h2>
+    <p class="intro">芯片史与供应链政策交织。</p></div>
+  <div class="items"><article class="entry">
+      <h3>英特尔8087芯片的对数算法</h3>
+      <p>文章回顾英特尔8087协处理器的对数微码实现，展示早期浮点运算如何在有限晶体管下完成，为理解芯片设计演进提供技术注脚。</p>
+      <div class="meta"><span class="tag">芯片技术</span><a class="src" href="http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html" target="_blank" rel="noopener">Hacker News ↗</a></div>
+    </article><article class="entry">
+      <h3>日本抗拒美方核反应堆与矿产出资要求</h3>
+      <p>日本以核事故责任未决、商业可行性存疑为由抗议美方要求。关键矿产与核能供应链的盟友分摊机制出现裂痕，影响相关产业投资节奏。</p>
+      <div class="meta"><span class="tag">供应链</span><span class="src">SCMP</span></div>
+    </article></div>
+</section>
+<section class="block" id="s05">
+  <div class="block-head"><span class="no">05</span><h2>能源 · 气候</h2>
+    <p class="intro">气候司法与能源补贴政策并行。</p></div>
+  <div class="items"><article class="entry">
+      <h3>新西兰高等法院批评气候计划“不合法”</h3>
+      <p>法院支持气候行动律师会的挑战，认为新西兰气候计划过度依赖植树等不可靠抵消措施。裁决或迫使政府收紧减排路径。</p>
+      <div class="meta"><span class="tag">气候司法</span><a class="src" href="https://www.channelnewsasia.com/world/high-court-new-zealand-climate-plan-6645621" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article><article class="entry">
+      <h3>香港政府延长电力补贴使用期限两年</h3>
+      <p>港府将两项补贴计划下未使用电力额度的到期日延长两年，理由是仍有相当数量家庭未用完。此举缓解民生压力，也影响电力需求节奏。</p>
+      <div class="meta"><span class="tag">能源补贴</span><a class="src" href="https://www.scmp.com/news/hong-kong/society/article/3377391/hong-kong-government-extends-expiry-date-electricity-credits-2-years" target="_blank" rel="noopener">SCMP ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s06">
+  <div class="block-head"><span class="no">06</span><h2>医药 · 健康</h2>
+    <p class="intro">生殖健康与公共卫生争议。</p></div>
+  <div class="items"><article class="entry">
+      <h3>韩国批准堕胎药，距 landmark 裁决七年</h3>
+      <p>韩国批准堕胎药，距2019年裁定广泛禁止堕胎违宪已七年。此前仅强奸、乱伦或母体健康受威胁等情形例外，此举补齐药物可及性。</p>
+      <div class="meta"><span class="tag">生殖健康</span><a class="src" href="https://www.channelnewsasia.com/east-asia/south-korea-approves-abortion-pill-landmark-ruling-6647036" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article><article class="entry">
+      <h3>众议院小组称CIA干扰“哈瓦那综合征”结论</h3>
+      <p>众议院情报委员会称美国情报官员否定医学专家关于脑损伤的发现，并嘲讽受害者。争议涉及情报评估与公共健康责任的边界。</p>
+      <div class="meta"><span class="tag">公共卫生</span><a class="src" href="https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome" target="_blank" rel="noopener">NPR ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s07">
+  <div class="block-head"><span class="no">07</span><h2>商业 · 公司</h2>
+    <p class="intro">企业裁员与合规风险并存。</p></div>
+  <div class="items"><article class="entry">
+      <h3>Spotify裁员5%</h3>
+      <p>Spotify裁减5%岗位，延续科技行业在增长放缓与成本压力下的收缩。裁员能否改善利润率，取决于订阅与广告收入韧性。</p>
+      <div class="meta"><span class="tag">裁员</span><a class="src" href="https://www.channelnewsasia.com/business/spotify-cuts-5-its-jobs-6647791" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article><article class="entry">
+      <h3>圣淘沙名胜世界赌场员工涉洗钱被控</h3>
+      <p>新加坡警方在洗钱调查中扣押逾1100万新元，涉案加密货币被兑换为127万新元现金再换筹码。案件凸显赌场与加密渠道的合规漏洞。</p>
+      <div class="meta"><span class="tag">合规</span><a class="src" href="https://www.channelnewsasia.com/singapore/resorts-world-sentosa-casino-money-laundering-cryptocurrency-6645141" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article></div>
+</section>
+<section class="block" id="s08">
+  <div class="block-head"><span class="no">08</span><h2>科学 · 社会</h2>
+    <p class="intro">司法与信息环境的社会张力。</p></div>
+  <div class="items"><article class="entry">
+      <h3>韩国执政党推动弹劾最高法院首席大法官</h3>
+      <p>共同民主党指控首席大法官赵喜大违宪，弹劾动议使围绕前总统戒严案司法处理的长期争斗升级，考验司法独立与政治边界。</p>
+      <div class="meta"><span class="tag">法治</span><a class="src" href="https://www.channelnewsasia.com/east-asia/south-korea-ruling-party-impeach-top-judge-martial-law-6644551" target="_blank" rel="noopener">CNA ↗</a></div>
+    </article><article class="entry">
+      <h3>全球记者遇害人数降至20年最低，法国暴力上升</h3>
+      <p>无国界记者组织称2026年全球35名记者遇害，为20年最低；但法国暴力事件激增。信息环境整体改善与局部恶化并存。</p>
+      <div class="meta"><span class="tag">新闻自由</span><a class="src" href="https://www.france24.com/en/france/20261209-deadly-attacks-on-journalists-fall-globally-as-france-sees-surges-in-violence-rsf-says" target="_blank" rel="noopener">France 24 ↗</a></div>
+    </article></div>
+</section>
+<section class="deep" id="deep">
+  <div class="block-head"><span class="no">DEEP</span><h2>三段深读</h2>
+    <p class="intro">每篇都给论点、证据、反方与观察点。观点可以不同意，事实必须可核对。</p></div>
+  <article class="analysis">
+    <span class="kicker">深度 01 · 政治与资产</span>
+    <h3>停摆令把司法争议变成国家权威测试</h3>
+    <p class="thesis">真主党以全国停摆回应爆炸物案追查，本质是把司法程序转化为对黎巴嫩国家权威的正面挑战，资产定价将开始为治理失灵而非单纯安全事件付费。</p>
+    <div class="body"><p>真主党号召自12月9日07:00 GMT起全国停摆并举行大规模示威，抗议政府对其爆炸物案件的司法追查。贝鲁特及贝卡地区道路被封锁，安全部队与抗议者对峙。这不是一次孤立街头行动，而是把一个具体司法案件升级为对政府执法能力的公开检验。</p><p>机制上，停摆通过三条渠道传导至资产价格。其一，道路封锁直接打断物流与港口集疏运，短期抬高贸易成本；其二，司法追查被政治化后，投资者对契约执行的可预期性打折，风险溢价上升；其三，安全部队与抗议者的对峙若反复出现，主权信用与银行体系稳定性会被重新评估。</p><p>更关键的是信号意义。当一方能够以瘫痪首都的方式回应司法程序，市场会推断未来任何触及该组织利益的监管或裁决都可能触发类似成本。这种推断一旦形成，黎巴嫩本已脆弱的本币与银行体系将承受额外压力，资本更倾向于观望而非进入。</p><p>区域层面，黎巴嫩处于美日安全同盟之外的另一条地缘线上，其动荡与美日产业摩擦、全球利率上行叠加，会放大新兴市场的风险厌恶。投资者不会单独为贝鲁特定价，而是把它计入整个中东风险敞口，进而影响周边主权债与货币的利差。</p><p>对资产配置的含义是，政治事件的可交易窗口正在从事件本身转向制度韧性。停摆持续时长、司法追查是否让步、安全部队是否升级应对，这三个变量决定风险是局部折价还是系统性重估。短期宜把黎巴嫩相关敞口视为高波动、低流动性资产处理。</p></div>
+    <div class="counter"><b>反方</b>　反向看，停摆也可能迫使各方回到谈判桌，司法追查若以妥协收场，紧张会快速消退。黎巴嫩经济体量小、对外资依赖有限，区域传染未必显著。若示威保持克制且未出现伤亡，市场可能将其视为一次性政治噪音而非制度转折。</div>
+    <p class="watch-label">接下来盯什么</p><ul class="watch"><li>停摆持续时间与贝鲁特港、机场是否实质停运</li><li>司法追查是否出现让步或案件移交信号</li><li>安全部队与抗议者对峙是否出现伤亡升级</li></ul>
+  </article><article class="analysis">
+    <span class="kicker">深度 02 · 科技与资本</span>
+    <h3>核反应堆与关键矿产：盟友间的资本开支分摊之争</h3>
+    <p class="thesis">日本对美国要求其为小型模块化核反应堆与关键矿产项目出资提出抗议，暴露的是科技与能源供应链资本开支在盟友间的成本分摊矛盾，回报不确定性正成为跨国产业政策的定价核心。</p>
+    <div class="body"><p>日本已就美国要求其为小型模块化核反应堆和关键矿产项目提供资金提出抗议，理由是核事故责任尚未解决、商业可行性存疑。这一摩擦发生在美日安全同盟强化与对美投资承诺扩大的背景下，说明盟友间的产业政策分歧正在公开化。</p><p>从资本开支角度看，小型模块化核反应堆属于典型的长周期、高前置投入、回报后置资产。设计认证、厂址许可、供应链培育都需要多年资金沉淀，而收入取决于电价机制与订单落地。关键矿产项目同样面临价格周期与加工产能爬坡的不确定性。</p><p>机制上，当出资方与项目所在国不一致时，责任边界就成为定价变量。核事故责任若未在协议中清晰分配，出资方承担的是尾部风险而非可计算的建设风险。这会推高要求回报率，使项目在商业上更难成立，形成出资意愿下降与项目延期相互强化的循环。</p><p>对科技与资本的含义是，供应链安全正在被重新定价。关键矿产与核能属于AI算力、数据中心和先进制造的上游约束，其资本开支若因分摊争议而放缓，下游算力扩张的成本曲线会被抬高。投资者需要把盟友间谈判进展纳入上游资源与设备公司的估值假设。</p><p>更广的推论是，产业政策从补贴竞赛进入成本分摊博弈阶段。谁出资、谁担责、谁受益的三角关系若不能对齐，跨国项目会转向双边或区域化安排，全球供应链的碎片化成本将由下游企业与终端用户承担。</p></div>
+    <div class="counter"><b>反方</b>　反向看，抗议本身是谈判手段而非决裂信号。美日安全同盟的框架仍在，双方有动力在责任条款与融资结构上达成折中。若核事故责任以保险与政府担保方式分层解决，项目仍可能推进，资本开支节奏未必显著放缓。</div>
+    <p class="watch-label">接下来盯什么</p><ul class="watch"><li>美日是否就核事故责任条款给出分层安排</li><li>小型模块化核反应堆首批订单与电价机制落地情况</li><li>关键矿产项目的加工产能与价格周期变化</li></ul>
+  </article><article class="analysis">
+    <span class="kicker">深度 03 · 宏观与能源</span>
+    <h3>两大央行同步转鹰，利率中枢上移重估一切久期资产</h3>
+    <p class="thesis">美联储预计周三加息25个基点对抗持续通胀，日本央行行长植田和男同日重申继续加息并聚焦通胀风险，两大央行方向一致意味着2026年末的宽松预期被系统性修正，全球利率中枢上移将对高估值资产、新兴市场资本流动和日元套息交易形成方向性重定价。</p>
+    <div class="body"><p>美联储预计周三加息25个基点以对抗持续通胀，日本央行行长植田和男同日重申将继续加息并聚焦通胀风险。两大央行在同一时点释放同向信号，改变了市场此前关于2026年末转向宽松的基准假设。</p><p>机制上，利率中枢上移通过贴现率与套息两条渠道传导。其一，长久期资产的估值分母抬升，高估值成长股与长久期债券首当其冲；其二，日元利率上行压缩套息交易利差，若日元升值与利差收窄同时出现，杠杆头寸的平仓会放大跨境资本流动的波动。</p><p>对新兴市场而言，美元与日元融资成本同时抬升，意味着外部融资条件收紧。经常账户脆弱、外债期限短的经济体将面临本币贬值与利差走阔的双重压力。资本不会均匀流出，而是优先撤离流动性好、外资持股比例高的市场。</p><p>能源与财政维度提供第二重约束。利率上行抬高政府再融资成本，财政空间收窄会削弱对能源价格冲击的缓冲能力。若油价因供给扰动上行，央行在通胀与增长之间的取舍更艰难，政策路径的不确定性本身就会推高风险溢价。</p><p>推论是，2026年末的宽松预期需要被下调为条件情景而非基准情景。资产配置上，久期敞口宜缩短，套息交易的杠杆应重新评估，新兴市场敞口需按外部融资依赖度分层。真正的转折信号不在单次加息，而在通胀与工资数据是否给出持续回落的证据。</p></div>
+    <div class="counter"><b>反方</b>　反向看，两大央行同步转鹰也可能是一次前置收紧，若通胀随后回落，政策仍有转向空间。日本加息节奏受其国内需求约束，未必线性推进。若全球增长放缓快于预期，利率中枢上移的持续性会被削弱，久期资产的压力也会缓解。</div>
+    <p class="watch-label">接下来盯什么</p><ul class="watch"><li>美联储周三决议的措辞与点阵图对2026年的指引</li><li>日本央行对通胀与工资数据的表述变化</li><li>日元汇率与套息交易头寸的平仓压力</li></ul>
+  </article>
+</section>
+<section class="block" id="personal">
+  <div class="block-head"><span class="no">YOU</span><h2>与你有关</h2>
+    <p class="intro">把宏观翻译成个人决策：换汇、房贷、工作。只谈机制，不给建议。</p></div>
+  <div class="personal"><article class="pcard"><h3>重读利率路径：别把一次加息当噪音</h3><p>美联储与日本央行同日偏鹰，说明通胀黏性已迫使政策制定者放弃快速转向。对个人资产配置而言，久期风险与汇率敞口需要重新评估，而非等待“下一次降息”。</p></article><article class="pcard"><h3>关注盟友成本分摊的公开化</h3><p>日本抗议美国要求其为核反应堆与关键矿产出资，提示同盟内部产业政策成本分摊正成为新摩擦点。跟踪后续谈判文本，比跟踪表态更有信息量。</p></article><article class="pcard"><h3>黎巴嫩风险的外溢路径</h3><p>真主党全国停摆把司法争议转为街头对峙。观察是否出现跨教派扩散与安全部队失控，这决定黎巴嫩风险是局限在政治层还是外溢至安全层。</p></article></div>
+</section>
+<section class="block" id="threads">
+  <div class="block-head"><span class="no">THREAD</span><h2>线索追踪</h2>
+    <p class="intro">昨天的问题，今天有没有答案。状态：新增 / 升级 / 待验证 / 证伪。</p></div>
+  <table class="data threads">
+    <thead><tr><th style="width:22%">线索</th><th style="width:16%">状态</th><th>下一步看什么</th></tr></thead>
+    <tbody><tr><td>美国停摆与对欧安全承诺</td><td><span class="chip new">新增</span></td><td class="note-cell">看12月11日前是否达成临时拨款；若停摆成真，撤军规模与对乌援助暂停的官方命令文本、欧洲各国军费追加表态。</td></tr><tr><td>AI资本开支与英伟达财报</td><td><span class="chip up">升级</span></td><td class="note-cell">看补交季报是否再延期、董事会对内控的异议是否公开；CBS披露的2020年对华“秘密协议”是否引发监管问询与客户订单重排。</td></tr><tr><td>欧盟对华贸易防御与美欧科技规则</td><td><span class="chip up">升级</span></td><td class="note-cell">看欧盟200天后续期规则、中方报复清单；荷兰FME呼吁的联合应对是否转化为欧盟对Match Act的正式立场。</td></tr><tr><td>日中摩擦与东亚危机窗口</td><td><span class="chip new">新增</span></td><td class="note-cell">看日本大型潜艇与防务预算落地节奏、日中防务沟通渠道是否恢复；北京在美中回温下对东京施压是否伴随海上行动升级。</td></tr><tr><td>欧洲极右翼与法国预算</td><td><span class="chip watch">待验证</span></td><td class="note-cell">看萨安州州长投票结果与组阁协议；标普下调法国展望后，马克龙是否在年底期限前重启预算磋商。</td></tr></tbody>
+  </table>
+</section>
+<section class="block" id="data">
+  <div class="block-head"><span class="no">DATA</span><h2>数字与日程</h2>
+    <p class="intro">收盘价、收益率与今日待发布数据。口径不一致的地方，正文里已经写明。</p></div>
+  <div class="panel-grid">
+    <div><p class="data-note" style="margin-top:0">本期未接入行情数据；文中数字均来自所引报道。</p></div>
+    
+  </div>
+</section>
+<section class="block" id="reading">
+  <div class="block-head"><span class="no">READ</span><h2>延伸阅读</h2>
+    <p class="intro">如果你想回到原始材料，从这里开始。</p></div>
+  <div class="reading"><a class="read" href="https://www.scmp.com/news/asia/east-asia/article/3377410/japan-resists-unreasonable-us-demands-fund-nuclear-reactors-mineral-projects" target="_blank" rel="noopener">
+      <span class="r-out">SCMP</span>
+      <h3>Japan resists unreasonable US demands to fund nuclear reactors, mineral projects</h3>
+      <p>盟友间产业政策成本分摊分歧的原始报道。</p>
+    </a><a class="read" href="https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966" target="_blank" rel="noopener">
+      <span class="r-out">CNA</span>
+      <h3>US Fed expected to raise rates in battle against sustained inflation</h3>
+      <p>理解本轮再紧缩逻辑的基准材料。</p>
+    </a><a class="read" href="https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss" target="_blank" rel="noopener">
+      <span class="r-out">Al Jazeera</span>
+      <h3>Lebanon protests live: Hezbollah supporters block roads in Beirut, Bekaa</h3>
+      <p>实时跟踪黎巴嫩停摆的范围与烈度。</p>
+    </a><a class="read" href="https://www.channelnewsasia.com/business/analysisyens-quiet-unraveling-set-test-tokyos-nerve-6646236" target="_blank" rel="noopener">
+      <span class="r-out">CNA</span>
+      <h3>Analysis: Yen&#x27;s quiet unraveling set to test Tokyo&#x27;s nerve</h3>
+      <p>日元与日本央行政策互动的分析视角。</p>
+    </a></div>
+</section>
+<div class="pager"><a href="2026-12-08.html">← 2026-12-08</a><a href="archive.html">全部往期</a><span></span></div>
+<footer class="footer">
+  <div class="footer-in">
+    <div>
+      <h4>Sources</h4>
+      <div class="srcs"><span>SCMP</span><span>CNA</span><span>Al Jazeera</span><span>France 24</span><span>The Guardian</span></div>
+    </div>
+    <div class="fine">
+      <h4>说明</h4>
+      生成时间 2026-12-09T15:47:08+08:00　·　第 036 期<br>
+      价格为公开报道口径，可能因结算价与收盘价取样时点不同而存在差异；带「传闻」「待官宣」标记的内容尚未被官方确认。<br>
+      本页为个人学习用途的信息整理，不构成投资建议。键盘 ← → 可翻页。
+    </div>
+  </div>
+</footer>
+<a id="to-top" href="#" title="回到顶部" style="position:fixed;right:18px;bottom:18px;width:38px;height:38px;display:flex;align-items:center;justify-content:center;border:1px solid var(--rule-strong);background:var(--paper);color:var(--muted);opacity:0;transition:opacity .2s;z-index:50">↑</a>
+<script>/* 资讯 · 个人情报台 — 交互层（无依赖） */
+(function () {
+  'use strict';
+
+  var root = document.documentElement;
+
+  /* ---------- 主题 ---------- */
+  var KEY = 'zixun-theme';
+  function applyTheme(t) {
+    root.setAttribute('data-theme', t);
+    var b = document.getElementById('theme-btn');
+    if (b) b.textContent = t === 'dark' ? '☀' : '☾';
+  }
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  if (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) saved = 'dark';
+  var q = new URLSearchParams(location.search).get('theme');
+  applyTheme(q === 'dark' || q === 'light' ? q : (saved || 'light'));
+
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest && e.target.closest('#theme-btn');
+    if (t) {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      try { localStorage.setItem(KEY, next); } catch (e2) {}
+    }
+    var c = e.target.closest && e.target.closest('#copy-btn');
+    if (c) {
+      var url = location.href;
+      if (navigator.clipboard) navigator.clipboard.writeText(url);
+      var old = c.textContent;
+      c.textContent = '已复制';
+      setTimeout(function () { c.textContent = old; }, 1400);
+    }
+  });
+
+  /* ---------- 阅读进度 ---------- */
+  var bar = document.querySelector('.progress');
+  function onScroll() {
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    var p = h > 0 ? (window.scrollY / h) * 100 : 0;
+    if (bar) bar.style.width = p.toFixed(2) + '%';
+    var top = document.getElementById('to-top');
+    if (top) top.style.opacity = window.scrollY > 900 ? '1' : '0';
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- 目录高亮 ---------- */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  var targets = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  if ('IntersectionObserver' in window && targets.length) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var i = targets.indexOf(en.target);
+        if (i < 0) return;
+        links.forEach(function (l) { l.classList.remove('active'); });
+        links[i].classList.add('active');
+        if (links[i].scrollIntoView) {
+          links[i].scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-15% 0px -70% 0px', threshold: 0 });
+    targets.forEach(function (t) { if (t) io.observe(t); });
+  }
+
+  /* ---------- 键盘翻页 ---------- */
+  document.addEventListener('keydown', function (e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    var prev = document.body.getAttribute('data-prev');
+    var next = document.body.getAttribute('data-next');
+    if (e.key === 'ArrowLeft' && prev) location.href = prev;
+    if (e.key === 'ArrowRight' && next) location.href = next;
+  });
+})();
+</script>
+</body></html>

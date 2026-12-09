@@ -1,0 +1,571 @@
+{
+  "lede": "今天最该记住的判断是：主要央行同步转向紧缩，正把2026年末的宏观叙事从“软着陆”改写为“再紧缩”。美联储预计周三加息25个基点以对抗顽固通胀，日本央行行长植田和男重申将继续加息并聚焦通胀风险，两者叠加意味着全球无风险利率中枢再度上移。对高估值资产、新兴市场资本流动与日元套息交易而言，这是一次方向性重定价，而非一次数据波动。",
+  "editor_note": "今日线索集中在货币政策与联盟政治：美日央行同步偏鹰，美日围绕核反应堆与关键矿产融资出现公开摩擦；黎巴嫩司法争议升级为全国停摆。欧洲极右翼与法国预算仍待验证。",
+  "brief": [
+    "美联储预计周三加息25个基点，顽固通胀与强劲增长迫使政策转向再紧缩。",
+    "日本央行行长植田和男重申继续加息、聚焦通胀风险，日元疲软考验东京神经。",
+    "日本抗议美国要求其为小型模块化核反应堆与关键矿产项目出资，称责任未决。",
+    "黎巴嫩真主党号召全国停摆，贝鲁特道路瘫痪，抗议政府司法追查。",
+    "韩国执政党提交弹劾最高法院首席法官赵熙大的动议，司法与行政冲突升级。"
+  ],
+  "top": [
+    {
+      "kicker": "头条",
+      "title": "美联储与日本央行同步转鹰，全球利率中枢再度上移",
+      "summary": "美联储预计周三加息25个基点以对抗持续通胀，日本央行行长植田和男同日重申将继续加息并聚焦通胀风险。两大央行方向一致，意味着2026年末的宽松预期被系统性修正。对依赖低利率的高估值资产、新兴市场资本流动和日元套息交易而言，这是方向性重定价。",
+      "points": [
+        "美联储加息25个基点的预期由顽固通胀与强劲增长共同支撑。",
+        "植田和男明确继续加息路径，日元疲软与输入型通胀形成压力。",
+        "美日同步紧缩将抬升全球无风险利率，压缩风险资产估值空间。"
+      ],
+      "source": {
+        "name": "CNA",
+        "url": "https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966"
+      },
+      "status": "新增"
+    },
+    {
+      "kicker": "联盟摩擦",
+      "title": "日本抗议美国要求其为核反应堆与关键矿产项目出资",
+      "summary": "日本已就美国要求其为小型模块化核反应堆和关键矿产项目提供资金提出抗议，理由是核事故责任尚未解决、商业可行性存疑。这一摩擦发生在美日安全同盟强化与对美投资承诺扩大的背景下，显示盟友间在产业政策成本分摊上的分歧正在公开化。",
+      "points": [
+        "争议核心是核事故责任归属与项目商业可行性两大未决问题。",
+        "美方要求日方为SMR与关键矿产项目出资，触及日本产业政策底线。",
+        "摩擦暴露同盟内部在供应链安全成本分摊上的结构性分歧。"
+      ],
+      "source": {
+        "name": "SCMP",
+        "url": "https://www.scmp.com/news/asia/east-asia/article/3377410/japan-resists-unreasonable-us-demands-fund-nuclear-reactors-mineral-projects"
+      },
+      "status": "新增"
+    },
+    {
+      "kicker": "中东",
+      "title": "真主党号召全国停摆，贝鲁特道路瘫痪",
+      "summary": "真主党号召自12月9日07:00 GMT起全国停摆并举行大规模示威，抗议政府对其爆炸物案件的司法追查。贝鲁特及贝卡地区道路被封锁，安全部队与抗议者对峙。此举把司法争议转化为对黎巴嫩国家权威的正面挑战，扩大范围动荡的风险上升。",
+      "points": [
+        "停摆直接针对政府加倍推进的爆炸物案件司法程序。",
+        "贝鲁特与贝卡道路封锁显示动员能力仍具全国性。",
+        "司法争议政治化，黎巴嫩国家权威与教派武装关系再度紧张。"
+      ],
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss"
+      },
+      "status": "新增"
+    }
+  ],
+  "regions": [
+    {
+      "name": "美国",
+      "en": "United States",
+      "summary": "货币政策再紧缩与国会 farewell 交织，国内政治进入代际更替。",
+      "items": [
+        {
+          "title": "美联储预计周三加息25个基点",
+          "text": "顽固通胀与强劲增长使美联储转向加息，市场预期25个基点。这修正了此前的宽松路径，利率敏感型资产面临重定价。",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966"
+          }
+        },
+        {
+          "title": "佩洛西向国会发表告别演说",
+          "text": "首位女性众议院议长佩洛西结束近40年政治生涯，在国会发表告别演说，标志民主党一个时代的收束与领导层代际更替。",
+          "source": {
+            "name": "France 24",
+            "url": "https://www.france24.com/en/americas/20261209-pelosi-ends-nearly-40-year-career-with-farewell-address-to-us-congress"
+          }
+        }
+      ]
+    },
+    {
+      "name": "欧洲",
+      "en": "Europe",
+      "summary": "英国加码进攻性网络能力，欧元区对AI的实际采用仍显迟缓。",
+      "items": [
+        {
+          "title": "英国投入25亿英镑强化进攻性网络能力",
+          "text": "英国宣布25亿英镑投资以提升进攻性网络能力，并同步推出网络安全计划应对AI风险。近年图书馆、皇家邮政等遭勒索攻击，暴露公共服务暴露面。",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/business/britain-boost-offensive-cyber-capabilities-ps25-billion-investment-6646226"
+          }
+        },
+        {
+          "title": "欧洲央行调查：仅半数欧元区劳动者认为AI有用",
+          "text": "欧洲央行调查显示，仅约一半欧元区劳动者认为AI对工作有用。采用率与生产率转化之间的落差，将影响欧洲在AI投资周期中的竞争力定位。",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/business/only-half-euro-zone-workers-find-ai-useful-ecb-poll-shows-6647451"
+          }
+        }
+      ]
+    },
+    {
+      "name": "中东",
+      "en": "Middle East",
+      "summary": "黎巴嫩司法争议升级为全国停摆，叙利亚革命两周年仍面临重建难题。",
+      "items": [
+        {
+          "title": "真主党支持者封锁贝鲁特与贝卡道路",
+          "text": "真主党号召全国停摆，抗议政府推进爆炸物案件司法追查。贝鲁特道路瘫痪，安全部队与抗议者对峙，扩大范围动荡风险上升。",
+          "source": {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss"
+          }
+        },
+        {
+          "title": "叙利亚纪念革命两周年，重大挑战仍在",
+          "text": "叙利亚人纪念阿萨德出逃两周年，但重建、教派和解与外部制裁等重大障碍仍未解决，过渡政治的合法性建设进展有限。",
+          "source": {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/9/syrians-mark-second-anniversary-of-revolution-but-huge-challenges-remain?traffic_source=rss"
+          }
+        }
+      ]
+    },
+    {
+      "name": "亚太",
+      "en": "Asia-Pacific",
+      "summary": "韩国司法与行政冲突升级，日本央行继续加息路径。",
+      "items": [
+        {
+          "title": "韩国执政党提交弹劾最高法院首席法官动议",
+          "text": "共同民主党指控首席法官赵熙大违宪，推动弹劾。此举把围绕前总统戒严案司法处理的长期冲突推向宪政层面，司法独立性争议升温。",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/east-asia/south-korea-ruling-party-impeach-top-judge-martial-law-6644551"
+          }
+        },
+        {
+          "title": "日本央行行长重申继续加息",
+          "text": "植田和男表示将继续加息并聚焦通胀风险。日元疲软与输入型通胀并存，东京在汇率与利率之间的政策腾挪空间收窄。",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/business/bojs-ueda-vows-keep-raising-rates-focus-inflation-risks-6646856"
+          }
+        }
+      ]
+    },
+    {
+      "name": "中国",
+      "en": "China",
+      "summary": "中俄蒙战略对齐与电动车出海并行推进。",
+      "items": [
+        {
+          "title": "中俄蒙承诺抵制“外部干涉”并加强互联互通",
+          "text": "中俄蒙高官在北京会谈，承诺抵制外部干涉、强化战略对齐与互联互通。三方协调在能源、交通与安全议题上进一步机制化。",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/china/diplomacy/article/3377406/china-russia-and-mongolia-pledge-resist-external-interference-and-boost-connectivity"
+          }
+        },
+        {
+          "title": "中国车企瞄准加拿大，比亚迪吉利显韧性",
+          "text": "中国电动车企将加拿大视为潜在市场，比亚迪与吉利在放缓市场中保持韧性。出海布局与贸易壁垒之间的博弈将持续塑造行业格局。",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/business/china-evs/article/3377395/chinese-carmakers-eye-canada-byd-and-geelys-resilience-slowing-markets-7-ev-reads"
+          }
+        }
+      ]
+    },
+    {
+      "name": "全球南方",
+      "en": "Global South",
+      "summary": "马来西亚 deforestation 案获准推进，波兰团体在非洲引发争议。",
+      "items": [
+        {
+          "title": "马来西亚法院允许 landmark 毁林案继续审理",
+          "text": "马来西亚法院裁定一起标志性毁林案可继续推进，政府以林业属公共政策、超出法院管辖为由反对。该案将检验司法对土地与森林治理的边界。",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/asia/malaysian-court-landmark-deforestation-case-proceed-6645636"
+          }
+        },
+        {
+          "title": "波兰团体被指在非洲对堕胎与LGBTQ组织“猎巫”",
+          "text": "波兰法律组织Ordo Iuris在坦桑尼亚设办事处，并向32个非洲国家的权利组织发出“名单”调查，被指针对堕胎与LGBTQ权利团体。跨国保守网络的组织化值得关注。",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights"
+          }
+        }
+      ]
+    }
+  ],
+  "personal": [
+    {
+      "title": "重读利率路径：别把一次加息当噪音",
+      "text": "美联储与日本央行同日偏鹰，说明通胀黏性已迫使政策制定者放弃快速转向。对个人资产配置而言，久期风险与汇率敞口需要重新评估，而非等待“下一次降息”。",
+      "source": {
+        "name": "CNA",
+        "url": "https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966"
+      }
+    },
+    {
+      "title": "关注盟友成本分摊的公开化",
+      "text": "日本抗议美国要求其为核反应堆与关键矿产出资，提示同盟内部产业政策成本分摊正成为新摩擦点。跟踪后续谈判文本，比跟踪表态更有信息量。",
+      "source": {
+        "name": "SCMP",
+        "url": "https://www.scmp.com/news/asia/east-asia/article/3377410/japan-resists-unreasonable-us-demands-fund-nuclear-reactors-mineral-projects"
+      }
+    },
+    {
+      "title": "黎巴嫩风险的外溢路径",
+      "text": "真主党全国停摆把司法争议转为街头对峙。观察是否出现跨教派扩散与安全部队失控，这决定黎巴嫩风险是局限在政治层还是外溢至安全层。",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss"
+      }
+    }
+  ],
+  "threads": [
+    {
+      "name": "美国停摆与对欧安全承诺",
+      "status": "新增",
+      "note": "看12月11日前是否达成临时拨款；若停摆成真，撤军规模与对乌援助暂停的官方命令文本、欧洲各国军费追加表态。"
+    },
+    {
+      "name": "AI资本开支与英伟达财报",
+      "status": "升级",
+      "note": "看补交季报是否再延期、董事会对内控的异议是否公开；CBS披露的2020年对华“秘密协议”是否引发监管问询与客户订单重排。"
+    },
+    {
+      "name": "欧盟对华贸易防御与美欧科技规则",
+      "status": "升级",
+      "note": "看欧盟200天后续期规则、中方报复清单；荷兰FME呼吁的联合应对是否转化为欧盟对Match Act的正式立场。"
+    },
+    {
+      "name": "日中摩擦与东亚危机窗口",
+      "status": "新增",
+      "note": "看日本大型潜艇与防务预算落地节奏、日中防务沟通渠道是否恢复；北京在美中回温下对东京施压是否伴随海上行动升级。"
+    },
+    {
+      "name": "欧洲极右翼与法国预算",
+      "status": "待验证",
+      "note": "看萨安州州长投票结果与组阁协议；标普下调法国展望后，马克龙是否在年底期限前重启预算磋商。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Japan resists unreasonable US demands to fund nuclear reactors, mineral projects",
+      "outlet": "SCMP",
+      "note": "盟友间产业政策成本分摊分歧的原始报道。",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3377410/japan-resists-unreasonable-us-demands-fund-nuclear-reactors-mineral-projects"
+    },
+    {
+      "title": "US Fed expected to raise rates in battle against sustained inflation",
+      "outlet": "CNA",
+      "note": "理解本轮再紧缩逻辑的基准材料。",
+      "url": "https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966"
+    },
+    {
+      "title": "Lebanon protests live: Hezbollah supporters block roads in Beirut, Bekaa",
+      "outlet": "Al Jazeera",
+      "note": "实时跟踪黎巴嫩停摆的范围与烈度。",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss"
+    },
+    {
+      "title": "Analysis: Yen's quiet unraveling set to test Tokyo's nerve",
+      "outlet": "CNA",
+      "note": "日元与日本央行政策互动的分析视角。",
+      "url": "https://www.channelnewsasia.com/business/analysisyens-quiet-unraveling-set-test-tokyos-nerve-6646236"
+    }
+  ],
+  "sources": [
+    "SCMP",
+    "CNA",
+    "Al Jazeera",
+    "France 24",
+    "The Guardian"
+  ],
+  "sections": [
+    {
+      "no": "01",
+      "name": "宏观 · 政策",
+      "intro": "全球利率与盟友成本分摊同时生变。",
+      "items": [
+        {
+          "title": "美联储预计周三加息25个基点",
+          "text": "顽固通胀与强劲增长使美联储走上周三加息25个基点的轨道。市场需重新定价终端利率与降息时点，全球美元流动性边际收紧。",
+          "tag": "货币政策",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/world/federal-reserve-expected-raise-rates-sustained-inflation-6647966"
+          }
+        },
+        {
+          "title": "日本央行行长重申继续加息",
+          "text": "植田和男表示将继续加息并聚焦通胀风险。与美联储方向一致，日元套息交易的基础被削弱，日本利率正常化进入更明确阶段。",
+          "tag": "货币政策",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/business/bojs-ueda-vows-keep-raising-rates-focus-inflation-risks-6646856"
+          }
+        }
+      ]
+    },
+    {
+      "no": "02",
+      "name": "市场 · 资产",
+      "intro": "利率重定价下，汇率与风险资产承压。",
+      "items": [
+        {
+          "title": "日元 quietly 瓦解，考验东京神经",
+          "text": "分析指出日元正经历安静的瓦解，叠加日本央行加息预期，汇率波动可能加剧，并测试当局干预意愿与政策沟通的可信度。",
+          "tag": "外汇",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/business/analysisyens-quiet-unraveling-set-test-tokyos-nerve-6646236"
+          }
+        },
+        {
+          "title": "韩国第三季经济季增1.1%优于预期",
+          "text": "出口与投资强劲带动韩国第三季环比增长1.1%，好于市场预期。在利率上行环境中，外需韧性为韩元资产提供一定缓冲。",
+          "tag": "宏观数据",
+          "source": {
+            "name": "中央社",
+            "url": "https://www.cna.com.tw/news/aopl/202612090146.aspx"
+          }
+        }
+      ]
+    },
+    {
+      "no": "03",
+      "name": "科技 · AI",
+      "intro": "AI 应用与安全治理同步推进。",
+      "items": [
+        {
+          "title": "英国推出网络安全计划应对AI风险",
+          "text": "近年勒索软件频袭企业与公共服务，大英图书馆、皇家邮政均曾中招。英国新计划将AI风险纳入网络安全框架，强化防御与披露。",
+          "tag": "网络安全",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/world/uk-cybersecurity-plan-ai-risks-6647531"
+          }
+        },
+        {
+          "title": "欧元区仅半数工人认为AI有用",
+          "text": "欧洲央行调查显示，仅约一半欧元区劳动者认为AI对工作有用。采用率分化意味着AI生产率红利释放不均，政策需关注技能与信任缺口。",
+          "tag": "AI采用",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/business/only-half-euro-zone-workers-find-ai-useful-ecb-poll-shows-6647451"
+          }
+        }
+      ]
+    },
+    {
+      "no": "04",
+      "name": "产业 · 半导体",
+      "intro": "芯片史与供应链政策交织。",
+      "items": [
+        {
+          "title": "英特尔8087芯片的对数算法",
+          "text": "文章回顾英特尔8087协处理器的对数微码实现，展示早期浮点运算如何在有限晶体管下完成，为理解芯片设计演进提供技术注脚。",
+          "tag": "芯片技术",
+          "source": {
+            "name": "Hacker News",
+            "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"
+          }
+        },
+        {
+          "title": "日本抗拒美方核反应堆与矿产出资要求",
+          "text": "日本以核事故责任未决、商业可行性存疑为由抗议美方要求。关键矿产与核能供应链的盟友分摊机制出现裂痕，影响相关产业投资节奏。",
+          "tag": "供应链",
+          "source": {
+            "name": "SCMP",
+            "url": ""
+          }
+        }
+      ]
+    },
+    {
+      "no": "05",
+      "name": "能源 · 气候",
+      "intro": "气候司法与能源补贴政策并行。",
+      "items": [
+        {
+          "title": "新西兰高等法院批评气候计划“不合法”",
+          "text": "法院支持气候行动律师会的挑战，认为新西兰气候计划过度依赖植树等不可靠抵消措施。裁决或迫使政府收紧减排路径。",
+          "tag": "气候司法",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/world/high-court-new-zealand-climate-plan-6645621"
+          }
+        },
+        {
+          "title": "香港政府延长电力补贴使用期限两年",
+          "text": "港府将两项补贴计划下未使用电力额度的到期日延长两年，理由是仍有相当数量家庭未用完。此举缓解民生压力，也影响电力需求节奏。",
+          "tag": "能源补贴",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/hong-kong/society/article/3377391/hong-kong-government-extends-expiry-date-electricity-credits-2-years"
+          }
+        }
+      ]
+    },
+    {
+      "no": "06",
+      "name": "医药 · 健康",
+      "intro": "生殖健康与公共卫生争议。",
+      "items": [
+        {
+          "title": "韩国批准堕胎药，距 landmark 裁决七年",
+          "text": "韩国批准堕胎药，距2019年裁定广泛禁止堕胎违宪已七年。此前仅强奸、乱伦或母体健康受威胁等情形例外，此举补齐药物可及性。",
+          "tag": "生殖健康",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/east-asia/south-korea-approves-abortion-pill-landmark-ruling-6647036"
+          }
+        },
+        {
+          "title": "众议院小组称CIA干扰“哈瓦那综合征”结论",
+          "text": "众议院情报委员会称美国情报官员否定医学专家关于脑损伤的发现，并嘲讽受害者。争议涉及情报评估与公共健康责任的边界。",
+          "tag": "公共卫生",
+          "source": {
+            "name": "NPR",
+            "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome"
+          }
+        }
+      ]
+    },
+    {
+      "no": "07",
+      "name": "商业 · 公司",
+      "intro": "企业裁员与合规风险并存。",
+      "items": [
+        {
+          "title": "Spotify裁员5%",
+          "text": "Spotify裁减5%岗位，延续科技行业在增长放缓与成本压力下的收缩。裁员能否改善利润率，取决于订阅与广告收入韧性。",
+          "tag": "裁员",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/business/spotify-cuts-5-its-jobs-6647791"
+          }
+        },
+        {
+          "title": "圣淘沙名胜世界赌场员工涉洗钱被控",
+          "text": "新加坡警方在洗钱调查中扣押逾1100万新元，涉案加密货币被兑换为127万新元现金再换筹码。案件凸显赌场与加密渠道的合规漏洞。",
+          "tag": "合规",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/singapore/resorts-world-sentosa-casino-money-laundering-cryptocurrency-6645141"
+          }
+        }
+      ]
+    },
+    {
+      "no": "08",
+      "name": "科学 · 社会",
+      "intro": "司法与信息环境的社会张力。",
+      "items": [
+        {
+          "title": "韩国执政党推动弹劾最高法院首席大法官",
+          "text": "共同民主党指控首席大法官赵喜大违宪，弹劾动议使围绕前总统戒严案司法处理的长期争斗升级，考验司法独立与政治边界。",
+          "tag": "法治",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/east-asia/south-korea-ruling-party-impeach-top-judge-martial-law-6644551"
+          }
+        },
+        {
+          "title": "全球记者遇害人数降至20年最低，法国暴力上升",
+          "text": "无国界记者组织称2026年全球35名记者遇害，为20年最低；但法国暴力事件激增。信息环境整体改善与局部恶化并存。",
+          "tag": "新闻自由",
+          "source": {
+            "name": "France 24",
+            "url": "https://www.france24.com/en/france/20261209-deadly-attacks-on-journalists-fall-globally-as-france-sees-surges-in-violence-rsf-says"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "title": "美日央行同步转鹰，低利率时代被系统性修正",
+      "text": "美联储预计周三加息25个基点以对抗持续通胀，日本央行行长植田和男同日重申将继续加息并聚焦通胀风险。两大央行方向罕见一致，意味着2026年末的宽松预期被系统性修正。",
+      "why": "这是全球利率中枢再度上移的方向性信号。对依赖低利率的高估值资产、新兴市场资本流动和日元套息交易而言，这不是短期波动，而是贴现率与风险偏好的重定价起点，需重新评估久期与杠杆。"
+    },
+    {
+      "title": "日本抗议美国要求其为核反应堆与关键矿产出资",
+      "text": "日本已就美国要求其为小型模块化核反应堆和关键矿产项目提供资金提出抗议，理由是核事故责任尚未解决、商业可行性存疑。摩擦发生在美日安全同盟强化与对美投资承诺扩大的背景下。",
+      "why": "盟友间产业政策成本分摊的分歧正在公开化。这说明同盟关系并不自动转化为无条件出资，关键矿产与核能的供应链合作将更多受商业与法律责任约束，相关项目的融资节奏与政策溢价需重估。"
+    },
+    {
+      "title": "真主党号召全国停摆，黎巴嫩国家权威受正面挑战",
+      "text": "真主党号召自12月9日07:00 GMT起全国停摆并举行大规模示威，抗议政府对其爆炸物案件的司法追查。贝鲁特及贝卡地区道路被封锁，安全部队与抗议者对峙。",
+      "why": "此举把司法争议转化为对国家权威的正面挑战。若停摆持续，黎巴嫩本已脆弱的经济与金融稳定将承压，并可能外溢为地区风险溢价，影响能源通道与周边市场情绪。"
+    }
+  ],
+  "analysis": [
+    {
+      "kicker": "深度 01 · 政治与资产",
+      "title": "停摆令把司法争议变成国家权威测试",
+      "thesis": "真主党以全国停摆回应爆炸物案追查，本质是把司法程序转化为对黎巴嫩国家权威的正面挑战，资产定价将开始为治理失灵而非单纯安全事件付费。",
+      "body": [
+        "真主党号召自12月9日07:00 GMT起全国停摆并举行大规模示威，抗议政府对其爆炸物案件的司法追查。贝鲁特及贝卡地区道路被封锁，安全部队与抗议者对峙。这不是一次孤立街头行动，而是把一个具体司法案件升级为对政府执法能力的公开检验。",
+        "机制上，停摆通过三条渠道传导至资产价格。其一，道路封锁直接打断物流与港口集疏运，短期抬高贸易成本；其二，司法追查被政治化后，投资者对契约执行的可预期性打折，风险溢价上升；其三，安全部队与抗议者的对峙若反复出现，主权信用与银行体系稳定性会被重新评估。",
+        "更关键的是信号意义。当一方能够以瘫痪首都的方式回应司法程序，市场会推断未来任何触及该组织利益的监管或裁决都可能触发类似成本。这种推断一旦形成，黎巴嫩本已脆弱的本币与银行体系将承受额外压力，资本更倾向于观望而非进入。",
+        "区域层面，黎巴嫩处于美日安全同盟之外的另一条地缘线上，其动荡与美日产业摩擦、全球利率上行叠加，会放大新兴市场的风险厌恶。投资者不会单独为贝鲁特定价，而是把它计入整个中东风险敞口，进而影响周边主权债与货币的利差。",
+        "对资产配置的含义是，政治事件的可交易窗口正在从事件本身转向制度韧性。停摆持续时长、司法追查是否让步、安全部队是否升级应对，这三个变量决定风险是局部折价还是系统性重估。短期宜把黎巴嫩相关敞口视为高波动、低流动性资产处理。"
+      ],
+      "counter": "反向看，停摆也可能迫使各方回到谈判桌，司法追查若以妥协收场，紧张会快速消退。黎巴嫩经济体量小、对外资依赖有限，区域传染未必显著。若示威保持克制且未出现伤亡，市场可能将其视为一次性政治噪音而非制度转折。",
+      "watch": [
+        "停摆持续时间与贝鲁特港、机场是否实质停运",
+        "司法追查是否出现让步或案件移交信号",
+        "安全部队与抗议者对峙是否出现伤亡升级"
+      ]
+    },
+    {
+      "kicker": "深度 02 · 科技与资本",
+      "title": "核反应堆与关键矿产：盟友间的资本开支分摊之争",
+      "thesis": "日本对美国要求其为小型模块化核反应堆与关键矿产项目出资提出抗议，暴露的是科技与能源供应链资本开支在盟友间的成本分摊矛盾，回报不确定性正成为跨国产业政策的定价核心。",
+      "body": [
+        "日本已就美国要求其为小型模块化核反应堆和关键矿产项目提供资金提出抗议，理由是核事故责任尚未解决、商业可行性存疑。这一摩擦发生在美日安全同盟强化与对美投资承诺扩大的背景下，说明盟友间的产业政策分歧正在公开化。",
+        "从资本开支角度看，小型模块化核反应堆属于典型的长周期、高前置投入、回报后置资产。设计认证、厂址许可、供应链培育都需要多年资金沉淀，而收入取决于电价机制与订单落地。关键矿产项目同样面临价格周期与加工产能爬坡的不确定性。",
+        "机制上，当出资方与项目所在国不一致时，责任边界就成为定价变量。核事故责任若未在协议中清晰分配，出资方承担的是尾部风险而非可计算的建设风险。这会推高要求回报率，使项目在商业上更难成立，形成出资意愿下降与项目延期相互强化的循环。",
+        "对科技与资本的含义是，供应链安全正在被重新定价。关键矿产与核能属于AI算力、数据中心和先进制造的上游约束，其资本开支若因分摊争议而放缓，下游算力扩张的成本曲线会被抬高。投资者需要把盟友间谈判进展纳入上游资源与设备公司的估值假设。",
+        "更广的推论是，产业政策从补贴竞赛进入成本分摊博弈阶段。谁出资、谁担责、谁受益的三角关系若不能对齐，跨国项目会转向双边或区域化安排，全球供应链的碎片化成本将由下游企业与终端用户承担。"
+      ],
+      "counter": "反向看，抗议本身是谈判手段而非决裂信号。美日安全同盟的框架仍在，双方有动力在责任条款与融资结构上达成折中。若核事故责任以保险与政府担保方式分层解决，项目仍可能推进，资本开支节奏未必显著放缓。",
+      "watch": [
+        "美日是否就核事故责任条款给出分层安排",
+        "小型模块化核反应堆首批订单与电价机制落地情况",
+        "关键矿产项目的加工产能与价格周期变化"
+      ]
+    },
+    {
+      "kicker": "深度 03 · 宏观与能源",
+      "title": "两大央行同步转鹰，利率中枢上移重估一切久期资产",
+      "thesis": "美联储预计周三加息25个基点对抗持续通胀，日本央行行长植田和男同日重申继续加息并聚焦通胀风险，两大央行方向一致意味着2026年末的宽松预期被系统性修正，全球利率中枢上移将对高估值资产、新兴市场资本流动和日元套息交易形成方向性重定价。",
+      "body": [
+        "美联储预计周三加息25个基点以对抗持续通胀，日本央行行长植田和男同日重申将继续加息并聚焦通胀风险。两大央行在同一时点释放同向信号，改变了市场此前关于2026年末转向宽松的基准假设。",
+        "机制上，利率中枢上移通过贴现率与套息两条渠道传导。其一，长久期资产的估值分母抬升，高估值成长股与长久期债券首当其冲；其二，日元利率上行压缩套息交易利差，若日元升值与利差收窄同时出现，杠杆头寸的平仓会放大跨境资本流动的波动。",
+        "对新兴市场而言，美元与日元融资成本同时抬升，意味着外部融资条件收紧。经常账户脆弱、外债期限短的经济体将面临本币贬值与利差走阔的双重压力。资本不会均匀流出，而是优先撤离流动性好、外资持股比例高的市场。",
+        "能源与财政维度提供第二重约束。利率上行抬高政府再融资成本，财政空间收窄会削弱对能源价格冲击的缓冲能力。若油价因供给扰动上行，央行在通胀与增长之间的取舍更艰难，政策路径的不确定性本身就会推高风险溢价。",
+        "推论是，2026年末的宽松预期需要被下调为条件情景而非基准情景。资产配置上，久期敞口宜缩短，套息交易的杠杆应重新评估，新兴市场敞口需按外部融资依赖度分层。真正的转折信号不在单次加息，而在通胀与工资数据是否给出持续回落的证据。"
+      ],
+      "counter": "反向看，两大央行同步转鹰也可能是一次前置收紧，若通胀随后回落，政策仍有转向空间。日本加息节奏受其国内需求约束，未必线性推进。若全球增长放缓快于预期，利率中枢上移的持续性会被削弱，久期资产的压力也会缓解。",
+      "watch": [
+        "美联储周三决议的措辞与点阵图对2026年的指引",
+        "日本央行对通胀与工资数据的表述变化",
+        "日元汇率与套息交易头寸的平仓压力"
+      ]
+    }
+  ],
+  "date": "2026-12-09",
+  "issue": 36,
+  "edition": "晨刊",
+  "generated_at": "2026-12-09T15:47:08+08:00",
+  "weekday": "星期三",
+  "tagline": "一个人读的全球情报简报",
+  "numbers": {
+    "rows": [],
+    "note": ""
+  },
+  "calendar": [],
+  "ticker": []
+}
