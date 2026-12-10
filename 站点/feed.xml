@@ -5,8 +5,15 @@
   <link href="https://anding99.github.io/zixun/feed.xml" rel="self"/>
   <link href="https://anding99.github.io/zixun/"/>
   <id>https://anding99.github.io/zixun/</id>
-  <updated>2026-12-09T11:04:37+00:00</updated>
+  <updated>2026-12-10T11:23:21+00:00</updated>
   <author><name>个人情报台</name></author>
+  <entry>
+    <title>第037期 · 2026-12-10</title>
+    <link href="https://anding99.github.io/zixun/2026-12-10.html"/>
+    <id>https://anding99.github.io/zixun/2026-12-10.html</id>
+    <updated>2026-12-10T07:30:00+08:00</updated>
+    <summary type="html">今天最该记住的一件事：AI 资本开支的叙事正被英伟达自身的治理风险反噬。英伟达把黄仁勋薪酬降至 1 美元、取消奖金与新股，并警告可能面临罚款，事由指向所谓中国间谍风波引发的多项调查；同日 DeepSeek 传出拟以约 2500 亿美元估值赴上海 IPO。一边是算力龙头用极端薪酬安排向市场传递合规决心，一边是中国 AI 资产抢在窗口期定价，AI 交易的定价权正从业绩转向治理与地缘可信度。</summary>
+  </entry>
   <entry>
     <title>第036期 · 2026-12-09</title>
     <link href="https://anding99.github.io/zixun/2026-12-09.html"/>
@@ -209,12 +216,5 @@
     <id>https://anding99.github.io/zixun/2026-11-11.html</id>
     <updated>2026-11-11T07:30:00+08:00</updated>
     <summary type="html">今天最该记住的一件事：赫格塞斯的弹劾路径被众议院共和党人程序性掐断，这意味着对伊战争决策的问责在选举惨败后并未转化为制度性约束。Massie的动议未能进入表决，共和党选择用程序而非辩论消化败因；与此同时，特朗普盟友乔丹以106比73当选众院共和党领袖，党内权力重组先于政策反思完成。对外，美方起诉三名“伊朗特工”涉RAF Fairford基地图谋，与美伊谈判并行，说明德黑兰方向仍是加压与接触双轨。市场端，通胀数据偏热叠加英伟达再度下挫，AI资本开支叙事开始接受融资成本与合规风险的双重检验。</summary>
-  </entry>
-  <entry>
-    <title>第007期 · 2026-11-10</title>
-    <link href="https://anding99.github.io/zixun/2026-11-10.html"/>
-    <id>https://anding99.github.io/zixun/2026-11-10.html</id>
-    <updated>2026-11-10T07:30:00+08:00</updated>
-    <summary type="html">今天最该记住的一件事，是AI叙事的风险已经从估值问题转向了人的问题。英伟达CEO黄仁勋与一名疑似中国间谍的女性之间的关联，同时触发了FBI调查、集体诉讼和国会两党施压，而特朗普公开为其背书、并称习近平可能提及此案。这意味着英伟达面临的不只是股价波动，而是公司治理与地缘政治的双重审查；在SK海力士、美光财报与HBM4认证临近的当口，客户下单节奏与供应链信心都可能被这一变量扰动。</summary>
   </entry>
 </feed>

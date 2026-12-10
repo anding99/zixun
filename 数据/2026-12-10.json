@@ -1,0 +1,561 @@
+{
+  "lede": "今天最该记住的一件事：AI 资本开支的叙事正被英伟达自身的治理风险反噬。英伟达把黄仁勋薪酬降至 1 美元、取消奖金与新股，并警告可能面临罚款，事由指向所谓中国间谍风波引发的多项调查；同日 DeepSeek 传出拟以约 2500 亿美元估值赴上海 IPO。一边是算力龙头用极端薪酬安排向市场传递合规决心，一边是中国 AI 资产抢在窗口期定价，AI 交易的定价权正从业绩转向治理与地缘可信度。",
+  "editor_note": "两条线索今日升级：英伟达治理风险从财报延期延伸到高管薪酬与罚款警告；欧盟就跨境军事调动达成协议，欧洲防务自主从表态转入机制建设。美国停摆倒计时与韩国宪政危机是明日两个硬节点。",
+  "brief": [
+    "美国国会冲刺临时拨款，劳工部生活成本报告预计显示物价仍在上涨，停摆与通胀两条线同日施压。",
+    "英伟达将黄仁勋薪酬降至 1 美元并警告潜在罚款，涉中国相关调查，治理风险压过业绩叙事。",
+    "欧盟成员国就加快跨境军事调动达成协议，回应俄罗斯威胁，防务自主进入机制落地阶段。",
+    "韩国国会首次弹劾最高法院首席大法官，涉戒严相关案件，宪政机构冲突公开化。",
+    "全球气温首次突破 2 摄氏度，11 月为有记录最暖，气候阈值从预测变为实测。"
+  ],
+  "top": [
+    {
+      "kicker": "头条",
+      "title": "英伟达把 CEO 薪酬砍到 1 美元，治理风险取代业绩成为定价主线",
+      "summary": "英伟达宣布将黄仁勋薪酬降至 1 美元，放弃奖金与新股至 2028 年，同时警告可能面临罚款，背景是所谓中国间谍风波引发的多项调查。此前补交季报已延期，董事会内控异议是否公开仍未落地。薪酬安排是向监管与客户传递合规信号的成本最低方式，但无法替代内控披露。",
+      "points": [
+        "薪酬降至 1 美元并放弃奖金与新股至 2028 年，属治理姿态而非财务事件。",
+        "公司同步警告潜在罚款，说明调查已进入可量化的法律风险阶段。",
+        "补交季报延期与董事会异议是否公开，仍是判断内控实质的硬指标。"
+      ],
+      "source": {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+      },
+      "status": "升级"
+    },
+    {
+      "kicker": "亚太",
+      "title": "韩国国会首次弹劾首席大法官，宪政机构冲突公开化",
+      "summary": "韩国国会投票弹劾最高法院首席大法官赵熙大，触发宪法法院审理，争议核心是与戒严相关的案件处理。这是韩国现代史上首次弹劾首席大法官。行政与司法围绕戒严合法性的对峙由此进入宪制程序，市场需评估政策连续性与外资风险溢价。",
+      "points": [
+        "弹劾案进入宪法法院审理，时间表将决定司法空缺持续多久。",
+        "争议指向戒严相关案件，实质是 2024 年政治危机的司法追责延续。",
+        "宪政不确定性叠加朝鲜连续两日发射短程弹道导弹，区域风险溢价上升。"
+      ],
+      "source": {
+        "name": "SCMP",
+        "url": "https://www.scmp.com/news/asia/east-asia/article/3377600/south-korea-impeaches-chief-justice-over-martial-law-cases"
+      },
+      "status": "新增"
+    },
+    {
+      "kicker": "欧洲",
+      "title": "欧盟就跨境军事调动达成协议，防务自主从表态转入机制",
+      "summary": "欧盟成员国就加快军事力量在欧洲境内跨境调动达成协议，直接回应俄罗斯对欧洲大陆威胁的担忧。该机制涉及通关、铁路与公路优先权及指挥协调，是把军费承诺转化为实际部署能力的关键一环。此前欧洲多国已就军费追加表态，现在进入可执行层面。",
+      "points": [
+        "协议解决的是部队与装备跨境移动的行政与基础设施瓶颈，而非预算问题。",
+        "与欧洲各国军费追加表态形成配套，检验承诺能否转化为部署速度。",
+        "下一步看俄方是否以演习或边境行动回应，以及北约与欧盟机制如何衔接。"
+      ],
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss"
+      },
+      "status": "升级"
+    }
+  ],
+  "regions": [
+    {
+      "name": "美国",
+      "en": "United States",
+      "summary": "停摆倒计时与通胀数据同日施压，纽约市长因地铁袭击应对迟缓致歉。",
+      "items": [
+        {
+          "title": "国会冲刺临时拨款，劳工部成本报告预计显示物价仍涨",
+          "text": "议员正赶在期限前避免政府停摆，同时劳工部生活成本报告预计显示价格仍在上涨。两条线叠加意味着财政僵局与通胀黏性同时进入市场定价，停摆若成真将影响数据发布与联邦支出节奏。",
+          "source": {
+            "name": "NPR",
+            "url": "https://www.npr.org/2026/12/10/nx-s1-6064818/morning-news-brief"
+          }
+        },
+        {
+          "title": "纽约市长曼达尼就地铁袭击应对致歉",
+          "text": "社区领袖称，纽约市长曼达尼就一名华人厨师在地铁遭致命殴打一事的应对迟缓作出道歉。事件涉及亚裔社区安全与市政响应速度，是地方治理与族群关系压力的直接体现。",
+          "source": {
+            "name": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss"
+          }
+        }
+      ]
+    },
+    {
+      "name": "欧洲",
+      "en": "Europe",
+      "summary": "欧盟敲定军事调动便利化协议，马克龙称 AI 开启战争新时代。",
+      "items": [
+        {
+          "title": "马克龙：AI 开启战争新时代",
+          "text": "马克龙在法国军事学院纪念活动演讲中称，人工智能的广泛使用预示战争新时代，将改变冲突进行方式。表态指向法军指挥、情报与自主系统投入方向，也为欧洲防务技术预算提供政治背书。",
+          "source": {
+            "name": "France 24",
+            "url": "https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy"
+          }
+        },
+        {
+          "title": "普京年度记者会：俄经济停滞，转向消耗战",
+          "text": "普京举行年度记者会之际，俄罗斯民用经济停滞、乌克兰持续袭击其炼油厂、战场进展缓慢。普京称俄愿与下一任法国总统合作。经济承压与欧洲右转是莫斯科判断战局的两个变量。",
+          "source": {
+            "name": "France 24",
+            "url": "https://www.france24.com/en/amid-economic-stagnation-moscow-focuses-on-a-war-of-attrition-and-europe-s-shift-to-the-right"
+          }
+        }
+      ]
+    },
+    {
+      "name": "中东",
+      "en": "Middle East",
+      "summary": "以色列议会表决新政府，真主党号召抗议黎巴嫩政府。",
+      "items": [
+        {
+          "title": "以色列议会预计表决通过艾森科特政府",
+          "text": "以色列议会预计周四投票批准由加迪·艾森科特领导的新政府，由右翼、中间与左翼政党组成，目标是结束内塔尼亚胡执政。第 38 届政府预计当日下午宣誓就职，组阁结构决定其对加沙与北部边境政策的弹性。",
+          "source": {
+            "name": "NPR",
+            "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
+          }
+        },
+        {
+          "title": "真主党号召举行反对黎巴嫩政府的抗议日",
+          "text": "真主党呼吁举行针对黎巴嫩政府的抗议日。在以色列新政府就职与地区力量重组背景下，黎巴嫩内部政治张力上升，抗议规模将检验真主党在解除武装压力下的动员能力。",
+          "source": {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss"
+          }
+        }
+      ]
+    },
+    {
+      "name": "亚太",
+      "en": "Asia Pacific",
+      "summary": "朝鲜连续两日发射弹道导弹，越南在防务展坚持不结盟。",
+      "items": [
+        {
+          "title": "朝鲜连续第二日发射短程弹道导弹",
+          "text": "韩国军方称，朝鲜周四连续第二日发射多枚短程弹道导弹，时值美韩发布相关声明数小时后。连续试射与韩国宪政危机同期，抬高东北亚误判风险，也压缩美朝重启接触的空间。",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/asia/east-asia/article/3377595/north-korea-fires-ballistic-missiles-second-straight-day-seoul"
+          }
+        },
+        {
+          "title": "越南在国际防务展展示武器，坚持不结盟",
+          "text": "越南在国际防务展上展示本国武器，寻求强化国内国防工业并多元化军事伙伴关系，同时维持不结盟外交政策。这使其在中美竞争间保持回旋空间，也为本国军工出口试探市场。",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/week-asia/politics/article/3377609/vietnam-showcases-its-weapons-international-expo-while-maintaining-non-alignment"
+          }
+        }
+      ]
+    },
+    {
+      "name": "中国",
+      "en": "China",
+      "summary": "DeepSeek 拟以 2500 亿美元估值赴沪 IPO，欧洲高官密集访华。",
+      "items": [
+        {
+          "title": "DeepSeek 据称拟以 2500 亿美元估值在上海 IPO",
+          "text": "中国 AI 初创公司 DeepSeek 寻求约 2500 亿美元估值，并计划提交上海上市文件。在英伟达治理风险发酵之际，中国 AI 资产抢窗口定价，估值能否被承接取决于内地资金供给与监管节奏。",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo"
+          }
+        },
+        {
+          "title": "欧洲高官密集访华，寻求贸易协议与 G20 前话语权",
+          "text": "德国外长瓦德富尔周一在北京会谈，波兰总统周二跟进，欧洲高级官员本周密集访华。在欧盟对华贸易防御措施续期悬念下，双边接触同时涉及贸易协议与 G20 前立场协调。",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/china/diplomacy/article/3377613/china-draws-european-officials-seeking-trade-deals-and-voice-ahead-g20"
+          }
+        }
+      ]
+    },
+    {
+      "name": "全球南方",
+      "en": "Global South",
+      "summary": "智利右翼总统民望骤降，巴基斯坦为矿山安全求助西方。",
+      "items": [
+        {
+          "title": "智利右翼总统卡斯特民望骤降",
+          "text": "以压倒性优势当选的智利总统卡斯特民调大幅下滑，民怨集中在燃油价格上涨与公共支出削减。拉美“橙色浪潮”的可持续性受考验，也影响铜锂等资源政策的连续性预期。",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast"
+          }
+        },
+        {
+          "title": "巴基斯坦 90 亿美元矿山遇袭后寻求西方反恐协助",
+          "text": "巴基斯坦正寻求美国及五眼情报盟友的反恐协助，以防止分离主义武装破坏其成为主要矿产国的计划。安全成本与外资信心是该项目能否兑现的关键变量。",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/week-asia/politics/article/3377598/pakistan-seeks-western-help-after-deadly-breach-us9-billion-mine"
+          }
+        }
+      ]
+    }
+  ],
+  "personal": [
+    {
+      "title": "把英伟达的治理披露当成先行指标",
+      "text": "薪酬与罚款警告只是表层，真正要看的是补交季报是否再延期、董事会内控异议是否公开。若两者同时恶化，AI 资本开支链条上的客户订单重排会先于财报体现。"
+    },
+    {
+      "title": "为美国停摆设一个 12 月 11 日的检查点",
+      "text": "若临时拨款未达成，重点不是停摆本身，而是撤军规模与对乌援助暂停的官方命令文本，以及欧洲各国军费追加表态是否加速。这决定欧洲防务自主叙事是加速还是被证伪。"
+    },
+    {
+      "title": "关注欧盟对华贸易防御的 200 天续期节点",
+      "text": "欧洲高官密集访华与欧盟贸易防御措施续期并行，荷兰 FME 呼吁的联合应对是否转化为对 Match Act 的正式立场，是判断中欧经贸摩擦升级或缓和的直接信号。"
+    }
+  ],
+  "threads": [
+    {
+      "name": "美国停摆与对欧安全承诺",
+      "status": "新增",
+      "note": "看 12 月 11 日前是否达成临时拨款；若停摆成真，看撤军规模与对乌援助暂停的官方命令文本及欧洲军费追加表态。"
+    },
+    {
+      "name": "AI 资本开支与英伟达治理",
+      "status": "升级",
+      "note": "看补交季报是否再延期、董事会内控异议是否公开；薪酬降至 1 美元与罚款警告后，是否引发监管问询与客户订单重排。"
+    },
+    {
+      "name": "欧盟对华贸易防御与美欧科技规则",
+      "status": "升级",
+      "note": "看欧盟 200 天后续期规则与中方报复清单；欧洲高官访华是否改变荷兰 FME 联合应对转化为正式立场的节奏。"
+    },
+    {
+      "name": "日中摩擦与东亚危机窗口",
+      "status": "新增",
+      "note": "看日本大型潜艇与防务预算落地节奏、日中防务沟通渠道是否恢复；朝鲜连续试射叠加韩国宪政危机，误判风险上升。"
+    },
+    {
+      "name": "欧洲极右翼与法国预算",
+      "status": "待验证",
+      "note": "看萨安州州长投票结果与组阁协议；标普下调法国展望后，马克龙是否在年底期限前重启预算磋商。"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Amid economic stagnation, Moscow focuses on a war of attrition and Europe's shift to the right",
+      "outlet": "France 24",
+      "note": "普京年度记者会背后的经济与战场约束，理解俄方谈判姿态的基础材料。",
+      "url": "https://www.france24.com/en/amid-economic-stagnation-moscow-focuses-on-a-war-of-attrition-and-europe-s-shift-to-the-right"
+    },
+    {
+      "title": "Ahead of Eisenkot's vote of confidence, who stands where in the Knesset",
+      "outlet": "Al Jazeera",
+      "note": "以色列新政府席位结构图解，判断其对加沙与北部边境政策弹性的前提。",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset?traffic_source=rss"
+    },
+    {
+      "title": "How do you stop a drone swarm? Arms makers in Zhuhai offer answers",
+      "outlet": "SCMP",
+      "note": "珠海航展反无人机蜂群方案，观察低成本消耗战与防务产业方向的窗口。",
+      "url": "https://www.scmp.com/news/china/military/article/3377540/how-do-you-stop-drone-swarm-arms-makers-zhuhai-offer-answers-modern-threat"
+    },
+    {
+      "title": "Global temperatures exceed 2 degrees for first time on record",
+      "outlet": "Al Jazeera",
+      "note": "气候阈值从预测转为实测，对能源与保险定价的长期含义值得跟踪。",
+      "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record?traffic_source=rss"
+    }
+  ],
+  "sources": [
+    "France 24",
+    "SCMP",
+    "BBC World",
+    "NPR",
+    "Al Jazeera",
+    "The Guardian",
+    "CNA"
+  ],
+  "sections": [
+    {
+      "no": "01",
+      "name": "宏观 · 政策",
+      "intro": "宪制冲突与防务机制并行，政策连续性成为定价变量。",
+      "items": [
+        {
+          "title": "韩国国会首次弹劾首席大法官",
+          "text": "韩国国会投票弹劾最高法院首席大法官赵熙大，触发宪法法院审理，争议核心是与戒严相关的案件处理。这是韩国现代史上首次弹劾首席大法官，行政与司法对峙进入宪制程序。",
+          "tag": "宪制风险",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/east-asia/south-korea-parliament-impeaches-chief-justice-historic-first-6688836"
+          }
+        },
+        {
+          "title": "欧盟就跨境军事调动达成协议",
+          "text": "欧盟成员国就加快军事力量在欧洲境内跨境调动达成协议，直接回应俄罗斯对欧洲大陆威胁的担忧。机制涉及通关、铁路与公路优先权及指挥协调，是把军费承诺转为部署能力的关键一环。",
+          "tag": "防务自主",
+          "source": {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss"
+          }
+        }
+      ]
+    },
+    {
+      "no": "02",
+      "name": "市场 · 资产",
+      "intro": "治理与宪制风险抬头，风险溢价重新定价。",
+      "items": [
+        {
+          "title": "英伟达薪酬安排传递合规信号",
+          "text": "英伟达将黄仁勋薪酬降至1美元，放弃奖金与新股至2028年，同时警告可能面临罚款。此前补交季报已延期，董事会内控异议是否公开仍未落地，治理风险取代业绩成为定价主线。",
+          "tag": "治理风险",
+          "source": {
+            "name": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+          }
+        },
+        {
+          "title": "韩国宪制程序牵动外资风险溢价",
+          "text": "韩国国会弹劾首席大法官触发宪法法院审理，行政与司法围绕戒严合法性的对峙公开化。市场需评估政策连续性与外资风险溢价，韩元与韩股短期波动可能放大。",
+          "tag": "风险溢价",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/asia/east-asia/article/3377600/south-korea-impeaches-chief-justice-over-martial-law-cases"
+          }
+        }
+      ]
+    },
+    {
+      "no": "03",
+      "name": "科技 · AI",
+      "intro": "AI资本化与安全治理同步推进。",
+      "items": [
+        {
+          "title": "DeepSeek据称瞄准2500亿美元估值赴沪IPO",
+          "text": "中国AI初创公司DeepSeek据称寻求约2500亿美元估值，并计划提交上海IPO文件。若成行，将成为AI资产证券化的标志性事件，估值锚定效应值得关注。",
+          "tag": "AI资本化",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo"
+          }
+        },
+        {
+          "title": "仅一成大型企业用前沿AI做网络防御",
+          "text": "调查显示，尽管担忧黑客攻击，仅十分之一的大型企业将前沿AI用于网络防御。澳大利亚至少15家公司报告数据泄露，企业安全投入与AI采用之间存在明显落差。",
+          "tag": "网络安全",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/business/only-1-in-10-large-firms-use-frontier-ai-cyber-defence-despite-hacker-fears-survey-shows-6690166"
+          }
+        }
+      ]
+    },
+    {
+      "no": "04",
+      "name": "产业 · 半导体",
+      "intro": "龙头治理风险外溢，产业链定价承压。",
+      "items": [
+        {
+          "title": "英伟达警告可能面临罚款",
+          "text": "英伟达在将CEO薪酬降至1美元的同时警告可能面临罚款，背景是所谓中国间谍风波引发的多项调查。薪酬安排是向监管与客户传递合规信号的成本最低方式，但无法替代内控披露。",
+          "tag": "合规风险",
+          "source": {
+            "name": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+          }
+        },
+        {
+          "title": "珠海航展反无人机蜂群方案受关注",
+          "text": "面对廉价可消耗的无人机蜂群，珠海航展上的军工企业给出的答案之一是另一种无人机蜂群。反无人机能力正成为防务产业的新增长点，与欧洲防务机制形成需求呼应。",
+          "tag": "防务产业",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/china/military/article/3377540/how-do-you-stop-drone-swarm-arms-makers-zhuhai-offer-answers-modern-threat"
+          }
+        }
+      ]
+    },
+    {
+      "no": "05",
+      "name": "能源 · 气候",
+      "intro": "升温纪录与绿色宣称监管同时升温。",
+      "items": [
+        {
+          "title": "全球气温首次突破2摄氏度",
+          "text": "在有记录以来最暖的11月之后，全球气温首次超过2摄氏度。专家警告这是气候走向的“严酷预演”，对能源转型节奏与极端天气风险定价构成压力。",
+          "tag": "气候风险",
+          "source": {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record?traffic_source=rss"
+          }
+        },
+        {
+          "title": "新加坡近八成“绿色”家居产品宣称存误导",
+          "text": "新加坡环境理事会研究显示，近五分之四以绿色为卖点的家居产品带有“可能误导”的宣称，所有被检视的可生物降解与可堆肥宣称均被判定可能误导。绿色洗白监管趋严。",
+          "tag": "绿色洗白",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/singapore/environmentally-friendly-eco-packaging-green-supermarket-products-misleading-claims-sec-6692246"
+          }
+        }
+      ]
+    },
+    {
+      "no": "06",
+      "name": "医药 · 健康",
+      "intro": "用药安全研究给出新证据。",
+      "items": [
+        {
+          "title": "孕期服用抗抑郁药与自闭症、多动症风险关联微弱",
+          "text": "香港大学牵头、覆盖逾2500万例妊娠的分析发现，孕期服用抗抑郁药带来的注意力缺陷多动障碍等额外风险很小或不存在，为临床用药决策提供了更大样本的证据。",
+          "tag": "用药安全",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377594/antidepressants-pregnancy-pose-little-autism-adhd-risk-child-study-finds"
+          }
+        },
+        {
+          "title": "伯克利选民同意汽水税翻倍",
+          "text": "尽管多数中期选民更关心通胀与负担能力，加州伯克利选民仍选择将现有汽水税翻倍。健康税在地方层面的政治可行性，为含糖饮料行业的需求预期增添变量。",
+          "tag": "健康税",
+          "source": {
+            "name": "NPR",
+            "url": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it"
+          }
+        }
+      ]
+    },
+    {
+      "no": "07",
+      "name": "商业 · 公司",
+      "intro": "车企结盟与航空联营扩展区域网络。",
+      "items": [
+        {
+          "title": "雷诺与吉利扩大巴西、阿根廷和韩国销售合作",
+          "text": "雷诺与吉利扩大在巴西、阿根廷和韩国的销售合作。在贸易壁垒与本地化要求上升的背景下，跨国车企通过联盟分摊市场进入成本，合作深度值得持续跟踪。",
+          "tag": "车企联盟",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/business/renault-geely-expand-sales-partnership-in-brazil-argentina-and-south-korea-6692586"
+          }
+        },
+        {
+          "title": "国泰与阿斯塔纳航空就香港—阿拉木图新航线代码共享",
+          "text": "国泰航空将在香港与阿拉木图之间的新航线上与阿斯塔纳航空开展代码共享。中亚航线网络加密，反映香港航空枢纽在区域连通性上的再布局。",
+          "tag": "航空网络",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/hong-kong/transport/article/3377611/code-share-deal-air-astana-cathay-pacifics-new-hong-kong-almaty-route"
+          }
+        }
+      ]
+    },
+    {
+      "no": "08",
+      "name": "科学 · 社会",
+      "intro": "科研投入与信息可信度成为社会议题。",
+      "items": [
+        {
+          "title": "香港大学科研经费明年提高12%至逾28亿港元",
+          "text": "香港将在下一学年把年度大学科研经费提高12%至逾28亿港元，并配套4亿港元的研究生配对资金。在财政约束下加码科研，释放对基础研究能力的政策倾斜信号。",
+          "tag": "科研投入",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/hong-kong/education/article/3377580/hong-kong-lift-university-research-budget-12-over-hk28-billion-next-year"
+          }
+        },
+        {
+          "title": "新闻界呼吁以同理心与事实核查应对AI冲击",
+          "text": "包括香港在内的新闻机构表示，在AI大量生成信息、网络威胁侵蚀信任的背景下，必须以人的同理心和严格的事实核查守住公信力与公共利益。信息生态治理成为行业共识。",
+          "tag": "信息可信度",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/hong-kong/society/article/3377608/news-leaders-call-empathy-and-fact-checking-ai-and-cyber-threats-hit-trust"
+          }
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "title": "英伟达治理风险取代业绩成为定价主线",
+      "text": "英伟达将黄仁勋薪酬降至1美元，放弃奖金与新股至2028年，同时警告可能面临罚款，背景是所谓中国间谍风波引发的多项调查。此前补交季报已延期，董事会内控异议是否公开仍未落地。",
+      "why": "薪酬安排是向监管与客户传递合规信号的成本最低方式，但无法替代内控披露。若内控异议公开，市场对AI龙头的治理折价可能先于业绩兑现，进而波及整个半导体板块的风险溢价。"
+    },
+    {
+      "title": "韩国首次弹劾首席大法官，宪政机构冲突公开化",
+      "text": "韩国国会投票弹劾最高法院首席大法官赵熙大，触发宪法法院审理，争议核心是与戒严相关的案件处理。这是韩国现代史上首次弹劾首席大法官。",
+      "why": "行政与司法围绕戒严合法性的对峙由此进入宪制程序，政策连续性面临考验。外资对韩国资产的风险溢价需重新评估，韩元与韩股短期波动可能放大，区域市场情绪亦受牵连。"
+    },
+    {
+      "title": "欧盟跨境军事调动协议落地，防务自主转入机制",
+      "text": "欧盟成员国就加快军事力量在欧洲境内跨境调动达成协议，直接回应俄罗斯对欧洲大陆威胁的担忧。该机制涉及通关、铁路与公路优先权及指挥协调。",
+      "why": "这是把军费承诺转化为实际部署能力的关键一环。此前多国已就军费追加表态，现在进入可执行层面，欧洲防务产业链与基建投资的可信度上升，但财政与协调成本仍需观察。"
+    }
+  ],
+  "analysis": [
+    {
+      "kicker": "深度 01 · 政治与资产",
+      "title": "韩国弹劾首席大法官：宪制对峙进入定价",
+      "thesis": "韩国首次弹劾最高法院首席大法官，把戒严争议从街头政治推入宪制程序，资产定价将先反映制度不确定性，再反映政策连续性。",
+      "body": [
+        "韩国国会投票通过弹劾最高法院首席大法官赵熙大，案件随即进入宪法法院审理。争议核心是法院系统对戒严相关案件的处理方式。这是韩国现代史上首次弹劾首席大法官，意味着行政与司法围绕戒严合法性的对峙不再停留于舆论层面，而进入有明确程序的宪制轨道。对市场而言，重要的不是弹劾结果本身，而是程序启动所释放的制度摩擦信号。",
+        "机制上，弹劾案把两类风险同时前置：一是司法人事的不确定性，二是戒严合法性悬而未决带来的政策连续性折价。宪法法院审理周期通常不短，期间重大案件的审理节奏、判决权威都可能被质疑。外资在评估韩国资产时，会把这种制度摩擦折算为更高的风险溢价，通常先体现在汇率与主权债利差，再传导至股市估值。",
+        "历史经验显示，宪制机构冲突对资产的影响往往是非线性的：程序启动初期冲击最大，随着审理路径清晰、规则可预期，溢价会部分回落。韩国此前总统弹劾周期中，市场也出现过先抛售、后修复的路径。关键在于宪法法院能否给出被各方接受的裁决，以及行政部门是否在审理期间保持克制。",
+        "对政策连续性的评估还需看两条线：财政与货币当局是否维持既定框架，以及监管对外资的承诺是否兑现。若 technocratic 机构运转正常，制度摩擦更多是估值折价而非基本面损伤；若冲突扩散至预算、监管执行，则风险溢价会持续抬升。投资者应区分程序性冲击与实质性政策转向。",
+        "推论是，短期内韩国资产的风险溢价上行概率高于下行，但幅度取决于宪法法院审理的透明度与时间表。真正需要跟踪的是戒严相关案件的判决走向，以及弹劾程序是否引发更广泛的机构对抗。若程序可控，这更可能是一次制度压力测试而非系统性转折。"
+      ],
+      "counter": "反向情形是宪法法院快速驳回弹劾，或朝野就戒严争议达成程序共识，制度摩擦迅速收敛，风险溢价回落。韩国机构此前多次在危机中展现韧性，市场也可能提前定价修复。",
+      "watch": [
+        "宪法法院受理与审理时间表",
+        "戒严相关案件判决走向",
+        "韩元与主权债利差对外资流出的反应"
+      ]
+    },
+    {
+      "kicker": "深度 02 · 科技与资本",
+      "title": "英伟达把 CEO 薪酬砍到 1 美元：治理风险取代业绩",
+      "thesis": "英伟达以 1 美元薪酬与放弃奖金新股向监管与客户传递合规信号，这是成本最低的姿态，但无法替代内控披露，治理风险正成为其定价主线。",
+      "body": [
+        "英伟达宣布将黄仁勋薪酬降至 1 美元，放弃奖金与新股至 2028 年，同时警告可能面临罚款。背景是所谓中国间谍风波引发的多项调查，此前补交季报已延期，董事会内控异议是否公开仍未落地。薪酬安排出现在这一时点，指向的不是业绩问题，而是治理与合规问题。",
+        "机制上，1 美元薪酬是一种低成本信号：它把管理层利益与监管、客户关切绑定，向外界展示承担姿态，却不改变公司现金流与研发投入。对一家依赖政府关系、出口管制与客户信任的半导体公司而言，这类信号有实际价值，尤其在调查尚未定论、内控异议可能公开的窗口期。",
+        "但信号无法替代披露。补交季报延期与董事会内控异议，指向的是财务报告流程与治理结构本身。若内控异议最终公开，市场关注的将是异议的具体内容、是否涉及收入确认或关联交易，以及审计意见是否保留。薪酬让步不能回答这些问题，只能争取时间与善意。",
+        "从资本开支与回报视角看，英伟达的核心叙事仍是 AI 算力需求与订单可见度。治理风险上升会通过两条渠道影响估值：一是合规成本与潜在罚款对利润的侵蚀，二是治理折价对市盈率的压缩。前者可量化，后者更依赖市场对披露质量的判断，往往在信息真空期放大波动。",
+        "推论是，短期股价对治理新闻的敏感度高于对订单新闻的敏感度，直到内控披露落地。若调查以罚款收场且内控异议不涉及核心财务，治理折价会收窄；若披露显示流程缺陷，折价将持续。投资者应把治理事件与 AI 需求周期分开定价，避免用业绩叙事掩盖治理风险。"
+      ],
+      "counter": "反向情形是调查迅速了结、内控异议未公开且季报补交完成，治理担忧被证明是过度反应，市场重新聚焦 AI 订单与算力资本开支，估值折价快速修复。",
+      "watch": [
+        "内控异议是否公开及具体内容",
+        "补交季报的审计意见",
+        "潜在罚款规模与调查进展"
+      ]
+    },
+    {
+      "kicker": "深度 03 · 宏观与能源",
+      "title": "欧盟跨境军事调动协议：防务自主转入执行层",
+      "thesis": "欧盟就跨境军事调动达成协议，把军费承诺转化为部署能力，短期拉动财政与基建需求，中期影响欧洲通胀结构与增长路径。",
+      "body": [
+        "欧盟成员国就加快军事力量在欧洲境内跨境调动达成协议，直接回应俄罗斯对欧洲大陆威胁的担忧。机制涉及通关、铁路与公路优先权及指挥协调，是把此前多国追加军费的表态转化为实际部署能力的关键一环。防务自主由此从政治宣言进入可执行层面。",
+        "宏观上，这类协议首先影响财政。跨境调动需要铁路、公路、桥梁与仓储的适配改造，相关投资会进入各国预算与欧盟共同融资框架。军费追加已在进行，现在叠加基础设施适配，意味着财政扩张的持续性增强，对总需求形成支撑，但也推高赤字与债务讨论的紧迫性。",
+        "对通胀结构的影响更值得关注。防务与基建支出偏向工业品、建材与运输服务，对核心商品价格有推升作用；同时劳动力在防务与相关物流领域的需求增加，可能加剧部分技能岗位的工资压力。这与能源价格冲击不同，属于需求侧与产能侧的混合影响，央行在评估时需区分。",
+        "能源维度上，军事调动协议本身不直接改变油气供需，但它强化了欧洲对供应安全的优先级，可能加快电网、储能与替代能源的防务化布局。若欧洲在防务自主上持续加码，能源安全投资与军费将共同构成财政扩张的双引擎，对长期利率形成上行压力。",
+        "推论是，欧洲资产将逐步计入防务财政的持续性，而非一次性冲击。增长获得支撑的同时，赤字与利率风险上升，欧元与外围国家利差对财政纪律的敏感度提高。投资者应关注协议落地节奏与共同融资工具的设计，这决定财政扩张是协同还是分化。"
+      ],
+      "counter": "反向情形是协议停留在框架层面，跨境调动因各国主权与预算分歧推进缓慢，财政扩张不及预期，防务自主重回表态阶段，对通胀与利率的影响被高估。",
+      "watch": [
+        "跨境调动基础设施投资的具体融资安排",
+        "欧洲防务支出对核心通胀的传导",
+        "欧盟共同融资工具与各国赤字路径"
+      ]
+    }
+  ],
+  "date": "2026-12-10",
+  "issue": 37,
+  "edition": "晨刊",
+  "generated_at": "2026-12-10T19:23:21+08:00",
+  "weekday": "星期四",
+  "tagline": "一个人读的全球情报简报",
+  "numbers": {
+    "rows": [],
+    "note": ""
+  },
+  "calendar": [],
+  "ticker": []
+}
