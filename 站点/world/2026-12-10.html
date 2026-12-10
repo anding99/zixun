@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>世界课 · 第036课 · 为什么我们越怕出事，反而越容易出事？</title>
+<meta name="description" content="为什么我们越怕出事，反而越容易出事？">
+<meta property="og:title" content="世界课 · 第036课 · 为什么我们越怕出事，反而越容易出事？">
+<style>
+:root{
+  --paper:#f5f1e6; --paper2:#faf7ee; --ink:#1b1a17; --ink2:#3d3a33;
+  --muted:#7a7365; --rule:#dbd2bd; --accent:#24405e; --warm:#a9502c; --soft:#e9e1cf;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC",Georgia,serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+  --mono:"Cascadia Mono",Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.9;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;
+  background:radial-gradient(900px 420px at 12% -8%,rgba(36,64,94,.07),transparent 70%),
+             radial-gradient(700px 380px at 95% 4%,rgba(169,80,44,.05),transparent 70%);
+}
+a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+::selection{background:var(--accent);color:#fff}
+
+.wrap{max-width:760px;margin:0 auto;padding:0 26px;position:relative;z-index:1}
+
+.topbar{border-bottom:1px solid var(--rule);background:rgba(245,241,230,.86);backdrop-filter:blur(8px);position:sticky;top:0;z-index:10}
+.topbar .in{max-width:760px;margin:0 auto;padding:10px 26px;display:flex;gap:14px;align-items:baseline;font-size:12px;color:var(--muted);letter-spacing:.06em}
+.topbar b{font-family:var(--serif);font-size:14px;letter-spacing:.24em;color:var(--ink)}
+.topbar .sp{flex:1}
+
+header.mast{padding:56px 0 26px}
+.eyebrow{font-family:var(--mono);font-size:10px;letter-spacing:.24em;color:var(--muted);text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.eyebrow::after{content:"";flex:1;height:1px;background:var(--rule)}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(34px,6vw,52px);letter-spacing:.06em;line-height:1.1;margin:14px 0 6px}
+.sub{font-size:13px;color:var(--muted);letter-spacing:.22em}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;margin-top:22px;padding-top:14px;border-top:2px solid var(--ink);font-size:12.5px;color:var(--ink2)}
+.meta .no{font-family:var(--mono);color:var(--warm);letter-spacing:.1em}
+.meta .week{margin-left:auto;color:var(--muted)}
+
+.weekbar{margin:26px 0 0;padding:10px 14px;background:var(--soft);border-left:3px solid var(--warm);font-size:13px;color:var(--ink2)}
+.weekbar b{font-family:var(--serif);font-size:15px;letter-spacing:.06em}
+
+.question{padding:44px 0 10px}
+.q-label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--warm);text-transform:uppercase}
+.question h2{font-family:var(--serif);font-weight:900;font-size:clamp(26px,4.2vw,36px);line-height:1.45;margin:12px 0 0;letter-spacing:.01em}
+.answer{font-family:var(--serif);font-size:18px;line-height:2;color:var(--ink2);margin:22px 0 0;padding-left:18px;border-left:2px solid var(--accent)}
+.answer b{color:var(--ink)}
+
+section{padding-top:38px}
+h3.label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--warm);text-transform:uppercase;margin:0 0 10px;display:flex;align-items:center;gap:10px}
+h3.label::after{content:"";flex:1;height:1px;background:var(--rule)}
+h2.title{font-family:var(--serif);font-size:26px;line-height:1.5;margin:0 0 18px;font-weight:700}
+.body p{font-family:var(--serif);font-size:17px;line-height:2.05;margin:0 0 18px;text-align:justify}
+.dropcap{float:left;font-size:3.2em;line-height:.9;padding:8px 12px 0 0;color:var(--warm);font-weight:700}
+.body b{font-weight:700}
+
+.pull{margin:26px 0;padding:18px 20px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);font-family:var(--serif);font-size:19px;line-height:1.9;color:var(--ink);text-align:center}
+
+.counter{margin-top:22px;padding:18px 20px;border:1px solid var(--rule);background:var(--paper2);font-size:14px;line-height:1.9;color:var(--ink2)}
+.counter b{font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--warm);display:block;margin-bottom:6px}
+
+.world{margin-top:38px;padding:24px 0 8px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.world .w-label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--warm);text-transform:uppercase;display:flex;gap:10px;align-items:center}
+.world .w-label .date{color:var(--muted);letter-spacing:.1em}
+.world h3{font-family:var(--serif);font-size:23px;line-height:1.55;margin:10px 0 14px;font-weight:700}
+.world p{font-family:var(--serif);font-size:16.5px;line-height:2;margin:0 0 14px;text-align:justify;color:var(--ink2)}
+.world p b{color:var(--ink)}
+.world .miss{margin-top:16px;padding:12px 15px;background:var(--paper2);border-left:2px solid var(--warm);font-size:14px;line-height:1.85;color:var(--ink2)}
+.world .miss b{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--warm);display:block;margin-bottom:4px}
+
+.kid{margin-top:34px;padding:24px 24px 20px;background:var(--accent);color:#f4efe2;border-radius:2px}
+.kid .k-label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:#c9b48f;text-transform:uppercase}
+.kid h3{font-family:var(--serif);font-size:22px;margin:8px 0 14px;color:#fff;font-weight:700}
+.kid ol{margin:0;padding-left:20px;font-family:var(--serif);font-size:16.5px;line-height:1.95}
+.kid li{margin-bottom:10px}
+.kid .exp{margin-top:16px;padding-top:14px;border-top:1px solid rgba(244,239,226,.28);font-size:13.5px;color:#e4d8bf}
+.kid .exp b{color:#f0c9a8}
+
+.reading ul{list-style:none;margin:0;padding:0}
+.reading li{padding:14px 0;border-bottom:1px solid var(--rule)}
+.reading .out{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--warm);text-transform:uppercase}
+.reading .rt{font-family:var(--serif);font-size:17px;display:block;margin:3px 0 2px}
+.reading .rn{font-size:12.5px;color:var(--muted);line-height:1.7}
+
+.threads{margin-top:34px;padding-top:20px;border-top:2px solid var(--ink)}
+.threads h3{font-family:var(--serif);font-size:18px;margin:0 0 12px}
+.threads li{font-size:13.5px;color:var(--ink2);margin-bottom:8px;padding-left:16px;position:relative;line-height:1.75}
+.threads li::before{content:"○";position:absolute;left:0;top:2px;color:var(--warm);font-size:9px}
+.threads ul{list-style:none;margin:0;padding:0}
+
+footer{margin-top:56px;padding:22px 0 46px;border-top:1px solid var(--rule);font-size:12px;color:var(--muted);line-height:1.9}
+footer .fine{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+@media(max-width:640px){
+  .wrap{padding:0 18px}
+  header.mast{padding-top:36px}
+  .answer{font-size:16.5px}
+  .body p{font-size:16px}
+  .dropcap{font-size:2.4em;padding:4px 8px 0 0}
+  .kid{padding:20px 18px}
+  .meta .week{margin-left:0;width:100%}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff}
+  .kid{background:#eee;color:#000}
+  .kid h3,.kid li,.kid .exp{color:#000}
+}
+.arch{max-width:760px;margin:0 auto;padding:0 26px 60px}
+.arch a{display:block;padding:18px 0;border-bottom:1px solid var(--rule);border-left:none}
+.arch a:hover{background:var(--paper2)}
+.arch .d{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.08em}
+.arch .q{font-family:var(--serif);font-size:19px;line-height:1.6;margin:4px 0 2px;color:var(--ink)}
+.arch .t{font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body><div class="topbar"><div class="in">
+  <b>世界课</b><span>每日一课</span><span class="sp"></span>
+  <a href="2026-12-09.html">← 上一课</a><span></span><a href="archive.html">往期</a>
+  <span>第 036 课</span><span>2026-12-10</span>
+</div></div><div class="wrap">
+<header class="mast">
+  <div class="eyebrow"><span>WORLD LESSONS · FOR A CURIOUS NINE-YEAR-OLD</span></div>
+  <h1>世界课</h1>
+  <div class="sub">给 父 与 子 的 每 日 一 课</div>
+  <div class="meta">
+    <span>2026-12-10　星期四</span>
+    <span class="no">第 036 课</span>
+    <span>约 8 分钟</span>
+    <span class="week">第 06 周 · 风险</span>
+  </div>
+  <div class="weekbar"><b>本周主题：风险</b>　看不见的风险最危险。这一周，我们看人如何低估概率、高估控制。</div>
+</header>
+<div class="question">
+  <div class="q-label">今日一问 · Thursday , 科学</div>
+  <h2>为什么我们越怕出事，反而越容易出事？</h2>
+  <p class="answer">因为怕出事时人会做两件事：把风险挪到看不见的地方，和把判断交给别人。挪走不等于消失，只是换了个位置；交给别人，则等于把自己的感知关掉了。真正降低风险的办法不是更紧张，而是让系统在出错时还能收得住：多一道独立检查、多一个能说停的人、多一条不靠同一个人记忆的流程。紧张只改变你的心跳，不改变系统的结构。</p>
+</div>
+<section>
+  <h3 class="label">科学 · Science</h3>
+  <h2 class="title">风险不会消失，只会换一个地方出现</h2>
+  <div class="body"><p><span class="dropcap">先</span>说一个事实。工程学和流行病学里有个反复出现的观察：把某处的风险压下去，别处的风险常常升上来。汽车加了安全带，司机开得更快；医院把某种感染管住了，另一种耐药菌冒出来。这不是说安全带没用，而是说人会对安全措施作出反应。研究者把这种现象叫风险补偿：当人感觉自己更安全，就会调整行为，把省下来的安全额度花掉。所以一项措施真正的效果，要看你把人的反应算进去之后还剩多少。</p><p>机制其实不复杂。任何系统里都有三道关：察觉、判断、执行。风险最喜欢藏在三处缝隙里——没人负责察觉的地方、判断被一个人垄断的地方、执行没有备份的地方。缝隙不是谁偷懒造成的，而是分工的副产品：分工越细，交接点越多，缝隙就越多。所以大系统不一定更安全，它只是把风险从显眼处搬到了交接处。真正决定安全水平的，不是最认真那个人有多认真，而是最马虎那个环节出错时，系统还能不能收得住。</p><p>举个具体例子。医院里防止输错血，靠的不是护士更小心，而是一套笨办法：两个人分别核对、腕带扫码、血袋编号对不上就停。这套流程在顺利时显得多余，甚至拖慢速度，但它防的是那个万一——某个人昨夜没睡好、某块屏幕反光、某个名字长得像。反过来看，很多事故报告里都有同一句话：当时大家都以为别人已经查过了。风险不是被某个人放进来的，是被一个所有人都信任的交接点放进来的。</p><p>但这里有个边界要说清楚。风险补偿不等于“防护无用”，也不等于“越小心越糟”。它只在一种情况下明显：人知道措施存在，并且能自己调整行为。飞机驾驶舱的检查单之所以有效，恰恰因为它不依赖人的自觉，而是把动作固定下来，让人没有空间去“省”。所以判断一项安全措施好不好，不能只看它降低了多少风险，还要看它有没有给人留下把安全额度花掉的余地。没有余地的措施，才真正靠得住。</p><p>推论是这样：与其问“这件事危险吗”，不如问“如果它出错，谁会先知道，谁有权喊停，喊停之后会不会被责怪”。这三个问题比任何风险清单都管用。对一个人是这样，对一个家庭、一家公司、一座城市也是这样。风险不可能归零，能做的是让错误尽早暴露、让暴露之后有人接得住。安静的安全感不来自“不会出事”，而来自“出了事我们知道怎么办”。这也是为什么最可靠的地方，往往不是最紧张的地方。</p><p></p></div>
+  <div class="pull">安全不是不出错，而是出错时有人先看见、有人能喊停。</div>
+  <div class="counter"><b>反方 · 最强的那个版本</b>反方可以说：把风险说成“只会转移”，会让人低估真正消除风险的可能。天花被消灭了，霍乱在城市里被制住了，安全带和疫苗确实救下了大量生命——这些不是把风险挪走，而是把它压到接近零。如果凡事都说“只是换了个地方”，人就会对一切措施持怀疑，最后连该做的事也不做。更准确的说法是：风险有可消除的部分，也有只能管理的部分，混淆两者，反而会让人错过真正该下狠手的地方。</div>
+</section>
+<section class="world">
+  <div class="w-label"><span>World Watch · 世界观察</span><span class="date">2026-12-10</span></div>
+  <h3>英伟达CEO进密室听证：风险被搬进了看不见的房间</h3>
+  <p>12月10日，英伟达CEO黄仁勋再次走进美国国会，这次是众议院情报委员会的闭门机密听证。据NPR报道，议题涉及他与中国一位女商人的往来，以及公司多年来对国会监管的游说。同一件事，公开场合听到的是“合规”，密室里讨论的是“影响”。</p><p>机制在于：当一项技术被认定涉及国家安全，关于它的讨论就会从公开辩论转入保密程序。保密有正当理由——有些信息一旦公开就会伤及情报来源；但保密也改变了风险的位置：公众看不到，媒体问不到，能判断的人只剩少数几个。风险没有减少，只是从广场搬进了房间。</p><p>被忽略的是游说本身也是一种风险转移。公司把资源投向规则形成的过程，短期看是降低了自己的监管风险，长期看却把“规则是否可信”的风险转嫁给了整个行业和公众。当规则被怀疑是为某家公司量身定做，所有人对规则的信任都会打折。</p><p>这件事提醒我们：判断一个风险是否被认真处理，不只看有没有开会，还要看会后有没有可核查的结论。看不见的过程，往往正是风险停留最久的地方。</p>
+  <div class="miss"><b>被忽略的一点</b>对理解世界有用：越是重大的风险议题，越容易被搬进不公开的程序。学会追问“谁在里面、谁在外面、结论能不能被检验”，比追问“他们说了什么”更接近真相。</div>
+</section>
+<section class="kid">
+  <div class="k-label">For a nine-year-old · 今晚可以问的三个问题</div>
+  <h3>不用讲道理，只问他怎么看</h3>
+  <ol><li>你觉得家里哪个地方最容易出事？为什么大家平时不太注意它？</li><li>如果一件事只有一个人会做，他请假了会怎样？</li><li>你有没有过一次“以为别人已经检查过了”的经历？</li></ol>
+  <div class="exp"><b>一个五分钟的小实验</b>：拿一张纸画三个格子：谁先发现、谁能喊停、出错后怎么办。选一件家里的小事（比如烧水、骑车），把三个格子填满，看看哪一格是空的。</div>
+</section>
+<section class="reading"><h3 class="label">Read · 延伸</h3><ul><li>
+      <span class="out">新闻</span>
+      <a class="rt" href="https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation" target="_blank" rel="noopener">Nvidia如何试图影响国会监管（NPR）</a>
+      <span class="rn">看一家公司如何把风险讨论搬进闭门程序。</span>
+    </li><li>
+      <span class="out">书</span>
+      <a class="rt" href="#" target="_blank" rel="noopener">《正常事故》Normal Accidents，Charles Perrow</a>
+      <span class="rn">为什么复杂系统里的事故不是意外，而是结构使然。</span>
+    </li><li>
+      <span class="out">书</span>
+      <a class="rt" href="#" target="_blank" rel="noopener">《风险的社会放大》The Social Amplification of Risk</a>
+      <span class="rn">同一件事，为什么有人觉得天塌了，有人毫无感觉。</span>
+    </li></ul></section>
+<div class="threads"><h3>长期线索 · 值得盯几年</h3><ul><li>AI芯片公司与国家安全程序的缠绕：闭门听证会不会变成常态，公开辩论的空间还剩多少。</li><li>各国关键基础设施遭网络攻击后的恢复能力：希腊这类事件之后，多久能查清、谁来负责。</li><li>风险补偿研究在真实政策里的应用：安全带、疫苗、检查单，哪些措施经得起人的行为反应。</li></ul></div>
+<footer><div class="fine">
+    <span>世界课 · 第 036 课 · 2026-12-10</span>
+    <span>事实 / 推断 / 猜测，三种语气已尽量分开。不构成任何建议。</span>
+  </div></footer>
+</div></body></html>
