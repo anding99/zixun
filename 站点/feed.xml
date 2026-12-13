@@ -5,8 +5,15 @@
   <link href="https://anding99.github.io/zixun/feed.xml" rel="self"/>
   <link href="https://anding99.github.io/zixun/"/>
   <id>https://anding99.github.io/zixun/</id>
-  <updated>2026-12-12T14:40:21+00:00</updated>
+  <updated>2026-12-13T10:06:33+00:00</updated>
   <author><name>个人情报台</name></author>
+  <entry>
+    <title>第040期 · 2026-12-13</title>
+    <link href="https://anding99.github.io/zixun/2026-12-13.html"/>
+    <id>https://anding99.github.io/zixun/2026-12-13.html</id>
+    <updated>2026-12-13T07:30:00+08:00</updated>
+    <summary type="html">今天最该记住的判断是：乌克兰被排除在特朗普的G20安排之外，而普京仅以视频方式出席，这说明大国协调正在绕开当事方，俄乌停火更可能被当作交易筹码而非协议成果。特朗普邀请普京线下出席被拒、泽连斯基未获邀请，同一场峰会里出现&quot;俄方在场、乌方缺席&quot;的结构，任何停火承诺都缺乏可核查的执行方与监督机制。上一期线索中&quot;节日停火与换俘&quot;今天没有出现确切日期、分批安排或监督机制，按既定标准应视为停火未落地。</summary>
+  </entry>
   <entry>
     <title>第039期 · 2026-12-12</title>
     <link href="https://anding99.github.io/zixun/2026-12-12.html"/>
@@ -209,12 +216,5 @@
     <id>https://anding99.github.io/zixun/2026-11-14.html</id>
     <updated>2026-11-14T07:30:00+08:00</updated>
     <summary type="html">今天最该记住的一件事：美国全国空域因空管通信故障被联邦航空管理局（FAA）下令全面停飞，这是美国历史上第三次全国性地面停飞，而它发生在一场更深的系统性依赖之上——同一天微软全球服务中断近24小时、国家气象局报告全国性网络与通信异常。三条互不相关的技术故障在同一周叠加，说明美国关键基础设施的单点脆弱已从假设变成可观测的常态；FAA此前刚把AI流量建议扩展到全美空域，而空管工会未被纳入，技术升级与人力协商的脱节正是风险敞口。停飞本身会解除，但“谁在为冗余付费”这个问题不会。</summary>
-  </entry>
-  <entry>
-    <title>第010期 · 2026-11-13</title>
-    <link href="https://anding99.github.io/zixun/2026-11-13.html"/>
-    <id>https://anding99.github.io/zixun/2026-11-13.html</id>
-    <updated>2026-11-13T07:30:00+08:00</updated>
-    <summary type="html">今天最该记住的一件事：黄仁勋辞去英伟达CEO，把AI芯片的供应安全从技术问题变成了人事与国安问题。他因婚外情对象被指为中国间谍而离任，股价盘中一度跌13%，国会正推动收紧对华芯片准入，白宫甚至在讨论撤换商务部长。这意味着英伟达的客户下单节奏、HBM4认证与对华出口许可都进入不确定期，AI资本开支的故事第一次被治理风险而非需求风险打断。</summary>
   </entry>
 </feed>
