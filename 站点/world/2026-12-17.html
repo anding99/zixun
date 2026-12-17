@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>世界课 · 第042课 · 超市货架空了，是抢的人太多，还是怕的人太多？</title>
+<meta name="description" content="超市货架空了，是抢的人太多，还是怕的人太多？">
+<meta property="og:title" content="世界课 · 第042课 · 超市货架空了，是抢的人太多，还是怕的人太多？">
+<style>
+:root{
+  --paper:#f5f1e6; --paper2:#faf7ee; --ink:#1b1a17; --ink2:#3d3a33;
+  --muted:#7a7365; --rule:#dbd2bd; --accent:#24405e; --warm:#a9502c; --soft:#e9e1cf;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC",Georgia,serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+  --mono:"Cascadia Mono",Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.9;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;
+  background:radial-gradient(900px 420px at 12% -8%,rgba(36,64,94,.07),transparent 70%),
+             radial-gradient(700px 380px at 95% 4%,rgba(169,80,44,.05),transparent 70%);
+}
+a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+::selection{background:var(--accent);color:#fff}
+
+.wrap{max-width:760px;margin:0 auto;padding:0 26px;position:relative;z-index:1}
+
+.topbar{border-bottom:1px solid var(--rule);background:rgba(245,241,230,.86);backdrop-filter:blur(8px);position:sticky;top:0;z-index:10}
+.topbar .in{max-width:760px;margin:0 auto;padding:10px 26px;display:flex;gap:14px;align-items:baseline;font-size:12px;color:var(--muted);letter-spacing:.06em}
+.topbar b{font-family:var(--serif);font-size:14px;letter-spacing:.24em;color:var(--ink)}
+.topbar .sp{flex:1}
+
+header.mast{padding:56px 0 26px}
+.eyebrow{font-family:var(--mono);font-size:10px;letter-spacing:.24em;color:var(--muted);text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.eyebrow::after{content:"";flex:1;height:1px;background:var(--rule)}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(34px,6vw,52px);letter-spacing:.06em;line-height:1.1;margin:14px 0 6px}
+.sub{font-size:13px;color:var(--muted);letter-spacing:.22em}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;margin-top:22px;padding-top:14px;border-top:2px solid var(--ink);font-size:12.5px;color:var(--ink2)}
+.meta .no{font-family:var(--mono);color:var(--warm);letter-spacing:.1em}
+.meta .week{margin-left:auto;color:var(--muted)}
+
+.weekbar{margin:26px 0 0;padding:10px 14px;background:var(--soft);border-left:3px solid var(--warm);font-size:13px;color:var(--ink2)}
+.weekbar b{font-family:var(--serif);font-size:15px;letter-spacing:.06em}
+
+.question{padding:44px 0 10px}
+.q-label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--warm);text-transform:uppercase}
+.question h2{font-family:var(--serif);font-weight:900;font-size:clamp(26px,4.2vw,36px);line-height:1.45;margin:12px 0 0;letter-spacing:.01em}
+.answer{font-family:var(--serif);font-size:18px;line-height:2;color:var(--ink2);margin:22px 0 0;padding-left:18px;border-left:2px solid var(--accent)}
+.answer b{color:var(--ink)}
+
+section{padding-top:38px}
+h3.label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--warm);text-transform:uppercase;margin:0 0 10px;display:flex;align-items:center;gap:10px}
+h3.label::after{content:"";flex:1;height:1px;background:var(--rule)}
+h2.title{font-family:var(--serif);font-size:26px;line-height:1.5;margin:0 0 18px;font-weight:700}
+.body p{font-family:var(--serif);font-size:17px;line-height:2.05;margin:0 0 18px;text-align:justify}
+.dropcap{float:left;font-size:3.2em;line-height:.9;padding:8px 12px 0 0;color:var(--warm);font-weight:700}
+.body b{font-weight:700}
+
+.pull{margin:26px 0;padding:18px 20px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);font-family:var(--serif);font-size:19px;line-height:1.9;color:var(--ink);text-align:center}
+
+.counter{margin-top:22px;padding:18px 20px;border:1px solid var(--rule);background:var(--paper2);font-size:14px;line-height:1.9;color:var(--ink2)}
+.counter b{font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--warm);display:block;margin-bottom:6px}
+
+.world{margin-top:38px;padding:24px 0 8px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.world .w-label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--warm);text-transform:uppercase;display:flex;gap:10px;align-items:center}
+.world .w-label .date{color:var(--muted);letter-spacing:.1em}
+.world h3{font-family:var(--serif);font-size:23px;line-height:1.55;margin:10px 0 14px;font-weight:700}
+.world p{font-family:var(--serif);font-size:16.5px;line-height:2;margin:0 0 14px;text-align:justify;color:var(--ink2)}
+.world p b{color:var(--ink)}
+.world .miss{margin-top:16px;padding:12px 15px;background:var(--paper2);border-left:2px solid var(--warm);font-size:14px;line-height:1.85;color:var(--ink2)}
+.world .miss b{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--warm);display:block;margin-bottom:4px}
+
+.kid{margin-top:34px;padding:24px 24px 20px;background:var(--accent);color:#f4efe2;border-radius:2px}
+.kid .k-label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:#c9b48f;text-transform:uppercase}
+.kid h3{font-family:var(--serif);font-size:22px;margin:8px 0 14px;color:#fff;font-weight:700}
+.kid ol{margin:0;padding-left:20px;font-family:var(--serif);font-size:16.5px;line-height:1.95}
+.kid li{margin-bottom:10px}
+.kid .exp{margin-top:16px;padding-top:14px;border-top:1px solid rgba(244,239,226,.28);font-size:13.5px;color:#e4d8bf}
+.kid .exp b{color:#f0c9a8}
+
+.reading ul{list-style:none;margin:0;padding:0}
+.reading li{padding:14px 0;border-bottom:1px solid var(--rule)}
+.reading .out{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--warm);text-transform:uppercase}
+.reading .rt{font-family:var(--serif);font-size:17px;display:block;margin:3px 0 2px}
+.reading .rn{font-size:12.5px;color:var(--muted);line-height:1.7}
+
+.threads{margin-top:34px;padding-top:20px;border-top:2px solid var(--ink)}
+.threads h3{font-family:var(--serif);font-size:18px;margin:0 0 12px}
+.threads li{font-size:13.5px;color:var(--ink2);margin-bottom:8px;padding-left:16px;position:relative;line-height:1.75}
+.threads li::before{content:"○";position:absolute;left:0;top:2px;color:var(--warm);font-size:9px}
+.threads ul{list-style:none;margin:0;padding:0}
+
+footer{margin-top:56px;padding:22px 0 46px;border-top:1px solid var(--rule);font-size:12px;color:var(--muted);line-height:1.9}
+footer .fine{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+@media(max-width:640px){
+  .wrap{padding:0 18px}
+  header.mast{padding-top:36px}
+  .answer{font-size:16.5px}
+  .body p{font-size:16px}
+  .dropcap{font-size:2.4em;padding:4px 8px 0 0}
+  .kid{padding:20px 18px}
+  .meta .week{margin-left:0;width:100%}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff}
+  .kid{background:#eee;color:#000}
+  .kid h3,.kid li,.kid .exp{color:#000}
+}
+.arch{max-width:760px;margin:0 auto;padding:0 26px 60px}
+.arch a{display:block;padding:18px 0;border-bottom:1px solid var(--rule);border-left:none}
+.arch a:hover{background:var(--paper2)}
+.arch .d{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.08em}
+.arch .q{font-family:var(--serif);font-size:19px;line-height:1.6;margin:4px 0 2px;color:var(--ink)}
+.arch .t{font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body><div class="topbar"><div class="in">
+  <b>世界课</b><span>每日一课</span><span class="sp"></span>
+  <a href="2026-12-16.html">← 上一课</a><span></span><a href="archive.html">往期</a>
+  <span>第 042 课</span><span>2026-12-17</span>
+</div></div><div class="wrap">
+<header class="mast">
+  <div class="eyebrow"><span>WORLD LESSONS · FOR A CURIOUS NINE-YEAR-OLD</span></div>
+  <h1>世界课</h1>
+  <div class="sub">给 父 与 子 的 每 日 一 课</div>
+  <div class="meta">
+    <span>2026-12-17　星期四</span>
+    <span class="no">第 042 课</span>
+    <span>约 8 分钟</span>
+    <span class="week">第 07 周 · 概率</span>
+  </div>
+  <div class="weekbar"><b>本周主题：概率</b>　世界是按概率运行的，不是按因果。这一周，我们练习用概率而不是故事去理解事情。</div>
+</header>
+<div class="question">
+  <div class="q-label">今日一问 · Thursday , 科学</div>
+  <h2>超市货架空了，是抢的人太多，还是怕的人太多？</h2>
+  <p class="answer">两者互为因果，但真正让货架空掉的往往不是“抢”本身，而是“怕”的同步。恐慌性购买不需要每个人买很多，只需要足够多的人在同一个时间窗口里把“平时不买、现在多买”叠加起来。不显然的机制是：供应链按历史平均需求配货，而恐慌把需求曲线在时间上压缩成尖峰，尖峰超过缓冲库存，补货又受物流节奏限制，于是短期的“怕”被放大成真实的“缺”。</p>
+</div>
+<section>
+  <h3 class="label">科学 · Science</h3>
+  <h2 class="title">恐慌不是情绪，是会自我实现的概率</h2>
+  <div class="body"><p>2026年12月17日，澳大利亚政府呼吁民众“只买需要的”，以应对网络攻击造成的供应紧张。此前Woolworths线上服务中断，公司市值一度蒸发逾70亿澳元。官方措辞很谨慎：供应链“被拉紧”，但并未说物资真的不够。同一周，新西兰也建议民众储备必需品，英国和加拿大此前已有类似提醒。把这些放在一起看，一个值得注意的事实是：短缺的叙事往往先于短缺本身出现，而叙事一旦扩散，就会改变人们的下单行为。</p><p>机制在于需求的时间分布。超市的补货模型建立在“每天大致卖多少”的历史均值上，货架和仓库是缓冲垫。平时每人买一袋米，分散在三十天里，系统从容运转；一旦足够多的人在同一周里把“下个月要买的”提前买走，需求曲线就被压成一个尖峰。尖峰本身不增加总量，却会瞬间击穿缓冲。更关键的是反馈：有人看到空货架，就买得更多；买得更多，货架更空。怕，于是成了缺货的原因之一。</p><p>一个常见例子是疫情初期的卫生纸。它并非易腐品，产能也并不紧张，但“别人都在买”的信号让每个家庭多囤几提，几周内就把零售端的库存抽干。澳大利亚这次的情形类似：网络攻击让线上渠道不稳，人们转向线下并提前采购，短缺感被社交媒体放大。可以做一个粗算：若平时只有5%的家庭提前采购，影响有限；若这个比例升到30%，且每家多买两周的量，零售端就会出现肉眼可见的空架。</p><p>但边界也要说清：恐慌购买不能解释一切。如果攻击真的破坏了仓储、支付或物流系统，那么短缺是物理性的，与情绪无关；如果某类商品本来就依赖单一进口渠道，那么即使没人抢，也可能缺货。反过来，恐慌也未必总是坏事——适度的提前储备能提高家庭韧性。真正需要区分的是：短缺来自“总量不足”，还是来自“时间错配”与“信息不对称”。把两者混为一谈，就会误判该补货还是该安抚。</p><p>推论是：面对不确定性，最有效的干预往往不是增加总量，而是降低同步性。政府说“只买需要的”，本质是在给需求曲线降峰；透明的库存与补货信息，是在打断“空架—恐慌—更空”的反馈回路。对个人而言，判断一次抢购是否理性，可以问三个问题：这东西我真的会用完吗？短缺是总量问题还是时间问题？我的购买会不会让别人的判断更糟？概率思维在这里不是算得多准，而是看清自己的行为如何改变别人的概率。</p></div>
+  <div class="pull">短缺常常不是东西不够，而是足够多的人在同一周里同时相信它不够。</div>
+  <div class="counter"><b>反方 · 最强的那个版本</b>反方会说：把短缺归因于“恐慌”是在替企业和政府开脱。如果仓储、支付和物流系统真的被攻破，货架空了就是物理性短缺，喊“别抢”只是把责任推给消费者。这个反驳有力，因为恐慌叙事容易被用来掩盖基础设施的脆弱。更稳妥的立场是：先区分总量不足与时间错配，再谈情绪；在证据不足时，不应默认是民众的错。</div>
+</section>
+<section class="world">
+  <div class="w-label"><span>World Watch · 世界观察</span><span class="date">2026-12-17</span></div>
+  <h3>当网络攻击变成货架问题</h3>
+  <p>12月17日，澳大利亚政府呼吁民众“只买需要的”，以缓解网络攻击后的供应紧张。Woolworths线上服务中断，市值一度蒸发逾70亿澳元；新西兰同日建议民众储备必需品，英国和加拿大此前也有类似提醒。事件的核心不是某一种商品断供，而是数字基础设施受扰后，零售与物流的节奏被打乱。</p><p>机制是：现代供应链高度依赖线上订单、支付与仓储系统。一旦这些环节不稳，需求会从线上挤向线下，并在时间上集中。政府喊话“别抢”，其实是在给需求曲线降峰；企业修复系统，是在恢复缓冲。两者缺一不可，因为恐慌本身会制造真实的短缺。</p><p>被忽略的是：这类事件的伤害往往不在攻击当天，而在信任的缓慢流失。民众开始怀疑系统是否可靠，企业开始怀疑备份是否够用，监管开始追问责任归属。真正稀缺的不是卫生纸，而是“系统会正常运转”的预期。</p>
+  <div class="miss"><b>被忽略的一点</b>它提醒我们，安全事件很少只停留在技术层。一次攻击可以经由支付、物流和情绪，传导成货架上的空位。理解世界，需要看到这条从代码到超市的链条。</div>
+</section>
+<section class="kid">
+  <div class="k-label">For a nine-year-old · 今晚可以问的三个问题</div>
+  <h3>不用讲道理，只问他怎么看</h3>
+  <ol><li>如果全班同学同时决定明天多带一瓶水，教室里会发生什么？</li><li>你觉得超市怎么知道明天该进多少货？它猜错了会怎样？</li><li>有没有一次你因为别人都在买，也跟着买了其实不太需要的东西？</li></ol>
+  <div class="exp"><b>一个五分钟的小实验</b>：拿一盒糖，全家约定每人每天只能拿一颗。第一天大家照做，第二天改成“今天可以多拿”，记录糖盒还剩多少，看看“提前拿”怎样让后面变空。</div>
+</section>
+<section class="reading"><h3 class="label">Read · 延伸</h3><ul><li>
+      <span class="out">The Guardian</span>
+      <a class="rt" href="https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services" target="_blank" rel="noopener">Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks</a>
+      <span class="rn">官方喊话与市场反应的现场记录，适合看“叙事先于短缺”。</span>
+    </li><li>
+      <span class="out">CNA</span>
+      <a class="rt" href="https://www.channelnewsasia.com/world/new-zealand-stockpile-essentials-amid-cyberattacks-6722006" target="_blank" rel="noopener">New Zealand advises citizens to stock up on essentials amid spike in cyberattacks</a>
+      <span class="rn">同一周多国同步提醒，说明这是区域性现象而非孤例。</span>
+    </li><li>
+      <span class="out">书</span>
+      <a class="rt" href="#" target="_blank" rel="noopener">《思考，快与慢》</a>
+      <span class="rn">关于可得性启发与群体判断的经典，可对照“看到空架就多买”。</span>
+    </li></ul></section>
+<div class="threads"><h3>长期线索 · 值得盯几年</h3><ul><li>网络攻击后的供应链韧性：各国是否会把“只买需要的”变成常态化的储备与备份机制，而非一次性喊话。</li><li>恐慌购买的信息治理：政府与零售商的库存透明度，能否打断“空架—恐慌—更空”的反馈回路。</li><li>数字基础设施与日常生活的耦合：支付、物流、仓储系统受扰时，社会信任的恢复速度有多快。</li></ul></div>
+<footer><div class="fine">
+    <span>世界课 · 第 042 课 · 2026-12-17</span>
+    <span>事实 / 推断 / 猜测，三种语气已尽量分开。不构成任何建议。</span>
+  </div></footer>
+</div></body></html>
