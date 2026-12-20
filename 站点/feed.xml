@@ -5,8 +5,15 @@
   <link href="https://anding99.github.io/zixun/feed.xml" rel="self"/>
   <link href="https://anding99.github.io/zixun/"/>
   <id>https://anding99.github.io/zixun/</id>
-  <updated>2026-12-19T04:56:33+00:00</updated>
+  <updated>2026-12-20T02:02:09+00:00</updated>
   <author><name>个人情报台</name></author>
+  <entry>
+    <title>第046期 · 2026-12-20</title>
+    <link href="https://anding99.github.io/zixun/2026-12-20.html"/>
+    <id>https://anding99.github.io/zixun/2026-12-20.html</id>
+    <updated>2026-12-20T07:30:00+08:00</updated>
+    <summary type="html">今天最该记住的是：中东战事正在从战场交火转向问责与反制两条线同时收紧。以色列炮火误击联合国阵地致四名尼泊尔维和人员死亡，叙利亚与尼泊尔要求追责，伊朗则警告美国若恢复交战将面临更大风险；以色列国内反政府抗议转为暴力，前总理内塔尼亚胡呼吁推翻现政府。与此同时，日本通过新版安保三文书、五年防卫费约66兆3000亿日元，美国务院表态支持，东亚安全框架正在被重新定价。</summary>
+  </entry>
   <entry>
     <title>第045期 · 2026-12-19</title>
     <link href="https://anding99.github.io/zixun/2026-12-19.html"/>
@@ -209,12 +216,5 @@
     <id>https://anding99.github.io/zixun/2026-11-20.html</id>
     <updated>2026-11-20T07:30:00+08:00</updated>
     <summary type="html">今天最该记住的一件事：美国对华AI芯片管制已从行政裁量进入国会公开披露与州级刑事调查并行的执法阶段，这意味着出口管制不再是可谈判的政策工具，而是带有政治问责属性的法律程序。众院委员会公开近90万颗芯片的许可申请名单，加州对英伟达启动调查，同时白宫考虑强制美企披露使用中国AI的情况——三条线共同把企业合规从“能否拿到许可”变成“是否被记录在案”。对市场而言，英伟达的中国收入折价不再只取决于白宫，还取决于国会名单和州检察官的传票。</summary>
-  </entry>
-  <entry>
-    <title>第016期 · 2026-11-19</title>
-    <link href="https://anding99.github.io/zixun/2026-11-19.html"/>
-    <id>https://anding99.github.io/zixun/2026-11-19.html</id>
-    <updated>2026-11-19T07:30:00+08:00</updated>
-    <summary type="html">今天最该记住的是：AI资本竞赛已进入“定价—管制—执法”三线并行的新阶段，市场对算力资产的定价开始与出口管制风险直接挂钩。Anthropic以83美元定价、募资813亿美元上市，估值约1.4万亿至1.5万亿美元，但同日美股仍下跌，说明巨额IPO不再自动等于风险偏好回升。与此同时，美国众院委员会就微软拟向字节跳动提供OpenAI模型的报道要求简报，华为刑事案进入陪审团审议，显示AI与技术的跨境流动正被国会和司法渠道同时收紧。</summary>
   </entry>
 </feed>
