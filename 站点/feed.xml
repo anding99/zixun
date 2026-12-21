@@ -5,8 +5,15 @@
   <link href="https://anding99.github.io/zixun/feed.xml" rel="self"/>
   <link href="https://anding99.github.io/zixun/"/>
   <id>https://anding99.github.io/zixun/</id>
-  <updated>2026-12-20T04:46:16+00:00</updated>
+  <updated>2026-12-21T02:24:32+00:00</updated>
   <author><name>个人情报台</name></author>
+  <entry>
+    <title>第047期 · 2026-12-21</title>
+    <link href="https://anding99.github.io/zixun/2026-12-21.html"/>
+    <id>https://anding99.github.io/zixun/2026-12-21.html</id>
+    <updated>2026-12-21T07:30:00+08:00</updated>
+    <summary type="html">今天最该记住的是：马来西亚执政联盟的支柱政党国民阵线宣布撤回对总理安瓦尔的支持，并让所有部长与副部长辞职，团结政府的存续进入倒计时。与此同时，美国参议院通过芯片出口管制法案，把先进芯片的出口审批权向国会手中收拢；中东的袭击推高油价，伊朗与以色列方向的伤亡数字被真主党领导人公开。三条线索共同指向一个判断：2026年末的政治与供应链风险正在从预期变成可执行的制度动作，市场对通胀与英伟达的担忧并非情绪，而是对政策落地节奏的定价。</summary>
+  </entry>
   <entry>
     <title>第046期 · 2026-12-20</title>
     <link href="https://anding99.github.io/zixun/2026-12-20.html"/>
@@ -209,12 +216,5 @@
     <id>https://anding99.github.io/zixun/2026-11-21.html</id>
     <updated>2026-11-21T07:30:00+08:00</updated>
     <summary type="html">今天最该记住的一件事：AI叙事的定价权已从公司董事会转向市场与执法两端，Anthropic上市未能止住科技股抛售，纳指回吐全年涨幅，而华盛顿把算力竞争升级为出口管制与数据中心外迁惩罚。这意味着资本开支的可持续性不再由企业单方叙事决定，而由股价、电力与许可证共同裁决。</summary>
-  </entry>
-  <entry>
-    <title>第017期 · 2026-11-20</title>
-    <link href="https://anding99.github.io/zixun/2026-11-20.html"/>
-    <id>https://anding99.github.io/zixun/2026-11-20.html</id>
-    <updated>2026-11-20T07:30:00+08:00</updated>
-    <summary type="html">今天最该记住的一件事：美国对华AI芯片管制已从行政裁量进入国会公开披露与州级刑事调查并行的执法阶段，这意味着出口管制不再是可谈判的政策工具，而是带有政治问责属性的法律程序。众院委员会公开近90万颗芯片的许可申请名单，加州对英伟达启动调查，同时白宫考虑强制美企披露使用中国AI的情况——三条线共同把企业合规从“能否拿到许可”变成“是否被记录在案”。对市场而言，英伟达的中国收入折价不再只取决于白宫，还取决于国会名单和州检察官的传票。</summary>
   </entry>
 </feed>
