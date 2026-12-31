@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-31",
+  "weekday": "星期四",
+  "issue": 57,
+  "edition": "晨刊",
+  "generated_at": "2026-12-31T11:46:00+08:00",
+  "tagline": "一个人读的全球情报简报",
+  "lede": "今天的自动写稿没有完成，这是一份由原始标题生成的降级版：只保留事实与链接，不做分析。完整版会在下一次成功运行时恢复。",
+  "editor_note": "降级版：只列出过去 40 小时里最重要的国际报道，按时间排序。",
+  "brief": [
+    "SCMP：Cold front to sweep Hong Kong overnight on New Year’s E",
+    "CNA：YG Entertainment to debut a new K-pop girl group and boy",
+    "中央社：日本提防風雪亂新年交通 新潟1天降雪恐達1公尺",
+    "CNA：HSA investigating local supply of 'herbal' cream for bab",
+    "SCMP：Panama ex-president gets 10-year jail term in bribery s"
+  ],
+  "ticker": [],
+  "top": [
+    {
+      "kicker": "要闻",
+      "title": "Cold front to sweep Hong Kong overnight on New Year’s Eve, bringing 16-degree Celsius low",
+      "summary": "Hong Kong temperatures are expected to fall noticeably overnight on New Year’s Eve as a cold front sweeps across the coast of southern China, the city’s forecas",
+      "points": [],
+      "source": {
+        "name": "SCMP",
+        "url": "https://www.scmp.com/news/hong-kong/society/article/3379882/cold-front-sweep-hong-kong-overnight-new-years-eve-bringing-16-degree-low"
+      },
+      "status": "原始报道"
+    },
+    {
+      "kicker": "要闻",
+      "title": "YG Entertainment to debut a new K-pop girl group and boy group in 2027",
+      "summary": "On Wednesday (Dec 30), South Korean agency YG Entertainment said that it would debut a new girl group and a new boy group in 2027.",
+      "points": [],
+      "source": {
+        "name": "CNA",
+        "url": "https://www.channelnewsasia.com/lifestyle/entertainment/yg-entertainment-new-k-pop-groups-2027-6744126"
+      },
+      "status": "原始报道"
+    },
+    {
+      "kicker": "要闻",
+      "title": "日本提防風雪亂新年交通 新潟1天降雪恐達1公尺",
+      "summary": "（中央社東京31日綜合外電報導）日本氣象廳預測，大範圍地區在元旦起估計會遭遇惡劣天氣，日本海一側為主的地區有望下大雪。由於北海道與東北地區恐出現暴風雪，氣象廳呼籲民眾留意天氣對交通的影響。",
+      "points": [],
+      "source": {
+        "name": "中央社",
+        "url": "https://www.cna.com.tw/news/aopl/202612310082.aspx"
+      },
+      "status": "原始报道"
+    }
+  ],
+  "regions": [],
+  "signals": [],
+  "sections": [
+    {
+      "no": "01",
+      "name": "今日要闻",
+      "intro": "按发布时间排序的原始报道。",
+      "items": [
+        {
+          "title": "Cold front to sweep Hong Kong overnight on New Year’s Eve, bringing 16-degree Celsius low",
+          "text": "Hong Kong temperatures are expected to fall noticeably overnight on New Year’s Eve as a cold front sweeps across the coast of southern China, the city’s forecaster has said. The Ho",
+          "tag": "SCMP",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/hong-kong/society/article/3379882/cold-front-sweep-hong-kong-overnight-new-years-eve-bringing-16-degree-low"
+          }
+        },
+        {
+          "title": "YG Entertainment to debut a new K-pop girl group and boy group in 2027",
+          "text": "On Wednesday (Dec 30), South Korean agency YG Entertainment said that it would debut a new girl group and a new boy group in 2027.",
+          "tag": "CNA",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/lifestyle/entertainment/yg-entertainment-new-k-pop-groups-2027-6744126"
+          }
+        },
+        {
+          "title": "日本提防風雪亂新年交通 新潟1天降雪恐達1公尺",
+          "text": "（中央社東京31日綜合外電報導）日本氣象廳預測，大範圍地區在元旦起估計會遭遇惡劣天氣，日本海一側為主的地區有望下大雪。由於北海道與東北地區恐出現暴風雪，氣象廳呼籲民眾留意天氣對交通的影響。",
+          "tag": "中央社",
+          "source": {
+            "name": "中央社",
+            "url": "https://www.cna.com.tw/news/aopl/202612310082.aspx"
+          }
+        },
+        {
+          "title": "HSA investigating local supply of 'herbal' cream for babies and young children found to contain potent steroid",
+          "text": "Authorities were alerted to the cream, known as Bi Kang Qing Ying You Er Cao Ben Yi Jun Ru Gao, after a doctor became suspicious of how quickly it improved a 21-month-old toddler's",
+          "tag": "CNA",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/singapore/hsa-warning-steroid-cream-babies-young-children-6744056"
+          }
+        },
+        {
+          "title": "Panama ex-president gets 10-year jail term in bribery scandal, but avoids prison",
+          "text": "A Panamanian court convicted former president Ricardo Martinelli of money laundering and sentenced him to 10 years in prison over millions of dollars in bribes paid by Brazilian co",
+          "tag": "SCMP",
+          "source": {
+            "name": "SCMP",
+            "url": "https://www.scmp.com/news/world/americas/article/3379879/panama-ex-president-gets-10-year-jail-term-bribery-scandal-avoids-prison"
+          }
+        },
+        {
+          "title": "This dad of three who lost account manager job now hosts S$100 dinners serving Palestinian food in HDB flat",
+          "text": "Ala' Ayoub celebrates his Palestinian heritage with 12-dish feasts. His private diner is almost fully booked till March.",
+          "tag": "CNA",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/lifestyle/dining/dinners-simei-hdb-palestinian-table-sg-6743981"
+          }
+        },
+        {
+          "title": "From Narnia to Spaceballs, here are 32 of the most anticipated movies of 2027",
+          "text": "2027 will see the release of a Spaceballs sequel, a fifth Shrek movie and more.",
+          "tag": "CNA",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/lifestyle/entertainment/upcoming-movies-2027-6744026"
+          }
+        },
+        {
+          "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+          "text": "",
+          "tag": "CNA",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/business/trump-signs-legislation-ban-chinese-cars-through-least-2042-6744106"
+          }
+        },
+        {
+          "title": "Israeli president condemns racist attacks against Arab minority",
+          "text": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
+          "tag": "Al Jazeera",
+          "source": {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss"
+          }
+        },
+        {
+          "title": "Thomson Medical hit by cybersecurity incident involving IT systems",
+          "text": "All hospital operations and patient care remain unaffected, Thomson Medical said, adding that it is taking steps to strengthen its cybersecurity measures.",
+          "tag": "CNA",
+          "source": {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/singapore/thomson-medical-cybersecurity-incident-it-systems-6744071"
+          }
+        }
+      ]
+    }
+  ],
+  "analysis": [],
+  "personal": [],
+  "threads": [],
+  "numbers": {
+    "rows": [],
+    "note": "降级版不含行情数据。"
+  },
+  "calendar": [],
+  "reading": [
+    {
+      "title": "Cold front to sweep Hong Kong overnight on New Year’s Eve, bringing 16-degree Celsius low",
+      "outlet": "SCMP",
+      "note": "Hong Kong temperatures are expected to fall noticeably overnight on New Year’s Eve as a cold front s",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379882/cold-front-sweep-hong-kong-overnight-new-years-eve-bringing-16-degree-low"
+    },
+    {
+      "title": "YG Entertainment to debut a new K-pop girl group and boy group in 2027",
+      "outlet": "CNA",
+      "note": "On Wednesday (Dec 30), South Korean agency YG Entertainment said that it would debut a new girl grou",
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/yg-entertainment-new-k-pop-groups-2027-6744126"
+    },
+    {
+      "title": "日本提防風雪亂新年交通 新潟1天降雪恐達1公尺",
+      "outlet": "中央社",
+      "note": "（中央社東京31日綜合外電報導）日本氣象廳預測，大範圍地區在元旦起估計會遭遇惡劣天氣，日本海一側為主的地區有望下大雪。由於北海道與東北地區恐出現暴風雪，氣象廳呼籲民眾留意天氣對交通的影響。",
+      "url": "https://www.cna.com.tw/news/aopl/202612310082.aspx"
+    },
+    {
+      "title": "HSA investigating local supply of 'herbal' cream for babies and young children found to contain potent steroid",
+      "outlet": "CNA",
+      "note": "Authorities were alerted to the cream, known as Bi Kang Qing Ying You Er Cao Ben Yi Jun Ru Gao, afte",
+      "url": "https://www.channelnewsasia.com/singapore/hsa-warning-steroid-cream-babies-young-children-6744056"
+    }
+  ],
+  "sources": [
+    "Al Jazeera",
+    "CNA",
+    "SCMP",
+    "中央社"
+  ]
+}
