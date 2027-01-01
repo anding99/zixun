@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>世界课 · 第057课 · 为什么越是被禁止的选择，反而越让人惦记？</title>
+<meta name="description" content="为什么越是被禁止的选择，反而越让人惦记？">
+<meta property="og:title" content="世界课 · 第057课 · 为什么越是被禁止的选择，反而越让人惦记？">
+<style>
+:root{
+  --paper:#f5f1e6; --paper2:#faf7ee; --ink:#1b1a17; --ink2:#3d3a33;
+  --muted:#7a7365; --rule:#dbd2bd; --accent:#24405e; --warm:#a9502c; --soft:#e9e1cf;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC",Georgia,serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+  --mono:"Cascadia Mono",Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.9;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;
+  background:radial-gradient(900px 420px at 12% -8%,rgba(36,64,94,.07),transparent 70%),
+             radial-gradient(700px 380px at 95% 4%,rgba(169,80,44,.05),transparent 70%);
+}
+a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+::selection{background:var(--accent);color:#fff}
+
+.wrap{max-width:760px;margin:0 auto;padding:0 26px;position:relative;z-index:1}
+
+.topbar{border-bottom:1px solid var(--rule);background:rgba(245,241,230,.86);backdrop-filter:blur(8px);position:sticky;top:0;z-index:10}
+.topbar .in{max-width:760px;margin:0 auto;padding:10px 26px;display:flex;gap:14px;align-items:baseline;font-size:12px;color:var(--muted);letter-spacing:.06em}
+.topbar b{font-family:var(--serif);font-size:14px;letter-spacing:.24em;color:var(--ink)}
+.topbar .sp{flex:1}
+
+header.mast{padding:56px 0 26px}
+.eyebrow{font-family:var(--mono);font-size:10px;letter-spacing:.24em;color:var(--muted);text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.eyebrow::after{content:"";flex:1;height:1px;background:var(--rule)}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(34px,6vw,52px);letter-spacing:.06em;line-height:1.1;margin:14px 0 6px}
+.sub{font-size:13px;color:var(--muted);letter-spacing:.22em}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;margin-top:22px;padding-top:14px;border-top:2px solid var(--ink);font-size:12.5px;color:var(--ink2)}
+.meta .no{font-family:var(--mono);color:var(--warm);letter-spacing:.1em}
+.meta .week{margin-left:auto;color:var(--muted)}
+
+.weekbar{margin:26px 0 0;padding:10px 14px;background:var(--soft);border-left:3px solid var(--warm);font-size:13px;color:var(--ink2)}
+.weekbar b{font-family:var(--serif);font-size:15px;letter-spacing:.06em}
+
+.question{padding:44px 0 10px}
+.q-label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--warm);text-transform:uppercase}
+.question h2{font-family:var(--serif);font-weight:900;font-size:clamp(26px,4.2vw,36px);line-height:1.45;margin:12px 0 0;letter-spacing:.01em}
+.answer{font-family:var(--serif);font-size:18px;line-height:2;color:var(--ink2);margin:22px 0 0;padding-left:18px;border-left:2px solid var(--accent)}
+.answer b{color:var(--ink)}
+
+section{padding-top:38px}
+h3.label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--warm);text-transform:uppercase;margin:0 0 10px;display:flex;align-items:center;gap:10px}
+h3.label::after{content:"";flex:1;height:1px;background:var(--rule)}
+h2.title{font-family:var(--serif);font-size:26px;line-height:1.5;margin:0 0 18px;font-weight:700}
+.body p{font-family:var(--serif);font-size:17px;line-height:2.05;margin:0 0 18px;text-align:justify}
+.dropcap{float:left;font-size:3.2em;line-height:.9;padding:8px 12px 0 0;color:var(--warm);font-weight:700}
+.body b{font-weight:700}
+
+.pull{margin:26px 0;padding:18px 20px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);font-family:var(--serif);font-size:19px;line-height:1.9;color:var(--ink);text-align:center}
+
+.counter{margin-top:22px;padding:18px 20px;border:1px solid var(--rule);background:var(--paper2);font-size:14px;line-height:1.9;color:var(--ink2)}
+.counter b{font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--warm);display:block;margin-bottom:6px}
+
+.world{margin-top:38px;padding:24px 0 8px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.world .w-label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--warm);text-transform:uppercase;display:flex;gap:10px;align-items:center}
+.world .w-label .date{color:var(--muted);letter-spacing:.1em}
+.world h3{font-family:var(--serif);font-size:23px;line-height:1.55;margin:10px 0 14px;font-weight:700}
+.world p{font-family:var(--serif);font-size:16.5px;line-height:2;margin:0 0 14px;text-align:justify;color:var(--ink2)}
+.world p b{color:var(--ink)}
+.world .miss{margin-top:16px;padding:12px 15px;background:var(--paper2);border-left:2px solid var(--warm);font-size:14px;line-height:1.85;color:var(--ink2)}
+.world .miss b{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--warm);display:block;margin-bottom:4px}
+
+.kid{margin-top:34px;padding:24px 24px 20px;background:var(--accent);color:#f4efe2;border-radius:2px}
+.kid .k-label{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:#c9b48f;text-transform:uppercase}
+.kid h3{font-family:var(--serif);font-size:22px;margin:8px 0 14px;color:#fff;font-weight:700}
+.kid ol{margin:0;padding-left:20px;font-family:var(--serif);font-size:16.5px;line-height:1.95}
+.kid li{margin-bottom:10px}
+.kid .exp{margin-top:16px;padding-top:14px;border-top:1px solid rgba(244,239,226,.28);font-size:13.5px;color:#e4d8bf}
+.kid .exp b{color:#f0c9a8}
+
+.reading ul{list-style:none;margin:0;padding:0}
+.reading li{padding:14px 0;border-bottom:1px solid var(--rule)}
+.reading .out{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--warm);text-transform:uppercase}
+.reading .rt{font-family:var(--serif);font-size:17px;display:block;margin:3px 0 2px}
+.reading .rn{font-size:12.5px;color:var(--muted);line-height:1.7}
+
+.threads{margin-top:34px;padding-top:20px;border-top:2px solid var(--ink)}
+.threads h3{font-family:var(--serif);font-size:18px;margin:0 0 12px}
+.threads li{font-size:13.5px;color:var(--ink2);margin-bottom:8px;padding-left:16px;position:relative;line-height:1.75}
+.threads li::before{content:"○";position:absolute;left:0;top:2px;color:var(--warm);font-size:9px}
+.threads ul{list-style:none;margin:0;padding:0}
+
+footer{margin-top:56px;padding:22px 0 46px;border-top:1px solid var(--rule);font-size:12px;color:var(--muted);line-height:1.9}
+footer .fine{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+@media(max-width:640px){
+  .wrap{padding:0 18px}
+  header.mast{padding-top:36px}
+  .answer{font-size:16.5px}
+  .body p{font-size:16px}
+  .dropcap{font-size:2.4em;padding:4px 8px 0 0}
+  .kid{padding:20px 18px}
+  .meta .week{margin-left:0;width:100%}
+}
+@media print{
+  .topbar{display:none}
+  body{background:#fff}
+  .kid{background:#eee;color:#000}
+  .kid h3,.kid li,.kid .exp{color:#000}
+}
+.arch{max-width:760px;margin:0 auto;padding:0 26px 60px}
+.arch a{display:block;padding:18px 0;border-bottom:1px solid var(--rule);border-left:none}
+.arch a:hover{background:var(--paper2)}
+.arch .d{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.08em}
+.arch .q{font-family:var(--serif);font-size:19px;line-height:1.6;margin:4px 0 2px;color:var(--ink)}
+.arch .t{font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body><div class="topbar"><div class="in">
+  <b>世界课</b><span>每日一课</span><span class="sp"></span>
+  <a href="2026-12-31.html">← 上一课</a><span></span><a href="archive.html">往期</a>
+  <span>第 057 课</span><span>2027-01-01</span>
+</div></div><div class="wrap">
+<header class="mast">
+  <div class="eyebrow"><span>WORLD LESSONS · FOR A CURIOUS NINE-YEAR-OLD</span></div>
+  <h1>世界课</h1>
+  <div class="sub">给 父 与 子 的 每 日 一 课</div>
+  <div class="meta">
+    <span>2027-01-01　星期五</span>
+    <span class="no">第 057 课</span>
+    <span>约 8 分钟</span>
+    <span class="week">第 09 周 · 稀缺与选择</span>
+  </div>
+  <div class="weekbar"><b>本周主题：稀缺与选择</b>　钱、时间、注意力都不够用。经济学不是关于钱，是关于“不够用的时候怎么办”。这一周，我们看五种“不够用”。</div>
+</header>
+<div class="question">
+  <div class="q-label">今日一问 · Friday , 现场</div>
+  <h2>为什么越是被禁止的选择，反而越让人惦记？</h2>
+  <p class="answer">因为禁令把“选什么”变成了“能不能选”，稀缺感从数量转移到了资格。不显然的机制是：禁售并不消灭需求，而是把需求从合法渠道挤到灰色渠道，并抬高它的心理价格。英国新法让2009年后出生者终身不能合法买烟，短期看是供给端一刀切，长期却可能让“成年后第一支烟”变成一种身份仪式。真正决定效果的，不是禁令多严，而是替代品、执法和同龄人压力如何重新分配选择。</p>
+</div>
+<section>
+  <h3 class="label">现场 · Field Notes</h3>
+  <h2 class="title">禁令不消灭欲望，只改写它的价格</h2>
+  <div class="body"><p><span class="dropcap">今</span>天，英国一项新法正式生效：2009年1月1日以后出生的人，终身不得合法购买香烟。卫生大臣称这是“吸烟终结的开始”。同一天，香港迎来回归第30年，财政司司长陈茂波说安全仍是优先项；美国则签署法案，禁止中国联网汽车进入本土市场直到2042年。三件事看似无关，却共享一个动作：用规则直接划掉某些选择。事实层面很清楚——不是东西变少了，而是“谁可以买、买什么、买多久”被重新规定。稀缺在这里不是产量问题，而是资格问题。</p><p>机制在于，禁令把选择从“数量约束”改成了“资格约束”。当一种东西只是贵，人会比较价格；当它被禁止，人先要判断“我有没有资格”，稀缺感就从货架转移到了身份。经济学称之为非价格配给：法律不调整价格，而是直接关闭入口。于是需求不会凭空消失，它会寻找替代路径——黑市、代购、跨境、社交馈赠。更微妙的是，被禁止的东西会被赋予额外意义：越不能选，越像一种成年礼、一种反抗、一种圈内暗号。禁令改变的不只是供给曲线，还有欲望的形状。</p><p>历史上这样的例子不少。美国1920年代禁酒，酒吧转入地下，私酿和走私兴起，饮酒反而带上叛逆色彩；中国部分城市禁摩后，摩托车需求转向电动两轮和二手黑市；英国这次香烟禁令，短期看是供给端一刀切，长期却可能让“成年后第一支烟”变成一种仪式。再看美国禁售中国联网汽车到2042年，它保护的是本土产业和安全叙事，但消费者面对的是选择变少、价格可能上升。禁令的账本从不只记在产业上，也记在每个人的替代成本里。</p><p>但禁令并非总是无效。反例是室内禁烟：它没有禁止吸烟本身，只改变了吸烟的场所成本，结果公共空间二手烟大幅下降，吸烟率也缓慢走低。这说明关键不在“禁不禁”，而在禁的是入口、场所还是身份。边界在于：当替代品充足、执法可信、社会规范同向时，禁令能真正压缩需求；当替代品便宜、执法稀松、禁令被当成身份标签时，它可能只是把需求赶到别处。所以判断一项禁令，不能只看条文多严，要看它把选择推向了哪里。</p><p>推论是：面对任何“被拿走的选择”，先别急着问“为什么不让”，而要问三件事——替代品在哪里、成本由谁承担、意义被谁改写。对个人而言，稀缺感常常不是来自东西本身，而是来自“我不能”这三个字。理解这一点，就能在消费、学习和规则面前多一层清醒：真正稀缺的往往不是资源，而是被允许的路径。父亲可以和孩子一起看：哪些限制让生活更好，哪些只是把代价藏了起来。</p></div>
+  <div class="pull">禁令不消灭欲望，它只是把欲望赶到别处，并给它标上新的价格。</div>
+  <div class="counter"><b>反方 · 最强的那个版本</b>最强反方会说：把禁令类比成“稀缺改写欲望”太浪漫，也低估了禁令的公共价值。英国香烟禁令针对的是成瘾品，室内禁烟已证明场所限制能显著降低二手烟暴露；美国禁售联网汽车涉及数据与国家安全，不能只用消费者选择变少来衡量。禁令有时不是把需求赶到黑市，而是让下一代根本不必面对那个选择。若替代品、执法和社会规范到位，禁令可以真正压缩需求，而不只是改写价格。把一切禁令都读成“越禁越想要”，反而会遮蔽那些确实有效的公共规则。</div>
+</section>
+<section class="world">
+  <div class="w-label"><span>World Watch · 世界观察</span><span class="date">2027-01-01</span></div>
+  <h3>48小时停火：停的是枪，还是试探</h3>
+  <p>2027年1月1日，俄乌在跨年之际迎来三轮节日停火中的第二轮。据France 24与中央社报道，停火大体维持，但双方互相指责对方违反条款，停火期间仍传出伤亡。战争已逼近爆发五周年，莫斯科与基辅都在新年讲话中强调坚持。</p><p>机制上，短期停火更像一次低成本的试探：双方用48小时测试对方是否愿意在局部收手，同时保留指责空间。它不解决领土、安全保证与制裁，只把冲突从战场暂时挪到叙事场。停火能否延续，取决于违规是否可核查、由谁认定，而不是取决于新年愿望。</p><p>被忽略的是，停火本身也是一种稀缺资源：时间越短，越像信号而非协议。外界容易把“停火维持”读成和平临近，但48小时既可能积累信任，也可能只是为下一轮行动争取窗口。真正值得盯的，是停火是否长出核查机制，而不是它是否安静。</p>
+  <div class="miss"><b>被忽略的一点</b>对理解世界的作用在于：别把“暂时安静”当成“问题解决”。很多国际事件的第一层是停火，第二层是核查，第三层才是谈判。看清停火停的是什么、没停什么，才能判断新闻里的“缓和”是信号还是噪音。</div>
+</section>
+<section class="kid">
+  <div class="k-label">For a nine-year-old · 今晚可以问的三个问题</div>
+  <h3>不用讲道理，只问他怎么看</h3>
+  <ol><li>如果一种零食明天起不准卖了，你觉得班里会发生什么？</li><li>被禁止的东西，为什么有时会显得更特别？</li><li>你觉得哪些规则是真的让生活变好，哪些只是把麻烦藏起来？</li></ol>
+  <div class="exp"><b>一个五分钟的小实验</b>：拿两张纸，一张写“可以随便选”，一张写“只准选一个”，各列三个选项，五分钟后比较自己更想选哪个，记下原因。</div>
+</section>
+<section class="reading"><h3 class="label">Read · 延伸</h3><ul><li>
+      <span class="out">新闻</span>
+      <a class="rt" href="https://www.scmp.com/news/world/europe/article/3380019/beginning-end-smoking-uks-new-cigarette-ban-takes-effect" target="_blank" rel="noopener">英国新香烟禁令生效：2009年后出生者终身不得合法买烟</a>
+      <span class="rn">看禁令如何把“买不买”变成“有没有资格”。</span>
+    </li><li>
+      <span class="out">新闻</span>
+      <a class="rt" href="https://www.cna.com.tw/news/aopl/202701010090.aspx" target="_blank" rel="noopener">美国签署法案禁售中国联网汽车至2042年</a>
+      <span class="rn">对照：安全叙事下的选择收缩与替代成本。</span>
+    </li><li>
+      <span class="out">书</span>
+      <a class="rt" href="#" target="_blank" rel="noopener">《稀缺：我们是如何陷入贫穷与忙碌的》</a>
+      <span class="rn">理解稀缺如何改变注意力与选择，而非只谈数量。</span>
+    </li></ul></section>
+<div class="threads"><h3>长期线索 · 值得盯几年</h3><ul><li>英国香烟禁令能否真正压低青少年吸烟率，还是把需求推向黑市与跨境渠道。</li><li>美国禁售中国联网汽车至2042年，会如何改变全球汽车供应链与消费者价格。</li><li>俄乌48小时停火能否累积成可核查的谈判机制，还是反复停留在短期试探。</li></ul></div>
+<footer><div class="fine">
+    <span>世界课 · 第 057 课 · 2027-01-01</span>
+    <span>事实 / 推断 / 猜测，三种语气已尽量分开。不构成任何建议。</span>
+  </div></footer>
+</div></body></html>
